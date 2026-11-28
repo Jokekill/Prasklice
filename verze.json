@@ -196,6 +196,46 @@
       "blend": "blender/Prasklice_V5_rekonstrukce.blend",
       "kolekce": "V5_Rekonstrukce",
       "kolekce_navic": []
+    },
+    {
+      "id": "V6",
+      "nazev": "Varianta 6",
+      "kratky": "V6",
+      "typ": "studie",
+      "datum": "28. 11. 2026",
+      "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a nad nimi podkrovní pokoj, na východě špajz, vstupní hala a nad nimi ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře.",
+      "body": [
+        "Hlavní trakt: 2 pokoje do ulice (10,9 a 9,0 m²) s chodbou, obývák s jídelnou 24,3 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 7,7 m² a vstupní hala.",
+        "Krb u podélné zdi, komín je hned za zdí v technické místnosti.",
+        "Podkroví (+5,75): pokoj 3.01 nad západními pokoji, ochoz se schody z obýváku a ochoz s knihovnou nad halou (skládací schody).",
+        "Zadní trakt s nižší podlahou (+2,71) a vikýři (2,65–2,92 m): pokoj, šatna-špajzka, koupelna 11 m², technická místnost s komínem a WC, schodiště z 1.NP.",
+        "Příčky zadního traktu leží na zdech přízemí, stěny schodů a špajzu nad zdmi v přízemí. Ve výkresech a pohledech je nábytek.",
+        "Krov: vazné trámy zůstávají (nad obývákem 2,42 m nad podlahou, jinde v drážce podhledu). Zadní vaznice se ruší, pod čely vikýřů jsou výměny."
+      ],
+      "vykresy": "bim/varianty/V6/vykresy",
+      "mistnosti": "analysis/mistnosti_V6.json",
+      "poznamky": "bim/varianty/V6/V6_poznamky.md",
+      "pohledy": [
+        [
+          "bim/varianty/V6/V6_pohled_obyvak_krb.png",
+          "Obývák do krovu: krb, schody do podkroví, ostrůvek"
+        ],
+        [
+          "bim/varianty/V6/V6_pohled_kuchyne.png",
+          "Kuchyně s ostrůvkem, nad halou ochoz s knihovnou"
+        ],
+        [
+          "bim/varianty/V6/V6_pohled_ochoz_podkrovi.png",
+          "Z ochozu u schodů přes obývák k ochozu s knihovnou"
+        ],
+        [
+          "bim/varianty/V6/V6_pohled_pokoj_vikyr.png",
+          "Pokoj 2.09 v zadním traktu s vikýřem"
+        ]
+      ],
+      "blend": "blender/Prasklice_V6_rekonstrukce.blend",
+      "kolekce": "V6_Rekonstrukce",
+      "kolekce_navic": []
     }
   ]
 }
