@@ -203,13 +203,14 @@
       "kratky": "V6",
       "typ": "studie",
       "datum": "28. 11. 2026",
-      "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a nad nimi podkrovní pokoj, na východě špajz, vstupní hala a nad nimi ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře.",
+      "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a nad nimi podkrovní pokoj s točitými schody. Na východě dlouhý špajz a hala se žebříkem na ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře, okna do ulice jsou větší.",
       "body": [
-        "Hlavní trakt: 2 pokoje do ulice (10,9 a 9,0 m²) s chodbou, obývák s jídelnou 24,3 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 7,7 m² a vstupní hala.",
+        "Hlavní trakt: 2 pokoje do ulice (10,9 a 12,6 m²) s chodbou, obývák s jídelnou 21,9 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 11,2 m² (4,5 m dlouhý) a vstupní hala.",
         "Krb u podélné zdi, komín je hned za zdí v technické místnosti.",
-        "Podkroví (+5,75): pokoj 3.01 nad západními pokoji, ochoz se schody z obýváku a ochoz s knihovnou nad halou (skládací schody).",
+        "Do podkroví vedou točité schody (průměr 1,40, 13 × 209 mm) mezi chodbou a obývákem. Na ochoz s knihovnou nad špajzem vede žebřík z haly.",
+        "Podkroví (+5,75): pokoj 3.01 nad západními pokoji, ochoz u schodů a ochoz s knihovnou.",
+        "Okna 2.NP do ulice jsou zvětšená na 0,90 × 1,35 m (ve V4 0,90 × 1,52 m).",
         "Zadní trakt s nižší podlahou (+2,71) a vikýři (2,65–2,92 m): pokoj, šatna-špajzka, koupelna 11 m², technická místnost s komínem a WC, schodiště z 1.NP.",
-        "Příčky zadního traktu leží na zdech přízemí, stěny schodů a špajzu nad zdmi v přízemí. Ve výkresech a pohledech je nábytek.",
         "Krov: vazné trámy zůstávají (nad obývákem 2,42 m nad podlahou, jinde v drážce podhledu). Zadní vaznice se ruší, pod čely vikýřů jsou výměny."
       ],
       "vykresy": "bim/varianty/V6/vykresy",
@@ -218,7 +219,7 @@
       "pohledy": [
         [
           "bim/varianty/V6/V6_pohled_obyvak_krb.png",
-          "Obývák do krovu: krb, schody do podkroví, ostrůvek"
+          "Obývák do krovu: krb, točité schody na ochoz, ostrůvek"
         ],
         [
           "bim/varianty/V6/V6_pohled_kuchyne.png",

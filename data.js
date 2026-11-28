@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "28. 11. 2026 20:43",
+ "generovano": "28. 11. 2026 20:59",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -3135,13 +3135,14 @@ window.WEB = {
    "kratky": "V6",
    "typ": "studie",
    "datum": "28. 11. 2026",
-   "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a nad nimi podkrovní pokoj, na východě špajz, vstupní hala a nad nimi ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře.",
+   "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a nad nimi podkrovní pokoj s točitými schody. Na východě dlouhý špajz a hala se žebříkem na ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře, okna do ulice jsou větší.",
    "body": [
-    "Hlavní trakt: 2 pokoje do ulice (10,9 a 9,0 m²) s chodbou, obývák s jídelnou 24,3 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 7,7 m² a vstupní hala.",
+    "Hlavní trakt: 2 pokoje do ulice (10,9 a 12,6 m²) s chodbou, obývák s jídelnou 21,9 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 11,2 m² (4,5 m dlouhý) a vstupní hala.",
     "Krb u podélné zdi, komín je hned za zdí v technické místnosti.",
-    "Podkroví (+5,75): pokoj 3.01 nad západními pokoji, ochoz se schody z obýváku a ochoz s knihovnou nad halou (skládací schody).",
+    "Do podkroví vedou točité schody (průměr 1,40, 13 × 209 mm) mezi chodbou a obývákem. Na ochoz s knihovnou nad špajzem vede žebřík z haly.",
+    "Podkroví (+5,75): pokoj 3.01 nad západními pokoji, ochoz u schodů a ochoz s knihovnou.",
+    "Okna 2.NP do ulice jsou zvětšená na 0,90 × 1,35 m (ve V4 0,90 × 1,52 m).",
     "Zadní trakt s nižší podlahou (+2,71) a vikýři (2,65–2,92 m): pokoj, šatna-špajzka, koupelna 11 m², technická místnost s komínem a WC, schodiště z 1.NP.",
-    "Příčky zadního traktu leží na zdech přízemí, stěny schodů a špajzu nad zdmi v přízemí. Ve výkresech a pohledech je nábytek.",
     "Krov: vazné trámy zůstávají (nad obývákem 2,42 m nad podlahou, jinde v drážce podhledu). Zadní vaznice se ruší, pod čely vikýřů jsou výměny."
    ],
    "vykresy": [
@@ -3171,9 +3172,9 @@ window.WEB = {
     },
     {
      "kod": "R02",
-     "nazev": "Příčný řez x = 9,70 – schody do podkroví, šatna",
+     "nazev": "Příčný řez x = 10,00 – točité schody, šatna",
      "src": "img/V6/vykres_R02.webp",
-     "pdf": "pdf/V6/V6_R02_Pricny_rez_x_9_7_schody_do_podkrovi_satna.pdf"
+     "pdf": "pdf/V6/V6_R02_Pricny_rez_x_10_0_tocite_schody_satna.pdf"
     },
     {
      "kod": "R03",
@@ -3183,9 +3184,9 @@ window.WEB = {
     },
     {
      "kod": "R04",
-     "nazev": "Příčný řez x = 18,90 – hala, skládací schody, schodiště z 1.NP",
+     "nazev": "Příčný řez x = 18,90 – hala, žebřík, schodiště z 1.NP",
      "src": "img/V6/vykres_R04.webp",
-     "pdf": "pdf/V6/V6_R04_Pricny_rez_x_18_9_hala_skladaci_schody_schodiste.pdf"
+     "pdf": "pdf/V6/V6_R04_Pricny_rez_x_18_9_hala_zebrik_schodiste.pdf"
     },
     {
      "kod": "V01",
@@ -3203,7 +3204,7 @@ window.WEB = {
    "pohledy": [
     {
      "src": "img/V6/pohled_1.webp",
-     "nazev": "Obývák do krovu: krb, schody do podkroví, ostrůvek"
+     "nazev": "Obývák do krovu: krb, točité schody na ochoz, ostrůvek"
     },
     {
      "src": "img/V6/pohled_2.webp",
@@ -3336,15 +3337,15 @@ window.WEB = {
      "c": "2.02",
      "n": "Pokoj",
      "st": "NP2",
-     "a": 9.04,
+     "a": 12.58,
      "h": 2.5,
      "z": 3.03
     },
     {
      "c": "2.03",
-     "n": "Schody",
+     "n": "Točité schody",
      "st": "NP2",
-     "a": 4.73,
+     "a": 2.67,
      "h": 2.5,
      "z": 3.03
     },
@@ -3352,7 +3353,7 @@ window.WEB = {
      "c": "2.04",
      "n": "Chodba",
      "st": "NP2",
-     "a": 6.87,
+     "a": 7.57,
      "h": 2.5,
      "z": 3.03
     },
@@ -3360,7 +3361,7 @@ window.WEB = {
      "c": "2.05",
      "n": "Obývák s jídelnou",
      "st": "NP2",
-     "a": 24.26,
+     "a": 21.92,
      "h": 5.27,
      "z": 3.03
     },
@@ -3376,7 +3377,7 @@ window.WEB = {
      "c": "2.07",
      "n": "Špajz",
      "st": "NP2",
-     "a": 7.66,
+     "a": 11.16,
      "h": 2.5,
      "z": 3.03
     },
@@ -3384,7 +3385,7 @@ window.WEB = {
      "c": "2.08",
      "n": "Vstupní hala",
      "st": "NP2",
-     "a": 6.42,
+     "a": 2.75,
      "h": 2.5,
      "z": 3.03
     },
@@ -3448,7 +3449,7 @@ window.WEB = {
      "c": "3.02",
      "n": "Ochoz se schody",
      "st": "PUDA",
-     "a": 6.62,
+     "a": 9.46,
      "h": 2.55,
      "z": 5.75
     },
@@ -3461,7 +3462,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>Rekonstrukce – varianta 6 (studie): obývák s kuchyní do krovu, krb, podkrovní pokoj a ochoz s knihovnou, zadní trakt s vikýři</h2>\n<p>Model vychází z náčrtu z 28. 11. 2026, který upravuje předchozí návrhy:</p>\n<ul><li>\ndispozice 2.NP je podle náčrtu;\n</li><li>\nnižší podlaha zadního traktu (+2,71) je převzatá z V5;\n</li><li>\nvikýře nad zadním traktem jsou převzaté z V3.\n</li></ul>\n<p>Výšky se berou od podlahy přízemí (±0,000):</p>\n<ul><li>\npodlaha 2.NP je +3,03;\n</li><li>\npodlaha zadního traktu je +2,71;\n</li><li>\npodlaha podkroví je +5,75 (nový strop, podhled +5,53, světlá výška místností 2,50 m).\n</li></ul>\n<p>V modelu je pro představu i nábytek. Ve výkresech je kreslený tence šedě.</p>\n<h3>Myšlenka</h3>\n<ul><li>\n<strong>Uprostřed patra je velký obytný prostor otevřený do krovu:</strong> obývák s jídelním stolem a kuchyně s ostrůvkem. Hliněný strop se tu bourá, pod hřebenem je 5,3 m.\n</li><li>\n<strong>U severní (podélné) zdi je krb.</strong> Komín je hned za zdí v technické místnosti, kouřovod tedy vede jen krátce přes zeď.\n</li><li>\n<strong>Na západě jsou 2 pokoje do ulice a chodba</strong> pod rovným stropem. Nad nimi je podkrovní pokoj, do kterého vedou schody z obýváku na ochoz.\n</li><li>\n<strong>Na východě je špajz a vstupní hala</strong> od schodiště z přízemí. Nad nimi je ochoz s knihovnou a vede na něj skládací schody z haly.\n</li><li>\n<strong>Zadní trakt má nižší podlahu a vikýře:</strong> pokoj, šatna-špajzka, koupelna, technická místnost s WC a schodiště z 1.NP.\n</li></ul>\n<h3>Příčky a zdi o patro níž</h3>\n<ul><li>\n<strong>Zadní trakt:</strong> příčky leží na zdech přízemí:\n<ul><li>\npokoj | šatna je u zdi Z1, hned vedle stávajícího otvoru;\n</li><li>\nšatna | koupelna je na Z2;\n</li><li>\nkoupelna | technická je na Z3, takže komín zůstává v technické místnosti;\n</li><li>\ntechnická | schodiště je na Z4.\n</li></ul>\n</li><li>\n<strong>Hlavní trakt:</strong>\n<ul><li>\nstěna mezi pokojem 2.02 a schody (x 9,07) stojí nad zdí pokojů A | B v přízemí;\n</li><li>\nstěna špajzu (x 17,30) je nad zdí chodba | pokoj D;\n</li><li>\npříčka mezi pokoji (x 6,95) je mezi okny, je lehká a na stropě přízemí.\n</li></ul>\n</li><li>\n<strong>Oproti náčrtu jsou stěny posunuté nejvýš o 0,3–0,7 m.</strong> Okna do ulice zůstávají beze změny.\n</li></ul>\n<h3>2.NP – hlavní trakt</h3>\n<ul><li>\n<strong>2.01 Pokoj</strong> (10,9 m²): manželská postel, šatní skříň.\n</li><li>\n<strong>2.02 Pokoj</strong> (9,0 m²): postel, psací stůl u okna, skříň.\n</li><li>\n<strong>2.04 Chodba</strong> (6,9 m²) vede podél podélné zdi. Z ní jsou:\n<ul><li>\ndveře do obou pokojů;\n</li><li>\ndveře do pokoje nad průjezdem N.01;\n</li><li>\nstávající otvor do šatny v zadním traktu, zvýšený na 2,10 m.\n</li></ul>\n</li><li>\n<strong>2.03 Schody do podkroví:</strong>\n<ul><li>\npřímé, 14 × 194 mm, stupeň 220 mm, šířka 1,0 m;\n</li><li>\njsou podél stěny pokoje 2.02, nástup je z obýváku u fasády, schody stoupají k severu;\n</li><li>\nvýstup je pod hřebenem, nad posledním stupněm je 2,35 m;\n</li><li>\npod horní částí schodů je u chodby nika s knihovnou.\n</li></ul>\n</li><li>\n<strong>2.05 Obývák s jídelnou</strong> (24,3 m²) a <strong>2.06 Kuchyně s ostrůvkem</strong> (16,7 m²) tvoří jeden prostor do krovu:\n<ul><li>\nkuchyňská linka s vysokými skříňkami je podél stěny špajzu;\n</li><li>\nostrůvek 2,2 × 1,0 m s barovými židlemi;\n</li><li>\njídelní stůl pro 6 je u oken;\n</li><li>\npohovka je naproti krbu;\n</li><li>\npět střešních oken je v dvorní (severní) části střechy.\n</li></ul>\n</li><li>\n<strong>Krb:</strong> krbová vložka s kamenným obkladem u podélné zdi (x 12,45–13,55), kouřovod vede přes zeď do komína.\n</li><li>\n<strong>2.07 Špajz</strong> (7,7 m²) má regály a dveře z haly.\n</li><li>\n<strong>2.08 Vstupní hala</strong> (6,4 m²):\n<ul><li>\nsem se přichází od schodiště z přízemí dveřmi v podélné zdi;\n</li><li>\nje tu šatní skříň a lavice;\n</li><li>\nskládací schody na ochoz (poklop 0,70 × 1,20, výstup pod hřebenem);\n</li><li>\nk obýváku a kuchyni je hala otevřená.\n</li></ul>\n</li></ul>\n<h3>2.NP – zadní trakt (+2,71, vikýře)</h3>\n<ul><li>\n<strong>Vikýře jsou jako ve V3:</strong> západní x 4,80–12,70, východní x 13,75–18,45, kolem komína zůstává mezera.\n<ul><li>\nDíky nižší podlaze je pod vikýřem 2,92 m u podélné zdi a 2,65 m u zadní stěny.\n</li></ul>\n</li><li>\n<strong>2.09 Pokoj</strong> (14,8 m²): 2 okna ve vikýři, postel, skříň, psací stůl.\n</li><li>\n<strong>2.10 Šatna-špajzka</strong> (6,7 m²): průchozí, regály po obou stranách. Vede se sem stávajícím otvorem z chodby a dál do pokoje a do koupelny.\n</li><li>\n<strong>2.11 Koupelna</strong> (11,0 m²): okno, vana, sprchový kout, 2 umyvadla, WC.\n</li><li>\n<strong>2.12 Technická místnost</strong> (15,2 m²):\n<ul><li>\nje v ní komín;\n</li><li>\nzásobník, vnitřní jednotka tepelného čerpadla, pračka, sušička a rekuperace;\n</li><li>\ndveře vedou z kuchyně.\n</li></ul>\n</li><li>\n<strong>2.13 WC</strong> (2,4 m²): v rohu technické místnosti, dveře z chodby u schodiště.\n</li><li>\n<strong>2.14 Schodiště a vstup</strong> (14,7 m²): schodiště z 1.NP jako ve V5 (16 × 169 mm), nad ním 1 střešní okno.\n</li><li>\n<strong>Rozdíl podlah 0,32 m mezi trakty</strong> je v každém průchodu vyřešený 2 stupni po 160 mm (jako ve V5).\n</li></ul>\n<h3>Podkroví (+5,75)</h3>\n<ul><li>\n<strong>3.01 Pokoj v podkroví</strong> (26,6 m², z toho výšku nad 2 m má jen pás asi 1,5 m u hřebene):\n<ul><li>\nje nad pokoji a chodbou;\n</li><li>\nvchází se do něj dveřmi z ochozu u výstupu schodů;\n</li><li>\nmá 2 střešní okna.\n</li></ul>\n</li><li>\n<strong>3.02 Ochoz se schody:</strong> výstup ze schodů, ke krovu obýváku zasklené zábradlí.\n</li><li>\n<strong>3.03 Ochoz s knihovnou</strong> (14,8 m²): nad špajzem a halou, knihovna u štítu, křeslo, zábradlí do obýváku, 1 střešní okno.\n</li><li>\n<strong>Výška pod střechou nad podlahou podkroví:</strong>\n</li></ul>\n<table><thead><tr><th>Vzdálenost od fasády (y)</th><th>2,0</th><th>2,5</th><th>3,0</th><th>3,65 (hřeben)</th><th>4,5</th><th>5,0 m</th></tr></thead><tbody><tr><td>Výška</td><td>1,36</td><td>1,72</td><td>2,08</td><td>2,55</td><td>1,87</td><td>1,48 m</td></tr></tbody></table>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²</strong>:\n<ul><li>\nhlavní trakt 86,6 m²;\n</li><li>\nzadní trakt 64,7 m².\n</li></ul>\n</li><li>\n<strong>Podkroví má 48,0 m²</strong> (podlahová plocha, velká část je nízká).\n</li><li>\n<strong>Pokoj nad průjezdem N.01</strong> (24,4 m²): nová podlaha na úrovni 2.NP a dveře z chodby jako ve V5. Do součtů se nepočítá.\n</li></ul>\n<h3>Co se proti náčrtu změnilo a proč</h3>\n<ul><li>\n<strong>Schody do podkroví jsou otočené.</strong> V náčrtu jsou u chodby (y 3,4–5,2). Výstup by tam ale vedl pod nízkou šikmou střechu (u podélné zdi je nad podlahou podkroví jen asi 1,3 m). Na výšku 2,72 m by navíc bylo potřeba asi 3 m délky. Schody proto stoupají od fasády k severu a končí pod hřebenem. Stěna vedle schodů je na stejném místě jako v náčrtu (nad zdí v přízemí).\n</li><li>\n<strong>Skládací schody jsou v hale a stoupají k jihu.</strong> Poklop je tak u hřebene, kde se dá na ochozu stát. U podélné zdi by byl výstup jen asi 1 m vysoký. Špajz je proto o něco kratší (do y 3,60) a dveře do něj vedou z haly.\n</li><li>\n<strong>Dveře do technické místnosti jsou o kus dál na východ</strong> (x 14,10–15,00), aby u krbu zůstalo místo.\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Statika:</strong>\n<ul><li>\nčástečné bourání hliněného stropu;\n</li><li>\nnový strop nad pokoji a nad špajzem/halou (vazné trámy zůstávají v drážce podhledu, nad obývákem jsou 2,42 m nad podlahou);\n</li><li>\nvikýře (zadní vaznice se ruší, pod čely vikýřů jsou výměny);\n</li><li>\nzvýšení stávajícího otvoru a nové dveře v podélné zdi.\n</li></ul>\n</li><li>\n<strong>Krb:</strong> zda má komín volný průduch pro krb (krb potřebuje samostatný průduch), jaký je jeho stav a průřez, revize kominíkem. Případně komínová vložka.\n</li><li>\n<strong>Vikýře:</strong> souhlas stavebního úřadu se změnou dvorní střechy.\n</li><li>\n<strong>Zateplení:</strong> šikmá střecha nad obývákem a podkrovím a vikýře.\n</li><li>\n<strong>Podkroví:</strong>\n<ul><li>\npožární a bezpečnostní požadavky na schody (14 × 194 mm je strmější než u hlavního schodiště);\n</li><li>\nvýška ve dveřích do pokoje 3.01 (asi 1,70 m).\n</li></ul>\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V6_rekonstrukce.blend</code> (kolekce <code>V6_Rekonstrukce</code>, nábytek v podkolekci <code>V6_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V6\\Prasklice_V6_rekonstrukce.ifc</code> (nábytek jako IfcFurniture).\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V6\\vykresy\\</code>\n<ul><li>\nP02 1.NP, P03 2.NP s nábytkem, P04 podkroví;\n</li><li>\nR01 x = 13 (krb, komín), R02 x = 9,7 (schody, šatna), R03 y = 3,6 (podkroví, ochozy), R04 x = 18,9 (hala, skládací schody);\n</li><li>\nV01 uliční pohled, V02 dvorní pohled s vikýři.\n</li></ul>\n</li><li>\n<strong>Pohledy:</strong> <code>bim\\varianty\\V6\\V6_pohled_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b21_varianta6.py</code> (model);\n</li><li>\n<code>scripts\\b22_varianta6_ifc_vykresy.py</code> (IFC a výkresy);\n</li><li>\n<code>scripts\\b23_varianta6_pohledy.py</code> (pohledy);\n</li><li>\npak <code>17_export_vykresy.py … V6</code> (PDF).\n</li></ul>\n</li></ul>",
+   "poznamky": "<h2>Rekonstrukce – varianta 6 (studie): obývák s kuchyní do krovu, krb, točité schody do podkroví, ochoz s knihovnou, zadní trakt s vikýři, větší okna do ulice</h2>\n<p>Model vychází z náčrtu z 28. 11. 2026, který upravuje předchozí návrhy:</p>\n<ul><li>\ndispozice 2.NP je podle náčrtu;\n</li><li>\nnižší podlaha zadního traktu (+2,71) je převzatá z V5;\n</li><li>\nvikýře nad zadním traktem jsou převzaté z V3.\n</li></ul>\n<p>Výšky se berou od podlahy přízemí (±0,000):</p>\n<ul><li>\npodlaha 2.NP je +3,03;\n</li><li>\npodlaha zadního traktu je +2,71;\n</li><li>\npodlaha podkroví je +5,75 (nový strop, podhled +5,53, světlá výška místností 2,50 m).\n</li></ul>\n<p>V modelu je pro představu i nábytek. Ve výkresech je kreslený tence šedě.</p>\n<h3>Myšlenka</h3>\n<ul><li>\n<strong>Uprostřed patra je velký obytný prostor otevřený do krovu:</strong> obývák s jídelním stolem a kuchyně s ostrůvkem. Hliněný strop se tu bourá, pod hřebenem je 5,3 m.\n</li><li>\n<strong>U severní (podélné) zdi je krb.</strong> Komín je hned za zdí v technické místnosti, kouřovod tedy vede jen krátce přes zeď.\n</li><li>\n<strong>Na západě jsou 2 pokoje do ulice a chodba</strong> pod rovným stropem. Nad nimi je podkrovní pokoj, do kterého vedou točité schody na ochoz.\n</li><li>\n<strong>Na východě je dlouhý špajz a vstupní hala</strong> od schodiště z přízemí. Nad nimi je ochoz s knihovnou a vede na něj žebřík z haly.\n</li><li>\n<strong>Okna do ulice v 2.NP jsou zvětšená</strong> na 0,90 × 1,35 m, tedy o kus menší než ve V4 (0,90 × 1,52 m). Šířka a osy zůstávají, parapet je 0,60 m nad podlahou a nadpraží +4,98.\n</li><li>\n<strong>Zadní trakt má nižší podlahu a vikýře:</strong> pokoj, šatna-špajzka, koupelna, technická místnost s WC a schodiště z 1.NP.\n</li></ul>\n<h3>Příčky a zdi o patro níž</h3>\n<ul><li>\n<strong>Zadní trakt:</strong> příčky leží na zdech přízemí:\n<ul><li>\npokoj | šatna je u zdi Z1, hned vedle stávajícího otvoru;\n</li><li>\nšatna | koupelna je na Z2;\n</li><li>\nkoupelna | technická je na Z3, takže komín zůstává v technické místnosti;\n</li><li>\ntechnická | schodiště je na Z4.\n</li></ul>\n</li><li>\n<strong>Hlavní trakt:</strong>\n<ul><li>\nstěna mezi pokojem 2.02 a schody (x 9,07) stojí nad zdí pokojů A | B v přízemí;\n</li><li>\nstěna špajzu (x 17,30) je nad zdí chodba | pokoj D;\n</li><li>\npříčka mezi pokoji (x 6,95) je mezi okny, je lehká a na stropě přízemí.\n</li></ul>\n</li><li>\n<strong>Oproti náčrtu jsou stěny posunuté nejvýš o 0,3–0,7 m.</strong> Okna do ulice zůstávají beze změny.\n</li></ul>\n<h3>2.NP – hlavní trakt</h3>\n<ul><li>\n<strong>2.01 Pokoj</strong> (10,9 m²): manželská postel, šatní skříň.\n</li><li>\n<strong>2.02 Pokoj</strong> (12,6 m²) má tvar L. Jižně od schodů sahá až k x = 10,42, těsně před okno obýváku. Je v něm postel, psací stůl u okna, skříň, regál a křeslo.\n</li><li>\n<strong>2.04 Chodba</strong> (7,6 m²) vede podél podélné zdi. Z ní jsou:\n<ul><li>\ndveře do obou pokojů;\n</li><li>\ndveře do pokoje nad průjezdem N.01;\n</li><li>\nstávající otvor do šatny v zadním traktu, zvýšený na 2,10 m.\n</li></ul>\n</li><li>\n<strong>2.03 Točité schody do podkroví</strong> (místo podle náčrtu, mezi chodbou a obývákem):\n<ul><li>\nprůměr 1,40 m (zabírají asi 1,5 × 1,5 m), 13 výšek po 209 mm, 12 stupňů po 27°;\n</li><li>\nstupeň na ochozu chůze je asi 21 cm, jsou tedy prudké, jako podkrovní schody;\n</li><li>\nnastupuje se z obýváku a výstup je k jihu na ochoz, kde je nad podlahou 2,5 m.\n</li></ul>\n</li><li>\n<strong>2.05 Obývák s jídelnou</strong> (21,9 m²) a <strong>2.06 Kuchyně s ostrůvkem</strong> (16,7 m²) tvoří jeden prostor do krovu:\n<ul><li>\nkuchyňská linka s vysokými skříňkami je podél stěny špajzu;\n</li><li>\nostrůvek 2,2 × 1,0 m s barovými židlemi;\n</li><li>\njídelní stůl pro 6 je u oken;\n</li><li>\npohovka je naproti krbu;\n</li><li>\npět střešních oken je v dvorní (severní) části střechy.\n</li></ul>\n</li><li>\n<strong>Krb:</strong> krbová vložka s kamenným obkladem u podélné zdi (x 12,45–13,55), kouřovod vede přes zeď do komína.\n</li><li>\n<strong>2.07 Špajz</strong> (11,2 m²) je dlouhý 4,5 m uvnitř (5 m od líce fasády). Má regály po obou stranách a dveře z haly.\n<ul><li>\nNa plných 5 m uvnitř by v hale zbylo jen 0,66 m na průchod.\n</li></ul>\n</li><li>\n<strong>2.08 Vstupní hala</strong> (2,8 m², pruh 1,1 m podél podélné zdi):\n<ul><li>\nsem se přichází od schodiště z přízemí dveřmi v podélné zdi;\n</li><li>\nu štítu je žebřík na ochoz s knihovnou (sklon 75°, poklop 0,60 × 0,70);\n</li><li>\nk obýváku a kuchyni je hala otevřená.\n</li></ul>\n</li></ul>\n<h3>2.NP – zadní trakt (+2,71, vikýře)</h3>\n<ul><li>\n<strong>Vikýře jsou jako ve V3:</strong> západní x 4,80–12,70, východní x 13,75–18,45, kolem komína zůstává mezera.\n<ul><li>\nDíky nižší podlaze je pod vikýřem 2,92 m u podélné zdi a 2,65 m u zadní stěny.\n</li></ul>\n</li><li>\n<strong>2.09 Pokoj</strong> (14,8 m²): 2 okna ve vikýři, postel, skříň, psací stůl.\n</li><li>\n<strong>2.10 Šatna-špajzka</strong> (6,7 m²): průchozí, regály po obou stranách. Vede se sem stávajícím otvorem z chodby a dál do pokoje a do koupelny.\n</li><li>\n<strong>2.11 Koupelna</strong> (11,0 m²): okno, vana, sprchový kout, 2 umyvadla, WC.\n</li><li>\n<strong>2.12 Technická místnost</strong> (15,2 m²):\n<ul><li>\nje v ní komín;\n</li><li>\nzásobník, vnitřní jednotka tepelného čerpadla, pračka, sušička a rekuperace;\n</li><li>\ndveře vedou z kuchyně.\n</li></ul>\n</li><li>\n<strong>2.13 WC</strong> (2,4 m²): v rohu technické místnosti, dveře z chodby u schodiště.\n</li><li>\n<strong>2.14 Schodiště a vstup</strong> (14,7 m²): schodiště z 1.NP jako ve V5 (16 × 169 mm), nad ním 1 střešní okno.\n</li><li>\n<strong>Rozdíl podlah 0,32 m mezi trakty</strong> je v každém průchodu vyřešený 2 stupni po 160 mm (jako ve V5).\n</li></ul>\n<h3>Podkroví (+5,75)</h3>\n<ul><li>\n<strong>3.01 Pokoj v podkroví</strong> (26,6 m², z toho výšku nad 2 m má jen pás asi 1,5 m u hřebene):\n<ul><li>\nje nad pokoji a chodbou;\n</li><li>\nvchází se do něj dveřmi z ochozu u výstupu schodů;\n</li><li>\nmá 2 střešní okna.\n</li></ul>\n</li><li>\n<strong>3.02 Ochoz se schody</strong> (9,5 m²): výstup z točitých schodů, ke krovu obýváku zasklené zábradlí. Dveře do pokoje 3.01 jsou u hřebene.\n</li><li>\n<strong>3.03 Ochoz s knihovnou</strong> (14,8 m²): nad špajzem a halou, knihovna u štítu, křeslo, zábradlí do obýváku, 1 střešní okno.\n<ul><li>\nŽebřík ústí u podélné zdi, kde je nad poklopem jen asi 1,3 m. Na ochoz se tedy vylézá skrčeně a dál k hřebeni se dá stát.\n</li></ul>\n</li><li>\n<strong>Výška pod střechou nad podlahou podkroví:</strong>\n</li></ul>\n<table><thead><tr><th>Vzdálenost od fasády (y)</th><th>2,0</th><th>2,5</th><th>3,0</th><th>3,65 (hřeben)</th><th>4,5</th><th>5,0 m</th></tr></thead><tbody><tr><td>Výška</td><td>1,36</td><td>1,72</td><td>2,08</td><td>2,55</td><td>1,87</td><td>1,48 m</td></tr></tbody></table>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,0 m²</strong>:\n<ul><li>\nhlavní trakt 86,3 m²;\n</li><li>\nzadní trakt 64,7 m².\n</li></ul>\n</li><li>\n<strong>Podkroví má 50,9 m²</strong> (podlahová plocha, velká část je nízká).\n</li><li>\n<strong>Pokoj nad průjezdem N.01</strong> (24,4 m²): nová podlaha na úrovni 2.NP a dveře z chodby jako ve V5. Do součtů se nepočítá.\n</li></ul>\n<h3>Co se proti náčrtu změnilo a proč</h3>\n<ul><li>\n<strong>Točité schody jsou kus od náčrtu.</strong> Střed je v x = 10,0, y = 4,3, zasahují asi 0,3 m do obýváku. Pokoj 2.02 kvůli tomu končí na jihu u y = 3,40 a pod schody sahá do L.\n</li><li>\n<strong>Špajz je o 0,15 m kratší než 5 m od fasády</strong>, aby v hale zbyl průchod 1,1 m.\n</li><li>\n<strong>Dveře do technické místnosti jsou o kus dál na východ</strong> (x 14,10–15,00), aby u krbu zůstalo místo.\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Statika:</strong>\n<ul><li>\nčástečné bourání hliněného stropu;\n</li><li>\nnový strop nad pokoji a nad špajzem/halou (vazné trámy zůstávají v drážce podhledu, nad obývákem jsou 2,42 m nad podlahou);\n</li><li>\nvikýře (zadní vaznice se ruší, pod čely vikýřů jsou výměny);\n</li><li>\nzvýšení stávajícího otvoru a nové dveře v podélné zdi.\n</li></ul>\n</li><li>\n<strong>Krb:</strong> zda má komín volný průduch pro krb (krb potřebuje samostatný průduch), jaký je jeho stav a průřez, revize kominíkem. Případně komínová vložka.\n</li><li>\n<strong>Vikýře:</strong> souhlas stavebního úřadu se změnou dvorní střechy.\n</li><li>\n<strong>Zateplení:</strong> šikmá střecha nad obývákem a podkrovím a vikýře.\n</li><li>\n<strong>Podkroví:</strong>\n<ul><li>\ntočité schody 13 × 209 mm a žebřík jsou přístup jen do podkroví a na ochoz, ne hlavní schodiště;\n</li><li>\nvýška ve dveřích do pokoje 3.01 je asi 1,80 m.\n</li></ul>\n</li><li>\n<strong>Zvětšená okna do ulice:</strong> souhlas stavebního úřadu se změnou uliční fasády.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V6_rekonstrukce.blend</code> (kolekce <code>V6_Rekonstrukce</code>, nábytek v podkolekci <code>V6_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V6\\Prasklice_V6_rekonstrukce.ifc</code> (nábytek jako IfcFurniture).\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V6\\vykresy\\</code>\n<ul><li>\nP02 1.NP, P03 2.NP s nábytkem, P04 podkroví;\n</li><li>\nR01 x = 13 (krb, komín), R02 x = 10 (točité schody, šatna), R03 y = 3,6 (podkroví, ochozy), R04 x = 18,9 (hala, žebřík);\n</li><li>\nV01 uliční pohled, V02 dvorní pohled s vikýři.\n</li></ul>\n</li><li>\n<strong>Pohledy:</strong> <code>bim\\varianty\\V6\\V6_pohled_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b21_varianta6.py</code> (model);\n</li><li>\n<code>scripts\\b22_varianta6_ifc_vykresy.py</code> (IFC a výkresy);\n</li><li>\n<code>scripts\\b23_varianta6_pohledy.py</code> (pohledy);\n</li><li>\npak <code>17_export_vykresy.py … V6</code> (PDF).\n</li></ul>\n</li></ul>",
    "rendery": {
     "ulice": "img/V6/ulice.webp",
     "dvur": "img/V6/dvur.webp",
@@ -3627,15 +3628,15 @@ window.WEB = {
        "c": "2.02",
        "n": "Pokoj",
        "st": "NP2",
-       "a": 9.04,
+       "a": 12.58,
        "h": 2.5,
        "z": 3.03
       },
       {
        "c": "2.03",
-       "n": "Schody",
+       "n": "Točité schody",
        "st": "NP2",
-       "a": 4.73,
+       "a": 2.67,
        "h": 2.5,
        "z": 3.03
       },
@@ -3643,7 +3644,7 @@ window.WEB = {
        "c": "2.04",
        "n": "Chodba",
        "st": "NP2",
-       "a": 6.87,
+       "a": 7.57,
        "h": 2.5,
        "z": 3.03
       },
@@ -3651,7 +3652,7 @@ window.WEB = {
        "c": "2.05",
        "n": "Obývák s jídelnou",
        "st": "NP2",
-       "a": 24.26,
+       "a": 21.92,
        "h": 5.27,
        "z": 3.03
       },
@@ -3667,7 +3668,7 @@ window.WEB = {
        "c": "2.07",
        "n": "Špajz",
        "st": "NP2",
-       "a": 7.66,
+       "a": 11.16,
        "h": 2.5,
        "z": 3.03
       },
@@ -3675,7 +3676,7 @@ window.WEB = {
        "c": "2.08",
        "n": "Vstupní hala",
        "st": "NP2",
-       "a": 6.42,
+       "a": 2.75,
        "h": 2.5,
        "z": 3.03
       },
@@ -3753,7 +3754,7 @@ window.WEB = {
        "c": "3.02",
        "n": "Ochoz se schody",
        "st": "PUDA",
-       "a": 6.62,
+       "a": 9.46,
        "h": 2.55,
        "z": 5.75
       },
