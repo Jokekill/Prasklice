@@ -203,9 +203,9 @@
       "kratky": "V6",
       "typ": "studie",
       "datum": "28. 11. 2026",
-      "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a nad nimi podkrovní pokoj s točitými schody. Na východě dlouhý špajz a hala se žebříkem na ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře, okna do ulice jsou větší.",
+      "shrnuti": "Upravený návrh podle náčrtu: obývák s jídelnou a kuchyně s ostrůvkem otevřené do krovu, u severní zdi krb napojený na komín. Na západě 2 pokoje a široká chodba s vestavěnými skříněmi do stropu, nad nimi podkrovní pokoj s točitými schody. Na východě dlouhý špajz a hala se žebříkem na ochoz s knihovnou. Zadní trakt má nižší podlahu a vikýře, okna do ulice jsou větší.",
       "body": [
-        "Hlavní trakt: 2 pokoje do ulice (10,9 a 12,6 m²) s chodbou, obývák s jídelnou 21,9 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 11,2 m² (4,5 m dlouhý) a vstupní hala.",
+        "Hlavní trakt: 2 pokoje do ulice (9,5 a 11,4 m²), chodba 1,77 m široká s vestavěnými skříněmi do stropu podél podélné zdi, obývák s jídelnou 21,9 m² a kuchyně s ostrůvkem 16,7 m² do krovu (pod hřebenem 5,3 m), špajz 11,2 m² (4,5 m dlouhý) a vstupní hala.",
         "Krb u podélné zdi, komín je hned za zdí v technické místnosti.",
         "Do podkroví vedou točité schody (průměr 1,40, 13 × 209 mm) mezi chodbou a obývákem. Na ochoz s knihovnou nad špajzem vede žebřík z haly.",
         "Podkroví (+5,75): pokoj 3.01 nad západními pokoji, ochoz u schodů a ochoz s knihovnou.",
@@ -243,11 +243,15 @@
         ],
         [
           "bim/varianty/V6/V6_vizualizace_pokoj_2_02.png",
-          "Vizualizace: pokoj 2.02 – pracovní kout s knihovnou u okna"
+          "Vizualizace: pokoj 2.02 – postel podél stěny, dveře do chodby"
+        ],
+        [
+          "bim/varianty/V6/V6_vizualizace_pokoj_2_02_knihovna.png",
+          "Vizualizace: pokoj 2.02 – pracovní kout s regálem u okna"
         ],
         [
           "bim/varianty/V6/V6_vizualizace_chodba_2_04.png",
-          "Vizualizace: chodba 2.04 k pokojům"
+          "Vizualizace: rozšířená chodba 2.04 s vestavěnými skříněmi do stropu"
         ],
         [
           "bim/varianty/V6/V6_vizualizace_zadni_pokoj_2_09.png",
