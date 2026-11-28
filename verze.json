@@ -218,6 +218,26 @@
       "poznamky": "bim/varianty/V6/V6_poznamky.md",
       "pohledy": [
         [
+          "bim/varianty/V6/V6_vizualizace_kuchyne_obyvak_od_jidelny.png",
+          "Vizualizace: od jídelního stolu přes obývák s krbem ke kuchyni s ostrůvkem"
+        ],
+        [
+          "bim/varianty/V6/V6_vizualizace_obyvak_krb_od_kuchyne.png",
+          "Vizualizace: od ostrůvku k jídelně, krbu a točitým schodům"
+        ],
+        [
+          "bim/varianty/V6/V6_vizualizace_obyvak_krb_detail.png",
+          "Vizualizace: krb u severní zdi, pohovka a točité schody"
+        ],
+        [
+          "bim/varianty/V6/V6_vizualizace_z_ochozu_u_schodu.png",
+          "Vizualizace: z ochozu u schodů dolů na kuchyni a k ochozu s knihovnou"
+        ],
+        [
+          "bim/varianty/V6/V6_vizualizace_z_ochozu_s_knihovnou.png",
+          "Vizualizace: z ochozu s knihovnou přes obývák k točitým schodům"
+        ],
+        [
           "bim/varianty/V6/V6_pohled_obyvak_krb.png",
           "Obývák do krovu: krb, točité schody na ochoz, ostrůvek"
         ],
