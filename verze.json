@@ -602,6 +602,167 @@
       "blend": "blender/Prasklice_V8_rekonstrukce.blend",
       "kolekce": "V8_Rekonstrukce",
       "kolekce_navic": []
+    },
+    {
+      "id": "V9",
+      "nazev": "Varianta 9",
+      "kratky": "V9",
+      "typ": "studie",
+      "datum": "29. 11. 2026",
+      "shrnuti": "Úprava V8: průchozí pokoj 3.02 v podkroví se ruší a ochoz s knihovnou se o něj prodlužuje na západ. Točité schody jsou o 1,1 m dál na západ v nové hale, takže obývák je otevřený do krovu v celé šířce 4,2 m. Strmý žebřík na ochoz nad kuchyní stojí na konci řady vysokých skříní.",
+      "body": [
+        "Ochoz s knihovnou 3.02 (26,3 m²) sahá od pokoje 3.01 po x 12,60: knihovna na míru u dveří do 3.01, psací stolek a 2 křesla pod hřebenem.",
+        "Obývák s jídelnou (24,3 m²) je celý otevřený do krovu, mezi ochozy je 4,2 m (ve V8 2,4 m). Krb stojí volně pod krovem.",
+        "Točité schody jsou o 1,10 m na západ (otvor mezi vaznými trámy č. 2 a 3, oba zůstávají). Nastupuje se z nové haly 2.03 (10,3 m²), do které ústí chodba a pracovna.",
+        "Pracovna 2.02 je obdélník podél ulice (10,3 m²) s dveřmi z haly.",
+        "Strmý žebřík (asi 78°) na ochoz nad kuchyní stojí na západním konci řady vysokých skříní. Předsíň zůstává volná a nad výstupem z poklopu je 1,91 m (ve V8 0,9–1,4 m).",
+        "Kuchyně, zadní trakt se špajzem, průběžný vikýř, okna do ulice a druhý vchod z ulice jsou stejné jako ve V8.",
+        "Nutno ověřit: okraj stropu na x 12,60 potřebuje průvlak, žebřík s 78° je strmý (případně schodišťový žebřík se střídavými stupni) a volně stojící plášť krbu musí posoudit kominík."
+      ],
+      "vykresy": "bim/varianty/V9/vykresy",
+      "mistnosti": "analysis/mistnosti_V9.json",
+      "poznamky": "bim/varianty/V9/V9_poznamky.md",
+      "pohledy": [
+        [
+          "bim/varianty/V9/V9_vizualizace_obyvak_do_krovu.png",
+          "Vizualizace: obývák otevřený do krovu v celé šířce mezi oběma ochozy"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_obyvak_krb_hala.png",
+          "Vizualizace: krb pod krovem, za ním hala s točitými schody"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_kuchyne_od_jidelny.png",
+          "Vizualizace: od jídelny ke kuchyni pod ochozem"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_zebrik_u_skrini.png",
+          "Vizualizace: strmý žebřík na konci řady vysokých skříní"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_predsin_zebrik.png",
+          "Vizualizace: z předsíně podél skříní a žebříku do obýváku"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_obyvak_od_krbu.png",
+          "Vizualizace: od krbu na jídelnu a kuchyni"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_hala_tocite_schody.png",
+          "Vizualizace: hala s točitými schody, vlevo pracovna, vpravo chodba"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_ochoz_knihovna.png",
+          "Vizualizace: ochoz s knihovnou na místě bývalého pokoje 3.02"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_z_ochozu_do_obyvaku.png",
+          "Vizualizace: z ochozu přes obývák k ochozu nad kuchyní"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_ochoz_nad_kuchyni.png",
+          "Vizualizace: ochoz nad kuchyní s knihovnou podél štítu"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_ochoz_kuchyne_poklop.png",
+          "Vizualizace: ochoz nad kuchyní, poklop se žebříkem"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_podkrovi_pokoj_3_01.png",
+          "Vizualizace: pokoj 3.01 u západního štítu"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_pracovna_2_02.png",
+          "Vizualizace: pracovna 2.02"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_pokoj_2_01.png",
+          "Vizualizace: pokoj 2.01 do ulice"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_koupelna_2.png",
+          "Vizualizace: koupelna 2"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_technicka.png",
+          "Vizualizace: technická místnost pod vikýřem"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_ulice.png",
+          "Vizualizace: z ulice"
+        ],
+        [
+          "bim/varianty/V9/V9_vizualizace_dvur_nadhled.png",
+          "Vizualizace: nadhled ze dvora"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_obyvak_do_krovu.png",
+          "Obývák otevřený do krovu"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_obyvak_krb_hala.png",
+          "Krb a hala se schody"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_kuchyne.png",
+          "Kuchyně pod ochozem"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_zebrik_u_skrini.png",
+          "Žebřík u skříní"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_predsin_zebrik.png",
+          "Předsíň se žebříkem"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_hala_schody.png",
+          "Hala s točitými schody"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_ochoz_knihovna.png",
+          "Ochoz s knihovnou"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_z_ochozu_do_obyvaku.png",
+          "Z ochozu přes obývák"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_ochoz_nad_kuchyni.png",
+          "Ochoz nad kuchyní"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_z_ochozu_kuchyne_k_poklopu.png",
+          "Ochoz nad kuchyní k poklopu"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_podkrovi_pokoj_3_01.png",
+          "Pokoj 3.01"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_pracovna_2_02.png",
+          "Pracovna 2.02"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_pokoj_2_01.png",
+          "Pokoj 2.01"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_chodba.png",
+          "Chodba"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_koupelna_2.png",
+          "Koupelna 2"
+        ],
+        [
+          "bim/varianty/V9/V9_pohled_technicka.png",
+          "Technická místnost"
+        ]
+      ],
+      "blend": "blender/Prasklice_V9_rekonstrukce.blend",
+      "kolekce": "V9_Rekonstrukce",
+      "kolekce_navic": []
     }
   ]
 }
