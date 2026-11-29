@@ -318,6 +318,74 @@
       "poznamky": "bim/varianty/V7/V7_poznamky.md",
       "pohledy": [
         [
+          "bim/varianty/V7/V7_vizualizace_kuchyne_obyvak_od_jidelny.png",
+          "Vizualizace: od jídelního stolu ke kuchyni s ostrůvkem u štítu"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_obyvak_krb_od_kuchyne.png",
+          "Vizualizace: z kuchyně na obývák, krb, točité schody a ochoz"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_obyvak_krb_detail.png",
+          "Vizualizace: pohovka, krb pod ochozem a točité schody"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_kuchyne_od_vstupu.png",
+          "Vizualizace: od vstupu ze schodiště do kuchyně a obýváku"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_z_ochozu_do_kuchyne.png",
+          "Vizualizace: z ochozu dolů do kuchyně"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_ochoz_knihovna.png",
+          "Vizualizace: ochoz 3.03 s knihovnou na míru do stropu"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_ochoz_kresla.png",
+          "Vizualizace: 2 křesla pod hřebenem na ochozu"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_podkrovi_pruchozi_3_02.png",
+          "Vizualizace: průchozí pokoj 3.02, za ním pokoj 3.01"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_podkrovi_pokoj_3_01.png",
+          "Vizualizace: pokoj 3.01 u západního štítu"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_pokoj_2_01.png",
+          "Vizualizace: pokoj 2.01 do ulice (16,8 m²)"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_pokoj_2_02.png",
+          "Vizualizace: pokoj 2.02 do ulice (12,7 m²)"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_chodba_2_04.png",
+          "Vizualizace: chodba s vestavěnými skříněmi"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_zadni_pokoj_2_07.png",
+          "Vizualizace: pokoj 2.07 v zadním traktu s vikýřem"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_koupelna_2_09.png",
+          "Vizualizace: koupelna 2.09"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_koupelna_2_2_11.png",
+          "Vizualizace: koupelna 2 (2.11) ze zvětšeného WC"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_dvur_vikyre.png",
+          "Vizualizace: ze dvora na vikýře"
+        ],
+        [
+          "bim/varianty/V7/V7_vizualizace_dvur_nadhled.png",
+          "Vizualizace: nadhled ze dvora"
+        ],
+        [
           "bim/varianty/V7/V7_pohled_obyvak_krb.png",
           "Obývák do krovu: ochoz s knihovnou, točité schody, krb pod ochozem"
         ],
