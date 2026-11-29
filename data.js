@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "28. 11. 2026 22:57",
+ "generovano": "29. 11. 2026 7:43",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -3823,6 +3823,646 @@ window.WEB = {
        "n": "Ochoz s knihovnou",
        "st": "PUDA",
        "a": 14.76,
+       "h": 2.55,
+       "z": 5.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V7",
+   "nazev": "Varianta 7",
+   "kratky": "V7",
+   "typ": "studie",
+   "datum": "29. 11. 2026",
+   "shrnuti": "Úprava V6: bez špajzu a haly, kuchyně s ostrůvkem jde až k východnímu štítu a ze schodiště se vchází rovnou do ní. Pokoje do ulice jsou o 2,2 m větší, točité schody a krb se posunuly s nimi. V podkroví jsou 2 pokoje za sebou (průchozí a za ním pokoj u štítu) a ochoz u schodů s knihovnou do stropu a 2 křesly. Z WC je druhá koupelna.",
+   "body": [
+    "Hlavní trakt: pokoje do ulice 16,8 m² (2 okna) a 12,7 m² (1 okno), ve V6 9,5 a 11,4 m². Příčky jsou mezi okny, proto +2,18 m místo +2,5 m.",
+    "Obývák s jídelnou 23,2 m² a kuchyně s ostrůvkem 17,6 m² až ke štítu, obojí otevřené do krovu. Linka je podél štítu, lednice a vysoké skříně u vstupu ze schodiště.",
+    "Krb je u komína hned za točitými schody, pod okrajem ochozu. Kouřovod vede šikmo přes zeď do komína.",
+    "Podkroví (+5,75): průchozí pokoj 3.02 (18,6 m²), za ním pokoj 3.01 u štítu (20,1 m²) a ochoz 3.03 (17,4 m²). Na ochozu je knihovna na míru do stropu podle šikminy a 2 křesla pod hřebenem.",
+    "Zadní trakt (+2,71, vikýře): pokoj, šatna, koupelna, menší technická místnost 11,8 m² a koupelna 2 (5,6 m²). Do obou posledních se vchází ze schodiště.",
+    "Krov: vazný trám č. 3 křižuje otvor točitých schodů, nahrazuje ho ocelové táhlo (+7,80)."
+   ],
+   "vykresy": [
+    {
+     "kod": "P02",
+     "nazev": "Pudorys 1NP",
+     "src": "img/V7/vykres_P02.webp",
+     "pdf": "pdf/V7/V7_P02_Pudorys_1NP.pdf"
+    },
+    {
+     "kod": "P03",
+     "nazev": "Pudorys 2NP",
+     "src": "img/V7/vykres_P03.webp",
+     "pdf": "pdf/V7/V7_P03_Pudorys_2NP.pdf"
+    },
+    {
+     "kod": "P04",
+     "nazev": "Pudorys podkrovi",
+     "src": "img/V7/vykres_P04.webp",
+     "pdf": "pdf/V7/V7_P04_Pudorys_podkrovi.pdf"
+    },
+    {
+     "kod": "R01",
+     "nazev": "Pricny rez x 13 4 krb komin technicka",
+     "src": "img/V7/vykres_R01.webp",
+     "pdf": "pdf/V7/V7_R01_Pricny_rez_x_13_4_krb_komin_technicka.pdf"
+    },
+    {
+     "kod": "R02",
+     "nazev": "Pricny rez x 12 2 tocite schody knihovna koupelna",
+     "src": "img/V7/vykres_R02.webp",
+     "pdf": "pdf/V7/V7_R02_Pricny_rez_x_12_2_tocite_schody_knihovna_koupelna.pdf"
+    },
+    {
+     "kod": "R03",
+     "nazev": "Podelny rez y 3 6 podkrovi ochoz s knihovnou",
+     "src": "img/V7/vykres_R03.webp",
+     "pdf": "pdf/V7/V7_R03_Podelny_rez_y_3_6_podkrovi_ochoz_s_knihovnou.pdf"
+    },
+    {
+     "kod": "R04",
+     "nazev": "Pricny rez x 18 9 kuchyne vstup schodiste",
+     "src": "img/V7/vykres_R04.webp",
+     "pdf": "pdf/V7/V7_R04_Pricny_rez_x_18_9_kuchyne_vstup_schodiste.pdf"
+    },
+    {
+     "kod": "V01",
+     "nazev": "Pohled ulicni jih",
+     "src": "img/V7/vykres_V01.webp",
+     "pdf": "pdf/V7/V7_V01_Pohled_ulicni_jih.pdf"
+    },
+    {
+     "kod": "V02",
+     "nazev": "Pohled dvorni sever vikyre",
+     "src": "img/V7/vykres_V02.webp",
+     "pdf": "pdf/V7/V7_V02_Pohled_dvorni_sever_vikyre.pdf"
+    }
+   ],
+   "pohledy": [
+    {
+     "src": "img/V7/pohled_1.webp",
+     "nazev": "Obývák do krovu: ochoz s knihovnou, točité schody, krb pod ochozem"
+    },
+    {
+     "src": "img/V7/pohled_2.webp",
+     "nazev": "Od obýváku ke kuchyni s ostrůvkem u štítu"
+    },
+    {
+     "src": "img/V7/pohled_3.webp",
+     "nazev": "Ze schodiště z 1.NP rovnou do kuchyně"
+    },
+    {
+     "src": "img/V7/pohled_4.webp",
+     "nazev": "Ochoz 3.03: 2 křesla pod hřebenem a knihovna do stropu u dveří do průchozího pokoje"
+    },
+    {
+     "src": "img/V7/pohled_5.webp",
+     "nazev": "Z ochozu dolů na obývák a kuchyni"
+    },
+    {
+     "src": "img/V7/pohled_6.webp",
+     "nazev": "Průchozí pokoj 3.02, za ním pokoj 3.01"
+    },
+    {
+     "src": "img/V7/pohled_7.webp",
+     "nazev": "Pokoj 3.01 u západního štítu"
+    },
+    {
+     "src": "img/V7/pohled_8.webp",
+     "nazev": "Pokoj 2.01 do ulice (2 okna)"
+    },
+    {
+     "src": "img/V7/pohled_9.webp",
+     "nazev": "Pokoj 2.02 do ulice"
+    },
+    {
+     "src": "img/V7/pohled_10.webp",
+     "nazev": "Chodba s vestavěnými skříněmi"
+    },
+    {
+     "src": "img/V7/pohled_11.webp",
+     "nazev": "Pokoj 2.07 v zadním traktu s vikýřem"
+    },
+    {
+     "src": "img/V7/pohled_12.webp",
+     "nazev": "Koupelna 2 (ze zvětšeného WC)"
+    }
+   ],
+   "mistnosti": [
+    {
+     "c": "0.01",
+     "n": "Sklep",
+     "st": "SK",
+     "a": 14.31,
+     "h": 1.98,
+     "z": -2.36
+    },
+    {
+     "c": "P.01",
+     "n": "Průjezd / garáž",
+     "st": "PR",
+     "a": 23.12,
+     "h": 3.53,
+     "z": -1.23
+    },
+    {
+     "c": "1.01",
+     "n": "Pokoj A",
+     "st": "NP1",
+     "a": 24.08,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.02",
+     "n": "Pokoj B",
+     "st": "NP1",
+     "a": 30.31,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.03",
+     "n": "Chodba",
+     "st": "NP1",
+     "a": 12.82,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.04",
+     "n": "Pokoj D",
+     "st": "NP1",
+     "a": 13.85,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.06",
+     "n": "Zadní trakt 1",
+     "st": "NP1",
+     "a": 16.02,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.07",
+     "n": "Zadní trakt 2",
+     "st": "NP1",
+     "a": 5.42,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.08",
+     "n": "Zadní trakt 3",
+     "st": "NP1",
+     "a": 8.49,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.08a",
+     "n": "WC",
+     "st": "NP1",
+     "a": 2.1,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.09",
+     "n": "Zadní trakt 4",
+     "st": "NP1",
+     "a": 16.55,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.10",
+     "n": "Zadní trakt 5 + schodiště",
+     "st": "NP1",
+     "a": 14.71,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "N.01",
+     "n": "Pokoj nad průjezdem",
+     "st": "NADPR",
+     "a": 24.38,
+     "h": 5.27,
+     "z": 3.03,
+     "mimo": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch."
+    },
+    {
+     "c": "2.01",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 16.76,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.02",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 12.74,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.03",
+     "n": "Točité schody",
+     "st": "NP2",
+     "a": 2.64,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.04",
+     "n": "Chodba",
+     "st": "NP2",
+     "a": 14.06,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.05",
+     "n": "Obývák s jídelnou",
+     "st": "NP2",
+     "a": 23.15,
+     "h": 5.27,
+     "z": 3.03
+    },
+    {
+     "c": "2.06",
+     "n": "Kuchyně s ostrůvkem",
+     "st": "NP2",
+     "a": 17.64,
+     "h": 5.27,
+     "z": 3.03
+    },
+    {
+     "c": "2.07",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 14.76,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.08",
+     "n": "Šatna – špajzka",
+     "st": "NP2",
+     "a": 6.67,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.09",
+     "n": "Koupelna",
+     "st": "NP2",
+     "a": 10.99,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.10",
+     "n": "Technická místnost",
+     "st": "NP2",
+     "a": 11.81,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.11",
+     "n": "Koupelna 2",
+     "st": "NP2",
+     "a": 5.56,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.12",
+     "n": "Schodiště a vstup",
+     "st": "NP2",
+     "a": 14.71,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "3.01",
+     "n": "Pokoj v podkroví",
+     "st": "PUDA",
+     "a": 20.1,
+     "h": 2.55,
+     "z": 5.75
+    },
+    {
+     "c": "3.02",
+     "n": "Průchozí pokoj",
+     "st": "PUDA",
+     "a": 18.58,
+     "h": 2.55,
+     "z": 5.75
+    },
+    {
+     "c": "3.03",
+     "n": "Ochoz s knihovnou",
+     "st": "PUDA",
+     "a": 17.42,
+     "h": 2.55,
+     "z": 5.75
+    }
+   ],
+   "poznamky": "<h2>Rekonstrukce – varianta 7 (studie): úprava V6 – bez špajzu, kuchyně u štítu, větší pokoje, 2 pokoje v podkroví a knihovna na ochozu</h2>\n<p>Zadání (29. 11. 2026), vychází z V6:</p>\n<ul><li>\nšpajz se ruší a kuchyně jde až k východnímu štítu (hranice domu);\n</li><li>\n2 pokoje vlevo (západ) se zvětšují o zhruba 2,5 m, tedy o šířku původního špajzu;\n</li><li>\nv podkroví jsou 2 pokoje: průchozí a za ním druhý;\n</li><li>\nna ochozu je knihovna do stropu (police na míru) a 2 křesla na posezení.\n</li></ul>\n<p>Doptáno před modelováním:</p>\n<ul><li>\npokoje se zvětšují zhruba rovnoměrně, příčky musí stát mezi okny do ulice;\n</li><li>\ntočité schody, ochoz a krb se posouvají s pokoji;\n</li><li>\nze schodiště z 1.NP se vchází rovnou do kuchyně, vstupní hala se ruší;\n</li><li>\nz WC je druhá koupelna (na úkor technické místnosti), dveře do ní vedou ze schodiště;\n</li><li>\nvýchodní ochoz se žebříkem zaniká spolu se špajzem, knihovna je na ochozu u točitých schodů.\n</li></ul>\n<p>Výšky jsou stejné jako ve V6: 2.NP +3,03, zadní trakt +2,71, podkroví +5,75 (podhled +5,53, světlá výška 2,50 m).</p>\n<h3>Co se změnilo proti V6</h3>\n<ul><li>\n<strong>Pokoje do ulice:</strong>\n<ul><li>\n2.01 má 16,8 m² (ve V6 9,5 m²) a 2 okna;\n</li><li>\n2.02 má 12,7 m² (ve V6 11,4 m²), 1 okno a tvar L pod točitými schody.\n</li><li>\nPříčka mezi pokoji je na x = 8,80, hned za 2. oknem. Východní stěna je na x = 12,48, těsně před 4. oknem, tedy o 2,18 m dál než ve V6.\n</li><li>\nPřesně +2,5 m nejde, protože by stěna vyšla do okna (12,69–13,56).\n</li><li>\nRovnoměrněji to rozdělit nejde: okna jsou v 1/3 a 2/3 a jiná poloha příčky dává 5,0 m a 2,9 m.\n</li></ul>\n</li><li>\n<strong>Točité schody</strong> se posunuly o 2,2 m na východ (střed x 12,20, y 4,30), parametry jsou stejné (D 1,40, 13 × 209 mm). Nastupuje se z obýváku.\n</li><li>\n<strong>Krb</strong> je u komína, kousek za schody (x 13,30–14,40). Kouřovod vede šikmo přes podélnou zeď do komína (x 12,95–13,45).\n</li><li>\n<strong>Obývák s jídelnou</strong> (23,2 m²) a <strong>kuchyně s ostrůvkem až ke štítu</strong> (17,6 m², šířka asi 3 m) tvoří jeden prostor otevřený do krovu:\n<ul><li>\nlinka je podél štítu;\n</li><li>\nvysoké skříně a lednice stojí u vstupu ze schodiště;\n</li><li>\nostrůvek má 3 barové židle;\n</li><li>\njídelní stůl pro 6 je u okna;\n</li><li>\npohovka je naproti krbu.\n</li></ul>\n</li><li>\n<strong>Vstup:</strong> ze schodiště z 1.NP se jde dveřmi v podélné zdi přímo do kuchyně, se 2 stupni po 160 mm jako ve V6. Předsíň (věšák, botník) je ve 2.12 Schodiště a vstup.\n</li><li>\n<strong>Druhá koupelna 2.11</strong> (5,6 m²) vznikla zvětšením WC na 1,72 × 3,1 m: umyvadlo, WC a sprchový kout přes celou šířku vzadu. Dveře vedou ze schodiště. Je bez okna, větrá se rekuperací.\n</li><li>\n<strong>Technická místnost 2.10</strong> (11,8 m², ve V6 15,2 m²) je menší a má tvar L kolem koupelny 2:\n<ul><li>\nu komína je zásobník a rekuperace;\n</li><li>\nv zadní části pod vikýřem je tepelné čerpadlo, pračka a sušička.\n</li><li>\nDveře vedou ze schodiště (za koupelnou 2). Z kuchyně už do ní dveře nevedou, protože u zdi je krb.\n</li></ul>\n</li><li>\n<strong>Podkroví:</strong>\n<ul><li>\n<strong>3.01 Pokoj v podkroví</strong> (20,1 m²) je u západního štítu a vchází se do něj přes průchozí pokoj. Postel stojí čelem ke štítu pod hřebenem, komoda je u příčky.\n</li><li>\n<strong>3.02 Průchozí pokoj</strong> (18,6 m²) je mezi ochozem a pokojem 3.01. Má pohovku pod severní šikminou a psací stolek pod jižní. Obojí dveře jsou u hřebene, cesta vede po ose.\n</li><li>\n<strong>3.03 Ochoz s knihovnou</strong> (17,4 m², ochoz končí na x 14,40, tedy nad krbem). Je na něm:\n<ul><li>\nvýstup z točitých schodů;\n</li><li>\n<strong>knihovna na míru do stropu</strong> podél příčky k průchozímu pokoji, po obou stranách dveří, s policemi po 36 cm a horní hranou podle šikminy (hloubka 32 cm);\n</li><li>\n<strong>2 křesla proti sobě pod hřebenem</strong> (tam je 2,3–2,55 m) s odkládacím stolkem a stojací lampou;\n</li><li>\nnad křesly střešní okno;\n</li><li>\nk obýváku zasklené zábradlí.\n</li></ul>\n</li><li>\nPod okrajem ochozu (x 12,6–14,4) je v obýváku strop 2,50 m. Krb stojí pod ním.\n</li></ul>\n</li><li>\n<strong>Krov:</strong> vazný trám č. 3 křižuje otvor točitých schodů. Nahrazuje ho ocelové táhlo ve výšce +7,80 (stejně jako ve V1).\n</li><li>\n<strong>Střešní okna</strong> (78 × 118, do dvora): pokoj 3.01 2×, průchozí pokoj 2×, ochoz 1×, obývák 2×, kuchyně 1×, schodiště 1×.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,6 m²:</strong>\n<ul><li>\nhlavní trakt 87,0 m²: pokoje 16,8 + 12,7, schody 2,6, chodba 14,1, obývák 23,2, kuchyně 17,6;\n</li><li>\nzadní trakt 64,6 m²: pokoj 14,8, šatna 6,7, koupelna 11,0, technická 11,8, koupelna 2 5,6, schodiště 14,7.\n</li></ul>\n</li><li>\n<strong>Podkroví má 56,1 m²:</strong> 3.01 20,1, 3.02 18,6 a 3.03 17,4 m² (podlahová plocha, velká část je nízká).\n</li><li>\n<strong>Pokoj nad průjezdem N.01</strong> (24,4 m²) je beze změny proti V6.\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Statika:</strong>\n<ul><li>\nnový strop teď sahá přes celé pokoje až po x 14,40;\n</li><li>\npříčky v 2.NP (x 8,80, 11,27, 12,48) už nestojí nad zdmi v přízemí, jsou lehké a stojí na stropě;\n</li><li>\nocelové táhlo místo vazného trámu č. 3;\n</li><li>\nvikýře a nové otvory jako ve V6.\n</li></ul>\n</li><li>\n<strong>Krb:</strong> samostatný průduch v komíně a šikmý kouřovod (asi 0,4 m do strany) musí posoudit kominík.\n</li><li>\n<strong>Koupelna 2 bez okna:</strong> potřebuje nucené větrání.\n</li><li>\n<strong>Podkroví:</strong> točité schody jsou jen do podkroví. Dveře mezi ochozem a 3.02 mají výšku asi 1,80 m, dveře mezi 3.02 a 3.01 asi 2,00 m.\n</li><li>\n<strong>Kolize krovu:</strong> vazný trám č. 2 zasahuje do horní části vestavěné skříně v chodbě (jako ve V6). Skříň je potřeba u stropu zkrátit.\n</li><li>\n<strong>Souhlas stavebního úřadu</strong> se zvětšenými okny do ulice a s vikýři (jako ve V6).\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V7_rekonstrukce.blend</code> (kolekce <code>V7_Rekonstrukce</code>, nábytek je v <code>V7_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V7\\Prasklice_V7_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V7\\vykresy\\</code>\n<ul><li>\nP02 1.NP, P03 2.NP s nábytkem, P04 podkroví;\n</li><li>\nR01 x = 13,4 (krb, komín, technická), R02 x = 12,2 (točité schody, knihovna), R03 y = 3,6 (podkroví a ochoz), R04 x = 18,9 (kuchyně, vstup, schodiště);\n</li><li>\nV01 uliční pohled, V02 dvorní pohled.\n</li></ul>\n</li><li>\n<strong>Pohledy:</strong> <code>bim\\varianty\\V7\\V7_pohled_*.png</code>:\n<ul><li>\nobývák s krbem;\n</li><li>\nkuchyně;\n</li><li>\nochoz s knihovnou;\n</li><li>\nz ochozu do kuchyně;\n</li><li>\nprůchozí pokoj v podkroví;\n</li><li>\npokoj 2.01;\n</li><li>\nkoupelna 2.\n</li></ul>\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b25_varianta7.py</code> (model);\n</li><li>\n<code>scripts\\b26_varianta7_ifc_vykresy.py</code> (IFC a výkresy);\n</li><li>\n<code>scripts\\b27_varianta7_pohledy.py</code> (pohledy, volitelně <code>-- jméno,jméno</code>);\n</li><li>\npak <code>17_export_vykresy.py … V7</code> (PDF).\n</li><li>\nModel se staví z <code>Prasklice_V6_rekonstrukce.blend</code>: nejdřív se smaže načtené IFC V6, jinak dostanou objekty příponu .001.\n</li></ul>\n</li><li>\nFotorealistické vizualizace (Cycles) jako u V6 zatím nejsou.\n</li></ul>",
+   "rendery": {
+    "ulice": "img/V7/ulice.webp",
+    "dvur": "img/V7/dvur.webp",
+    "rez_1np": "img/V7/rez_1np.webp",
+    "rez_2np": "img/V7/rez_2np.webp",
+    "rez_podkrovi": "img/V7/rez_podkrovi.webp"
+   },
+   "patra": [
+    {
+     "kod": "P01",
+     "nazev": "Sklep",
+     "vykres": {
+      "kod": "P01",
+      "nazev": "Půdorys sklepa (řez v −1,30)",
+      "src": "img/stav/vykres_P01.webp",
+      "pdf": "pdf/stav/P01_Pudorys_sklep.pdf"
+     },
+     "zdedeno": true,
+     "rez3d": null,
+     "mistnosti": [
+      {
+       "c": "0.01",
+       "n": "Sklep",
+       "st": "SK",
+       "a": 14.31,
+       "h": 1.98,
+       "z": -2.36
+      }
+     ]
+    },
+    {
+     "kod": "P02",
+     "nazev": "1.NP – přízemí",
+     "vykres": {
+      "kod": "P02",
+      "nazev": "Pudorys 1NP",
+      "src": "img/V7/vykres_P02.webp",
+      "pdf": "pdf/V7/V7_P02_Pudorys_1NP.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V7/rez_1np.webp",
+     "mistnosti": [
+      {
+       "c": "P.01",
+       "n": "Průjezd / garáž",
+       "st": "PR",
+       "a": 23.12,
+       "h": 3.53,
+       "z": -1.23
+      },
+      {
+       "c": "1.01",
+       "n": "Pokoj A",
+       "st": "NP1",
+       "a": 24.08,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.02",
+       "n": "Pokoj B",
+       "st": "NP1",
+       "a": 30.31,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.03",
+       "n": "Chodba",
+       "st": "NP1",
+       "a": 12.82,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.04",
+       "n": "Pokoj D",
+       "st": "NP1",
+       "a": 13.85,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.06",
+       "n": "Zadní trakt 1",
+       "st": "NP1",
+       "a": 16.02,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.07",
+       "n": "Zadní trakt 2",
+       "st": "NP1",
+       "a": 5.42,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.08",
+       "n": "Zadní trakt 3",
+       "st": "NP1",
+       "a": 8.49,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.08a",
+       "n": "WC",
+       "st": "NP1",
+       "a": 2.1,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.09",
+       "n": "Zadní trakt 4",
+       "st": "NP1",
+       "a": 16.55,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.10",
+       "n": "Zadní trakt 5 + schodiště",
+       "st": "NP1",
+       "a": 14.71,
+       "h": 2.44,
+       "z": 0.0
+      }
+     ]
+    },
+    {
+     "kod": "P03",
+     "nazev": "2.NP – patro",
+     "vykres": {
+      "kod": "P03",
+      "nazev": "Pudorys 2NP",
+      "src": "img/V7/vykres_P03.webp",
+      "pdf": "pdf/V7/V7_P03_Pudorys_2NP.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V7/rez_2np.webp",
+     "mistnosti": [
+      {
+       "c": "N.01",
+       "n": "Pokoj nad průjezdem",
+       "st": "NADPR",
+       "a": 24.38,
+       "h": 5.27,
+       "z": 3.03,
+       "mimo": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch."
+      },
+      {
+       "c": "2.01",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 16.76,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.02",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 12.74,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.03",
+       "n": "Točité schody",
+       "st": "NP2",
+       "a": 2.64,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.04",
+       "n": "Chodba",
+       "st": "NP2",
+       "a": 14.06,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.05",
+       "n": "Obývák s jídelnou",
+       "st": "NP2",
+       "a": 23.15,
+       "h": 5.27,
+       "z": 3.03
+      },
+      {
+       "c": "2.06",
+       "n": "Kuchyně s ostrůvkem",
+       "st": "NP2",
+       "a": 17.64,
+       "h": 5.27,
+       "z": 3.03
+      },
+      {
+       "c": "2.07",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 14.76,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.08",
+       "n": "Šatna – špajzka",
+       "st": "NP2",
+       "a": 6.67,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.09",
+       "n": "Koupelna",
+       "st": "NP2",
+       "a": 10.99,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.10",
+       "n": "Technická místnost",
+       "st": "NP2",
+       "a": 11.81,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.11",
+       "n": "Koupelna 2",
+       "st": "NP2",
+       "a": 5.56,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.12",
+       "n": "Schodiště a vstup",
+       "st": "NP2",
+       "a": 14.71,
+       "h": 2.91,
+       "z": 2.71
+      }
+     ]
+    },
+    {
+     "kod": "P04",
+     "nazev": "Podkroví / půda",
+     "vykres": {
+      "kod": "P04",
+      "nazev": "Pudorys podkrovi",
+      "src": "img/V7/vykres_P04.webp",
+      "pdf": "pdf/V7/V7_P04_Pudorys_podkrovi.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V7/rez_podkrovi.webp",
+     "mistnosti": [
+      {
+       "c": "3.01",
+       "n": "Pokoj v podkroví",
+       "st": "PUDA",
+       "a": 20.1,
+       "h": 2.55,
+       "z": 5.75
+      },
+      {
+       "c": "3.02",
+       "n": "Průchozí pokoj",
+       "st": "PUDA",
+       "a": 18.58,
+       "h": 2.55,
+       "z": 5.75
+      },
+      {
+       "c": "3.03",
+       "n": "Ochoz s knihovnou",
+       "st": "PUDA",
+       "a": 17.42,
        "h": 2.55,
        "z": 5.75
       }

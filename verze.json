@@ -297,6 +297,78 @@
       "blend": "blender/Prasklice_V6_rekonstrukce.blend",
       "kolekce": "V6_Rekonstrukce",
       "kolekce_navic": []
+    },
+    {
+      "id": "V7",
+      "nazev": "Varianta 7",
+      "kratky": "V7",
+      "typ": "studie",
+      "datum": "29. 11. 2026",
+      "shrnuti": "Úprava V6: bez špajzu a haly, kuchyně s ostrůvkem jde až k východnímu štítu a ze schodiště se vchází rovnou do ní. Pokoje do ulice jsou o 2,2 m větší, točité schody a krb se posunuly s nimi. V podkroví jsou 2 pokoje za sebou (průchozí a za ním pokoj u štítu) a ochoz u schodů s knihovnou do stropu a 2 křesly. Z WC je druhá koupelna.",
+      "body": [
+        "Hlavní trakt: pokoje do ulice 16,8 m² (2 okna) a 12,7 m² (1 okno), ve V6 9,5 a 11,4 m². Příčky jsou mezi okny, proto +2,18 m místo +2,5 m.",
+        "Obývák s jídelnou 23,2 m² a kuchyně s ostrůvkem 17,6 m² až ke štítu, obojí otevřené do krovu. Linka je podél štítu, lednice a vysoké skříně u vstupu ze schodiště.",
+        "Krb je u komína hned za točitými schody, pod okrajem ochozu. Kouřovod vede šikmo přes zeď do komína.",
+        "Podkroví (+5,75): průchozí pokoj 3.02 (18,6 m²), za ním pokoj 3.01 u štítu (20,1 m²) a ochoz 3.03 (17,4 m²). Na ochozu je knihovna na míru do stropu podle šikminy a 2 křesla pod hřebenem.",
+        "Zadní trakt (+2,71, vikýře): pokoj, šatna, koupelna, menší technická místnost 11,8 m² a koupelna 2 (5,6 m²). Do obou posledních se vchází ze schodiště.",
+        "Krov: vazný trám č. 3 křižuje otvor točitých schodů, nahrazuje ho ocelové táhlo (+7,80)."
+      ],
+      "vykresy": "bim/varianty/V7/vykresy",
+      "mistnosti": "analysis/mistnosti_V7.json",
+      "poznamky": "bim/varianty/V7/V7_poznamky.md",
+      "pohledy": [
+        [
+          "bim/varianty/V7/V7_pohled_obyvak_krb.png",
+          "Obývák do krovu: ochoz s knihovnou, točité schody, krb pod ochozem"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_kuchyne.png",
+          "Od obýváku ke kuchyni s ostrůvkem u štítu"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_vstup_do_kuchyne.png",
+          "Ze schodiště z 1.NP rovnou do kuchyně"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_ochoz_knihovna.png",
+          "Ochoz 3.03: 2 křesla pod hřebenem a knihovna do stropu u dveří do průchozího pokoje"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_z_ochozu_do_kuchyne.png",
+          "Z ochozu dolů na obývák a kuchyni"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_podkrovi_pruchozi.png",
+          "Průchozí pokoj 3.02, za ním pokoj 3.01"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_podkrovi_pokoj_3_01.png",
+          "Pokoj 3.01 u západního štítu"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_pokoj_2_01.png",
+          "Pokoj 2.01 do ulice (2 okna)"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_pokoj_2_02.png",
+          "Pokoj 2.02 do ulice"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_chodba.png",
+          "Chodba s vestavěnými skříněmi"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_zadni_pokoj_vikyr.png",
+          "Pokoj 2.07 v zadním traktu s vikýřem"
+        ],
+        [
+          "bim/varianty/V7/V7_pohled_koupelna_2.png",
+          "Koupelna 2 (ze zvětšeného WC)"
+        ]
+      ],
+      "blend": "blender/Prasklice_V7_rekonstrukce.blend",
+      "kolekce": "V7_Rekonstrukce",
+      "kolekce_navic": []
     }
   ]
 }
