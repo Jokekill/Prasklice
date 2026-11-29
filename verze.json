@@ -437,6 +437,171 @@
       "blend": "blender/Prasklice_V7_rekonstrukce.blend",
       "kolekce": "V7_Rekonstrukce",
       "kolekce_navic": []
+    },
+    {
+      "id": "V8",
+      "nazev": "Varianta 8",
+      "kratky": "V8",
+      "typ": "studie",
+      "datum": "29. 11. 2026",
+      "shrnuti": "Úprava V7 podle náčrtu: kuchyně je částečně uzavřená, s vysokými skříněmi napříč za vstupem, linkou podél štítu a ostrůvkem u uliční zdi. Nad ní je ochoz s knihovnou, na který vede žebřík od vchodu. U komína přibyla špajz, koupelna 2 a technická místnost jsou přeskládané. Točité schody jsou za vazným trámem a pracovna 2.02 je menší. Vikýř je jeden průběžný, okna do ulice jsou jako ve V4 a z ulice vede druhý vchod do bytu ve 2.NP.",
+      "body": [
+        "Kuchyně 17,6 m² se stropem 2,50 m: předsíň 1,2 m u vstupu, vysoké skříně s lednicí do stropu napříč, linka podél štítu až k ulici, ostrůvek 2,6 × 1,0 m u uliční zdi mezi okny.",
+        "Ochoz 3.04 nad celou kuchyní (17,6 m²) s knihovnou na míru podél štítu. Pevný žebřík vede z předsíně vedle vstupních dveří do poklopu.",
+        "Zadní trakt: u podélné zdi špajz 5,4 m² s komínem a pracovní plochou, za ní koupelna 2 (5,6 m²) přes celou šířku, vzadu technická místnost 6,0 m². Do všech se vchází ze schodiště.",
+        "Točité schody jsou o 1,05 m na západ, hned za vazným trámem č. 3. Trám zůstává a táhlo není potřeba.",
+        "Pracovna 2.02 má 11,7 m² (ve V7 12,7 m²). Ochoz 3.03 je širší (23,3 m²), průchozí pokoj 3.02 užší (12,7 m²).",
+        "Jeden průběžný vikýř bez mezery u komína (komín prochází jeho střechou). Okna 2.NP do ulice jsou jako ve V4 (parapet 0,50, nadpraží +5,05) a v přízemí jsou druhé dveře z ulice do bytu ve 2.NP.",
+        "Nutno ověřit: nad poklopem ochozu je jen 0,9–1,4 m (u šikminy), technická místnost je mělká (1,4–1,9 m) a špajz a koupelna 2 potřebují nucené větrání. Výměna průběžného vikýře (13,9 m) potřebuje statický návrh."
+      ],
+      "vykresy": "bim/varianty/V8/vykresy",
+      "mistnosti": "analysis/mistnosti_V8.json",
+      "poznamky": "bim/varianty/V8/V8_poznamky.md",
+      "pohledy": [
+        [
+          "bim/varianty/V8/V8_vizualizace_kuchyne_od_jidelny.png",
+          "Vizualizace: od jídelny ke kuchyni pod ochozem, poloostrov u uliční zdi"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_kuchyne_skrine_ostruvek.png",
+          "Vizualizace: vysoké skříně s lednicí napříč, linka podél štítu"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_obyvak_od_krbu.png",
+          "Vizualizace: od krbu na jídelnu, kuchyni a ochoz s knihovnou"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_obyvak_krb_schody.png",
+          "Vizualizace: obývák, krb a točité schody"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_tocite_schody_za_tramem.png",
+          "Vizualizace: točité schody hned za vazným trámem (trám zůstává)"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_predsin_zebrik.png",
+          "Vizualizace: předsíň u vstupu se žebříkem na ochoz"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_ochoz_nad_kuchyni.png",
+          "Vizualizace: ochoz nad kuchyní s knihovnou podél štítu"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_ochoz_knihovna.png",
+          "Vizualizace: ochoz 3.03 u schodů s knihovnou a křesly"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_z_ochozu_do_obyvaku.png",
+          "Vizualizace: z ochozu přes obývák k ochozu nad kuchyní"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_podkrovi_pruchozi_3_02.png",
+          "Vizualizace: průchozí pokoj 3.02, za ním pokoj 3.01"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_podkrovi_pokoj_3_01.png",
+          "Vizualizace: pokoj 3.01 u západního štítu"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_pracovna_2_02.png",
+          "Vizualizace: pracovna 2.02"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_pokoj_2_01.png",
+          "Vizualizace: pokoj 2.01 do ulice"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_koupelna_2.png",
+          "Vizualizace: koupelna 2 přes celou šířku"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_technicka.png",
+          "Vizualizace: technická místnost pod vikýřem"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_ulice.png",
+          "Vizualizace: z ulice – vyšší okna 2.NP a druhý vchod do bytu (jako V4)"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_dvur_vikyr.png",
+          "Vizualizace: ze dvora na průběžný vikýř"
+        ],
+        [
+          "bim/varianty/V8/V8_vizualizace_dvur_nadhled.png",
+          "Vizualizace: nadhled ze dvora"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_kuchyne.png",
+          "Kuchyně pod ochozem od jídelny"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_kuchyne_skrine.png",
+          "Skříně napříč a linka podél štítu"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_predsin_zebrik.png",
+          "Předsíň se žebříkem"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_ochoz_nad_kuchyni.png",
+          "Ochoz nad kuchyní s knihovnou"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_obyvak_krb.png",
+          "Obývák, krb a točité schody"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_tocite_schody_tram.png",
+          "Točité schody za trámem"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_ochoz_knihovna.png",
+          "Ochoz 3.03 s knihovnou"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_z_ochozu_do_obyvaku.png",
+          "Z ochozu přes obývák"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_podkrovi_pruchozi.png",
+          "Průchozí pokoj 3.02"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_podkrovi_pokoj_3_01.png",
+          "Pokoj 3.01"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_pracovna_2_02.png",
+          "Pracovna 2.02"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_pokoj_2_01.png",
+          "Pokoj 2.01"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_chodba.png",
+          "Chodba"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_spajz.png",
+          "Špajz"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_koupelna_2.png",
+          "Koupelna 2"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_technicka.png",
+          "Technická místnost"
+        ],
+        [
+          "bim/varianty/V8/V8_pohled_zadni_pokoj_vikyr.png",
+          "Pokoj 2.07 s vikýřem"
+        ]
+      ],
+      "blend": "blender/Prasklice_V8_rekonstrukce.blend",
+      "kolekce": "V8_Rekonstrukce",
+      "kolekce_navic": []
     }
   ]
 }
