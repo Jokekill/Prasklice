@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "29. 11. 2026 23:43",
+ "generovano": "30. 11. 2026 11:30",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -6041,6 +6041,759 @@ window.WEB = {
        "n": "Ochoz nad kuchyní",
        "st": "PUDA",
        "a": 17.64,
+       "h": 2.55,
+       "z": 5.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V10",
+   "nazev": "Varianta 10",
+   "kratky": "V10",
+   "typ": "studie",
+   "datum": "30. 11. 2026",
+   "shrnuti": "Úprava V9: strmý žebřík je otočený o 90° a vede rovnou na hranu ochozu nad kuchyní (bez poklopu), řada vysokých skříní v kuchyni je o jednu skříň delší a krb je zapuštěný do niky v podélné zdi přímo před komínem.",
+   "body": [
+    "Strmý žebřík (78°) stojí v obýváku před koncem řady skříní a leze se po něm k východu přes hranu ochozu. Poklop odpadá, štěřiny pokračují nad podlahu ochozu jako madla a nad výstupem je asi 1,9 m.",
+    "Ochoz nad kuchyní je o 0,15 m užší (hrana x 16,95, 16,8 m²), knihovna, křeslo a lampa zůstávají.",
+    "Kuchyně má o jednu vysokou skříň do stropu víc, na místě bývalého žebříku: 5 skříní s lednicí v jedné řadě.",
+    "Krb je zapuštěný do niky 1,70 × 1,70 m v podélné zdi (hloubka 0,22 m), po stranách je místo na polena. Kouřovod vede rovně do komína a plášť nad krbem odpadá.",
+    "Obývák s jídelnou (25,1 m²) je dál celý otevřený do krovu, pohovka je posunutá s krbem.",
+    "Ochoz s knihovnou, točité schody v hale, pracovna a zadní trakt jsou stejné jako ve V9.",
+    "Nutno ověřit: nika oslabuje nosnou zeď a potřebuje překlad (statik), kouřovod musí posoudit kominík a výstup ze žebříku bez poklopu by mohl mít branku v zábradlí."
+   ],
+   "vykresy": [
+    {
+     "kod": "P02",
+     "nazev": "Pudorys 1NP",
+     "src": "img/V10/vykres_P02.webp",
+     "pdf": "pdf/V10/V10_P02_Pudorys_1NP.pdf"
+    },
+    {
+     "kod": "P03",
+     "nazev": "Pudorys 2NP",
+     "src": "img/V10/vykres_P03.webp",
+     "pdf": "pdf/V10/V10_P03_Pudorys_2NP.pdf"
+    },
+    {
+     "kod": "P04",
+     "nazev": "Pudorys podkrovi",
+     "src": "img/V10/vykres_P04.webp",
+     "pdf": "pdf/V10/V10_P04_Pudorys_podkrovi.pdf"
+    },
+    {
+     "kod": "R01",
+     "nazev": "Pricny rez x 13 3 krb zapusteny ve zdi komin spajz koupelna 2 technicka",
+     "src": "img/V10/vykres_R01.webp",
+     "pdf": "pdf/V10/V10_R01_Pricny_rez_x_13_3_krb_zapusteny_ve_zdi_komin_spajz_koupelna_2_technicka.pdf"
+    },
+    {
+     "kod": "R02",
+     "nazev": "Pricny rez x 10 05 tocite schody hala ochoz s knihovnou",
+     "src": "img/V10/vykres_R02.webp",
+     "pdf": "pdf/V10/V10_R02_Pricny_rez_x_10_05_tocite_schody_hala_ochoz_s_knihovnou.pdf"
+    },
+    {
+     "kod": "R03",
+     "nazev": "Podelny rez y 4 4 zebrik na hranu ochozu ochoz s knihovnou obyvak do krovu",
+     "src": "img/V10/vykres_R03.webp",
+     "pdf": "pdf/V10/V10_R03_Podelny_rez_y_4_4_zebrik_na_hranu_ochozu_ochoz_s_knihovnou_obyvak_do_krovu.pdf"
+    },
+    {
+     "kod": "R04",
+     "nazev": "Pricny rez x 17 2 vysoke skrine predsin ochoz nad kuchyni",
+     "src": "img/V10/vykres_R04.webp",
+     "pdf": "pdf/V10/V10_R04_Pricny_rez_x_17_2_vysoke_skrine_predsin_ochoz_nad_kuchyni.pdf"
+    },
+    {
+     "kod": "V01",
+     "nazev": "Pohled ulicni jih",
+     "src": "img/V10/vykres_V01.webp",
+     "pdf": "pdf/V10/V10_V01_Pohled_ulicni_jih.pdf"
+    },
+    {
+     "kod": "V02",
+     "nazev": "Pohled dvorni sever vikyre",
+     "src": "img/V10/vykres_V02.webp",
+     "pdf": "pdf/V10/V10_V02_Pohled_dvorni_sever_vikyre.pdf"
+    }
+   ],
+   "pohledy": [
+    {
+     "src": "img/V10/pohled_1.webp",
+     "nazev": "Vizualizace: krb zapuštěný v nice podélné zdi, přímo před komínem"
+    },
+    {
+     "src": "img/V10/pohled_2.webp",
+     "nazev": "Vizualizace: otočený žebřík vede rovnou na hranu ochozu nad kuchyní"
+    },
+    {
+     "src": "img/V10/pohled_3.webp",
+     "nazev": "Vizualizace: obývák otevřený do krovu mezi oběma ochozy"
+    },
+    {
+     "src": "img/V10/pohled_4.webp",
+     "nazev": "Vizualizace: krb v nice, za ním hala s točitými schody"
+    },
+    {
+     "src": "img/V10/pohled_5.webp",
+     "nazev": "Vizualizace: od jídelny ke kuchyni pod ochozem"
+    },
+    {
+     "src": "img/V10/pohled_6.webp",
+     "nazev": "Vizualizace: z předsíně podél prodloužené řady skříní"
+    },
+    {
+     "src": "img/V10/pohled_7.webp",
+     "nazev": "Vizualizace: od krbu na jídelnu a kuchyni"
+    },
+    {
+     "src": "img/V10/pohled_8.webp",
+     "nazev": "Vizualizace: hala s točitými schody"
+    },
+    {
+     "src": "img/V10/pohled_9.webp",
+     "nazev": "Vizualizace: ochoz nad kuchyní, výstup ze žebříku přes hranu"
+    },
+    {
+     "src": "img/V10/pohled_10.webp",
+     "nazev": "Vizualizace: ochoz nad kuchyní s knihovnou podél štítu"
+    },
+    {
+     "src": "img/V10/pohled_11.webp",
+     "nazev": "Vizualizace: ochoz s knihovnou"
+    },
+    {
+     "src": "img/V10/pohled_12.webp",
+     "nazev": "Vizualizace: z ochozu přes obývák k ochozu nad kuchyní"
+    },
+    {
+     "src": "img/V10/pohled_13.webp",
+     "nazev": "Vizualizace: pokoj 3.01 u západního štítu"
+    },
+    {
+     "src": "img/V10/pohled_14.webp",
+     "nazev": "Vizualizace: pracovna 2.02"
+    },
+    {
+     "src": "img/V10/pohled_15.webp",
+     "nazev": "Vizualizace: pokoj 2.01 do ulice"
+    },
+    {
+     "src": "img/V10/pohled_16.webp",
+     "nazev": "Vizualizace: koupelna 2"
+    },
+    {
+     "src": "img/V10/pohled_17.webp",
+     "nazev": "Vizualizace: technická místnost pod vikýřem"
+    },
+    {
+     "src": "img/V10/pohled_18.webp",
+     "nazev": "Vizualizace: z ulice"
+    },
+    {
+     "src": "img/V10/pohled_19.webp",
+     "nazev": "Vizualizace: nadhled ze dvora"
+    },
+    {
+     "src": "img/V10/pohled_20.webp",
+     "nazev": "Krb zapuštěný ve zdi"
+    },
+    {
+     "src": "img/V10/pohled_21.webp",
+     "nazev": "Žebřík na hranu ochozu"
+    },
+    {
+     "src": "img/V10/pohled_22.webp",
+     "nazev": "Obývák otevřený do krovu"
+    },
+    {
+     "src": "img/V10/pohled_23.webp",
+     "nazev": "Krb a hala se schody"
+    },
+    {
+     "src": "img/V10/pohled_24.webp",
+     "nazev": "Kuchyně pod ochozem"
+    },
+    {
+     "src": "img/V10/pohled_25.webp",
+     "nazev": "Předsíň a řada skříní"
+    },
+    {
+     "src": "img/V10/pohled_26.webp",
+     "nazev": "Hala s točitými schody"
+    },
+    {
+     "src": "img/V10/pohled_27.webp",
+     "nazev": "Ochoz s knihovnou"
+    },
+    {
+     "src": "img/V10/pohled_28.webp",
+     "nazev": "Z ochozu přes obývák"
+    },
+    {
+     "src": "img/V10/pohled_29.webp",
+     "nazev": "Ochoz nad kuchyní"
+    },
+    {
+     "src": "img/V10/pohled_30.webp",
+     "nazev": "Ochoz nad kuchyní k žebříku"
+    },
+    {
+     "src": "img/V10/pohled_31.webp",
+     "nazev": "Pokoj 3.01"
+    },
+    {
+     "src": "img/V10/pohled_32.webp",
+     "nazev": "Pracovna 2.02"
+    },
+    {
+     "src": "img/V10/pohled_33.webp",
+     "nazev": "Pokoj 2.01"
+    },
+    {
+     "src": "img/V10/pohled_34.webp",
+     "nazev": "Chodba"
+    },
+    {
+     "src": "img/V10/pohled_35.webp",
+     "nazev": "Koupelna 2"
+    },
+    {
+     "src": "img/V10/pohled_36.webp",
+     "nazev": "Technická místnost"
+    }
+   ],
+   "mistnosti": [
+    {
+     "c": "0.01",
+     "n": "Sklep",
+     "st": "SK",
+     "a": 14.31,
+     "h": 1.98,
+     "z": -2.36
+    },
+    {
+     "c": "P.01",
+     "n": "Průjezd / garáž",
+     "st": "PR",
+     "a": 23.12,
+     "h": 3.53,
+     "z": -1.23
+    },
+    {
+     "c": "1.01",
+     "n": "Pokoj A",
+     "st": "NP1",
+     "a": 24.08,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.02",
+     "n": "Pokoj B",
+     "st": "NP1",
+     "a": 30.31,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.03",
+     "n": "Chodba",
+     "st": "NP1",
+     "a": 12.82,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.04",
+     "n": "Vstup do bytu 2.NP",
+     "st": "NP1",
+     "a": 13.85,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.06",
+     "n": "Zadní trakt 1",
+     "st": "NP1",
+     "a": 16.02,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.07",
+     "n": "Zadní trakt 2",
+     "st": "NP1",
+     "a": 5.42,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.08",
+     "n": "Zadní trakt 3",
+     "st": "NP1",
+     "a": 8.49,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.08a",
+     "n": "WC",
+     "st": "NP1",
+     "a": 2.1,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.09",
+     "n": "Zadní trakt 4",
+     "st": "NP1",
+     "a": 16.55,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.10",
+     "n": "Schodiště do 2.NP",
+     "st": "NP1",
+     "a": 14.71,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "N.01",
+     "n": "Pokoj nad průjezdem",
+     "st": "NADPR",
+     "a": 24.38,
+     "h": 5.27,
+     "z": 3.03,
+     "mimo": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch."
+    },
+    {
+     "c": "2.01",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 16.76,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.02",
+     "n": "Pracovna",
+     "st": "NP2",
+     "a": 10.25,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.03",
+     "n": "Hala s točitými schody",
+     "st": "NP2",
+     "a": 10.3,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.04",
+     "n": "Chodba",
+     "st": "NP2",
+     "a": 7.97,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.05",
+     "n": "Obývák s jídelnou",
+     "st": "NP2",
+     "a": 25.13,
+     "h": 5.27,
+     "z": 3.03
+    },
+    {
+     "c": "2.06",
+     "n": "Kuchyně s předsíní",
+     "st": "NP2",
+     "a": 16.77,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.07",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 14.76,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.08",
+     "n": "Šatna",
+     "st": "NP2",
+     "a": 6.67,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.09",
+     "n": "Koupelna",
+     "st": "NP2",
+     "a": 10.99,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.10",
+     "n": "Špajz",
+     "st": "NP2",
+     "a": 5.43,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.11",
+     "n": "Koupelna 2",
+     "st": "NP2",
+     "a": 5.65,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.12",
+     "n": "Technická místnost",
+     "st": "NP2",
+     "a": 6.0,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "2.13",
+     "n": "Schodiště a vstup",
+     "st": "NP2",
+     "a": 14.71,
+     "h": 2.91,
+     "z": 2.71
+    },
+    {
+     "c": "3.01",
+     "n": "Pokoj v podkroví",
+     "st": "PUDA",
+     "a": 20.1,
+     "h": 2.55,
+     "z": 5.75
+    },
+    {
+     "c": "3.02",
+     "n": "Ochoz s knihovnou",
+     "st": "PUDA",
+     "a": 26.28,
+     "h": 2.55,
+     "z": 5.75
+    },
+    {
+     "c": "3.03",
+     "n": "Ochoz nad kuchyní",
+     "st": "PUDA",
+     "a": 16.77,
+     "h": 2.55,
+     "z": 5.75
+    }
+   ],
+   "poznamky": "<h2>Rekonstrukce – varianta 10 (studie): úprava V9 – otočený žebřík na hranu ochozu, delší řada skříní, krb zapuštěný ve zdi</h2>\n<p>Zadání (30. 11. 2026), vychází z V9:</p>\n<ul><li>\nstrmý žebřík na ochoz nad kuchyní otočit o 90° a klidně ho vést na okraj ochozu (ochoz se může trochu zúžit);\n</li><li>\nv kuchyni přidat ještě jednu vysokou skříň, aby se řada prodloužila;\n</li><li>\nkrb zapustit do stěny jako designový prvek, aby byl zároveň blíž ke komínu.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8 a V9: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<h3>Co se změnilo proti V9</h3>\n<ul><li>\n<strong>Strmý žebřík otočený o 90°:</strong>\n<ul><li>\nStojí v obýváku těsně před koncem řady vysokých skříní (x 16,31–16,89, y 4,15–4,70). Leze se k východu a vystupuje se rovnou přes hranu ochozu.\n</li><li>\nPoklop ve stropu odpadá. V zábradlí na hraně ochozu je mezera 0,55 m pro výstup a štěřiny žebříku pokračují 1 m nad podlahu ochozu jako madla.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm.\n</li><li>\nNad výstupem je 1,71–2,15 m, uprostřed žebříku 1,93 m (ve V9 1,91 m nad poklopem). Žebřík je proto o kus jižněji než skříně, blíž k hřebeni.\n</li><li>\nPata žebříku nepřekáží: jídelní stůl je u ulice, předsíň zůstává volná.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (16,8 m², ve V9 17,6 m²):</strong> je o 0,15 m užší, hrana je na x 16,95. Knihovna podél štítu, křeslo a lampa jsou beze změny.\n</li><li>\n<strong>Kuchyně s předsíní 2.06 (16,8 m²):</strong> řada vysokých skříní do stropu je o jednu skříň delší (x 16,95–17,55, na místě bývalého žebříku). Za ní je lednice a další 3 skříně až ke štítu.\n</li><li>\n<strong>Krb zapuštěný ve zdi:</strong>\n<ul><li>\nV podélné zdi je nika 1,70 × 1,70 m, hluboká 0,22 m. Zeď je silná 0,45 m, zůstane z ní 0,23 m.\n</li><li>\nKrb je uprostřed niky přímo před komínem (x 12,85–13,95, komín je za zdí na x 12,95–13,45). Z líce zdi vystupuje jen 0,25 m.\n</li><li>\nPo stranách niky je místo na polena.\n</li><li>\nKouřovod vede rovně dozadu přes zeď do komína. Plášť nad krbem odpadá a stěna nad nikou zůstává čistá až do krovu.\n</li><li>\nKrb je o 0,45 m blíž k hale a obývák je díky tomu o něco volnější. Pohovka a stolek jsou posunuté s ním.\n</li></ul>\n</li><li>\n<strong>Obývák s jídelnou 2.05 (25,1 m²)</strong> je dál celý otevřený do krovu (x 12,60–16,95).\n</li><li>\nZbytek je beze změny proti V9: ochoz s knihovnou, točité schody v hale, pracovna, zadní trakt a vikýř.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 25,1, kuchyně 16,8;\n</li><li>\nzadní trakt 64,2 m² jako ve V8 a V9.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 63,2 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 214,6 m².\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Nika pro krb:</strong>\n<ul><li>\nOslabuje nosnou podélnou zeď (0,45 → 0,23 m v šířce 1,70 m). Nad nikou je potřeba překlad. Velikost niky a překlad musí posoudit statik.\n</li><li>\nKouřovod do komína musí posoudit kominík, včetně odstupu od hořlavých hmot.\n</li><li>\nPro zapuštění se hodí krbová vložka s obestavbou z nehořlavého materiálu.\n</li></ul>\n</li><li>\n<strong>Žebřík:</strong>\n<ul><li>\nPři sklonu 78° se leze čelem k žebříku.\n</li><li>\nVýstup přes hranu ochozu je bez poklopu, mezera v zábradlí by mohla mít branku nebo řetěz.\n</li><li>\nPřípadně by šel nahradit schodišťovým žebříkem se střídavými stupni.\n</li></ul>\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 potřebuje průvlak nebo nosnou stěnu (jako ve V9). Hrana stropu nad kuchyní je teď na x 16,95.\n</li><li>\n<strong>Jinak stejné jako ve V9:</strong> technická místnost, špajz, koupelna 2, průběžný vikýř a souhlas stavebního úřadu.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V10_rekonstrukce.blend</code> (kolekce <code>V10_Rekonstrukce</code>, nábytek je v <code>V10_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V10\\Prasklice_V10_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V10\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb v nice, komín), R02 x = 10,05 (točité schody), R03 y = 4,4 (žebřík na hranu ochozu), R04 x = 17,2 (skříně, předsíň, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V10\\V10_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V10\\V10_vizualizace_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b37_varianta10.py</code> (model, staví se z <code>Prasklice_V9_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b38_varianta10_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V10</code>);\n</li><li>\n<code>scripts\\b39_varianta10_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b40_varianta10_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>",
+   "rendery": {
+    "ulice": "img/V10/ulice.webp",
+    "dvur": "img/V10/dvur.webp",
+    "rez_1np": "img/V10/rez_1np.webp",
+    "rez_2np": "img/V10/rez_2np.webp",
+    "rez_podkrovi": "img/V10/rez_podkrovi.webp"
+   },
+   "patra": [
+    {
+     "kod": "P01",
+     "nazev": "Sklep",
+     "vykres": {
+      "kod": "P01",
+      "nazev": "Půdorys sklepa (řez v −1,30)",
+      "src": "img/stav/vykres_P01.webp",
+      "pdf": "pdf/stav/P01_Pudorys_sklep.pdf"
+     },
+     "zdedeno": true,
+     "rez3d": null,
+     "mistnosti": [
+      {
+       "c": "0.01",
+       "n": "Sklep",
+       "st": "SK",
+       "a": 14.31,
+       "h": 1.98,
+       "z": -2.36
+      }
+     ]
+    },
+    {
+     "kod": "P02",
+     "nazev": "1.NP – přízemí",
+     "vykres": {
+      "kod": "P02",
+      "nazev": "Pudorys 1NP",
+      "src": "img/V10/vykres_P02.webp",
+      "pdf": "pdf/V10/V10_P02_Pudorys_1NP.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V10/rez_1np.webp",
+     "mistnosti": [
+      {
+       "c": "P.01",
+       "n": "Průjezd / garáž",
+       "st": "PR",
+       "a": 23.12,
+       "h": 3.53,
+       "z": -1.23
+      },
+      {
+       "c": "1.01",
+       "n": "Pokoj A",
+       "st": "NP1",
+       "a": 24.08,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.02",
+       "n": "Pokoj B",
+       "st": "NP1",
+       "a": 30.31,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.03",
+       "n": "Chodba",
+       "st": "NP1",
+       "a": 12.82,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.04",
+       "n": "Vstup do bytu 2.NP",
+       "st": "NP1",
+       "a": 13.85,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.06",
+       "n": "Zadní trakt 1",
+       "st": "NP1",
+       "a": 16.02,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.07",
+       "n": "Zadní trakt 2",
+       "st": "NP1",
+       "a": 5.42,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.08",
+       "n": "Zadní trakt 3",
+       "st": "NP1",
+       "a": 8.49,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.08a",
+       "n": "WC",
+       "st": "NP1",
+       "a": 2.1,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.09",
+       "n": "Zadní trakt 4",
+       "st": "NP1",
+       "a": 16.55,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.10",
+       "n": "Schodiště do 2.NP",
+       "st": "NP1",
+       "a": 14.71,
+       "h": 2.44,
+       "z": 0.0
+      }
+     ]
+    },
+    {
+     "kod": "P03",
+     "nazev": "2.NP – patro",
+     "vykres": {
+      "kod": "P03",
+      "nazev": "Pudorys 2NP",
+      "src": "img/V10/vykres_P03.webp",
+      "pdf": "pdf/V10/V10_P03_Pudorys_2NP.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V10/rez_2np.webp",
+     "mistnosti": [
+      {
+       "c": "N.01",
+       "n": "Pokoj nad průjezdem",
+       "st": "NADPR",
+       "a": 24.38,
+       "h": 5.27,
+       "z": 3.03,
+       "mimo": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch."
+      },
+      {
+       "c": "2.01",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 16.76,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.02",
+       "n": "Pracovna",
+       "st": "NP2",
+       "a": 10.25,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.03",
+       "n": "Hala s točitými schody",
+       "st": "NP2",
+       "a": 10.3,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.04",
+       "n": "Chodba",
+       "st": "NP2",
+       "a": 7.97,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.05",
+       "n": "Obývák s jídelnou",
+       "st": "NP2",
+       "a": 25.13,
+       "h": 5.27,
+       "z": 3.03
+      },
+      {
+       "c": "2.06",
+       "n": "Kuchyně s předsíní",
+       "st": "NP2",
+       "a": 16.77,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.07",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 14.76,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.08",
+       "n": "Šatna",
+       "st": "NP2",
+       "a": 6.67,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.09",
+       "n": "Koupelna",
+       "st": "NP2",
+       "a": 10.99,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.10",
+       "n": "Špajz",
+       "st": "NP2",
+       "a": 5.43,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.11",
+       "n": "Koupelna 2",
+       "st": "NP2",
+       "a": 5.65,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.12",
+       "n": "Technická místnost",
+       "st": "NP2",
+       "a": 6.0,
+       "h": 2.91,
+       "z": 2.71
+      },
+      {
+       "c": "2.13",
+       "n": "Schodiště a vstup",
+       "st": "NP2",
+       "a": 14.71,
+       "h": 2.91,
+       "z": 2.71
+      }
+     ]
+    },
+    {
+     "kod": "P04",
+     "nazev": "Podkroví / půda",
+     "vykres": {
+      "kod": "P04",
+      "nazev": "Pudorys podkrovi",
+      "src": "img/V10/vykres_P04.webp",
+      "pdf": "pdf/V10/V10_P04_Pudorys_podkrovi.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V10/rez_podkrovi.webp",
+     "mistnosti": [
+      {
+       "c": "3.01",
+       "n": "Pokoj v podkroví",
+       "st": "PUDA",
+       "a": 20.1,
+       "h": 2.55,
+       "z": 5.75
+      },
+      {
+       "c": "3.02",
+       "n": "Ochoz s knihovnou",
+       "st": "PUDA",
+       "a": 26.28,
+       "h": 2.55,
+       "z": 5.75
+      },
+      {
+       "c": "3.03",
+       "n": "Ochoz nad kuchyní",
+       "st": "PUDA",
+       "a": 16.77,
        "h": 2.55,
        "z": 5.75
       }

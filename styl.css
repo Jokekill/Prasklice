@@ -19,6 +19,7 @@
   --c-V7: #8a4fb5;
   --c-V8: #1f8a7a;
   --c-V9: #c0573a;
+  --c-V10: #3a7fa0;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
