@@ -615,8 +615,9 @@
         "Obývák s jídelnou (24,3 m²) je celý otevřený do krovu, mezi ochozy je 4,2 m (ve V8 2,4 m). Krb stojí volně pod krovem.",
         "Točité schody jsou o 1,10 m na západ (otvor mezi vaznými trámy č. 2 a 3, oba zůstávají). Nastupuje se z nové haly 2.03 (10,3 m²), do které ústí chodba a pracovna.",
         "Pracovna 2.02 je obdélník podél ulice (10,3 m²) s dveřmi z haly.",
-        "Strmý žebřík (asi 78°) na ochoz nad kuchyní stojí na západním konci řady vysokých skříní. Předsíň zůstává volná a nad výstupem z poklopu je 1,91 m (ve V8 0,9–1,4 m).",
+        "Strmý žebřík (asi 78°) na ochoz nad kuchyní stojí na západním konci řady vysokých skříní. Předsíň zůstává volná a nad výstupem z poklopu je 1,71 m (ve V8 0,9–1,4 m).",
         "Kuchyně, zadní trakt se špajzem, průběžný vikýř, okna do ulice a druhý vchod z ulice jsou stejné jako ve V8.",
+        "Střecha se nepřekrývá, takže izolace je pod krokvemi: vnitřní šikmina je o 20 cm níž (pod hřebenem 2,35 m) a uliční i podélná zeď končí na vazném trámu, šikmina začíná hned nad ním.",
         "Nutno ověřit: okraj stropu na x 12,60 potřebuje průvlak, žebřík s 78° je strmý (případně schodišťový žebřík se střídavými stupni) a volně stojící plášť krbu musí posoudit kominík."
       ],
       "vykresy": "bim/varianty/V9/vykresy",
@@ -772,12 +773,13 @@
       "datum": "30. 11. 2026",
       "shrnuti": "Úprava V9: strmý žebřík je otočený o 90° a vede rovnou na hranu ochozu nad kuchyní (bez poklopu), řada vysokých skříní v kuchyni je o jednu skříň delší a krb je zapuštěný do niky v podélné zdi přímo před komínem.",
       "body": [
-        "Strmý žebřík (78°) stojí v obýváku před koncem řady skříní a leze se po něm k východu přes hranu ochozu. Poklop odpadá, štěřiny pokračují nad podlahu ochozu jako madla a nad výstupem je asi 1,9 m.",
+        "Strmý žebřík (78°) stojí v obýváku před koncem řady skříní a leze se po něm k východu přes hranu ochozu. Poklop odpadá, štěřiny pokračují nad podlahu ochozu jako madla a nad výstupem je asi 1,7 m.",
         "Ochoz nad kuchyní je o 0,15 m užší (hrana x 16,95, 16,8 m²), knihovna, křeslo a lampa zůstávají.",
         "Kuchyně má o jednu vysokou skříň do stropu víc, na místě bývalého žebříku: 5 skříní s lednicí v jedné řadě.",
         "Krb je zapuštěný do niky 1,70 × 1,70 m v podélné zdi (hloubka 0,22 m), po stranách je místo na polena. Kouřovod vede rovně do komína a plášť nad krbem odpadá.",
         "Obývák s jídelnou (25,1 m²) je dál celý otevřený do krovu, pohovka je posunutá s krbem.",
         "Ochoz s knihovnou, točité schody v hale, pracovna a zadní trakt jsou stejné jako ve V9.",
+        "Střecha se nepřekrývá, takže izolace je pod krokvemi: vnitřní šikmina je o 20 cm níž (pod hřebenem 2,35 m) a uliční i podélná zeď končí na vazném trámu, šikmina začíná hned nad ním.",
         "Nutno ověřit: nika oslabuje nosnou zeď a potřebuje překlad (statik), kouřovod musí posoudit kominík a výstup ze žebříku bez poklopu by mohl mít branku v zábradlí."
       ],
       "vykresy": "bim/varianty/V10/vykresy",
