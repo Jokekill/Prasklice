@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "1. 12. 2026 6:39",
+ "generovano": "1. 12. 2026 9:30",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -5406,6 +5406,34 @@ window.WEB = {
      "nazev": "Detail: hala se schody a chodba s vestavěnými skříněmi"
     },
     {
+     "src": "img/V9/pohled_8.webp",
+     "nazev": "Detail: chodbou k hale a obýváku"
+    },
+    {
+     "src": "img/V9/pohled_9.webp",
+     "nazev": "Detail: podkrovní pokoj 3.01 od postele"
+    },
+    {
+     "src": "img/V9/pohled_10.webp",
+     "nazev": "Detail: zadní pokoj pod vikýřem"
+    },
+    {
+     "src": "img/V9/pohled_11.webp",
+     "nazev": "Detail: koupelna s vanou"
+    },
+    {
+     "src": "img/V9/pohled_12.webp",
+     "nazev": "Detail: zadní hala, příchod po schodech z přízemí"
+    },
+    {
+     "src": "img/V9/pohled_13.webp",
+     "nazev": "Detail: z ulice u vstupu"
+    },
+    {
+     "src": "img/V9/pohled_14.webp",
+     "nazev": "Detail: ze dvora z výšky očí"
+    },
+    {
      "src": "img/V9/pohled_15.webp",
      "nazev": "Vizualizace: obývák otevřený do krovu v celé šířce mezi oběma ochozy"
     },
@@ -6151,6 +6179,62 @@ window.WEB = {
     }
    ],
    "pohledy": [
+    {
+     "src": "img/V10/pohled_1.webp",
+     "nazev": "Detail: od kuchyňské linky přes ostrůvek do obýváku"
+    },
+    {
+     "src": "img/V10/pohled_2.webp",
+     "nazev": "Detail: z pohovky na krb"
+    },
+    {
+     "src": "img/V10/pohled_3.webp",
+     "nazev": "Detail: jídelní stůl u oken do ulice"
+    },
+    {
+     "src": "img/V10/pohled_4.webp",
+     "nazev": "Detail: z ochozu nad kuchyní přes otevřený prostor"
+    },
+    {
+     "src": "img/V10/pohled_5.webp",
+     "nazev": "Detail: točité schody zespodu z haly"
+    },
+    {
+     "src": "img/V10/pohled_6.webp",
+     "nazev": "Detail: z ochozu dolů do haly přes schodiště"
+    },
+    {
+     "src": "img/V10/pohled_7.webp",
+     "nazev": "Detail: hala se schody a chodba s vestavěnými skříněmi"
+    },
+    {
+     "src": "img/V10/pohled_8.webp",
+     "nazev": "Detail: chodbou k hale a obýváku"
+    },
+    {
+     "src": "img/V10/pohled_9.webp",
+     "nazev": "Detail: podkrovní pokoj 3.01 od postele"
+    },
+    {
+     "src": "img/V10/pohled_10.webp",
+     "nazev": "Detail: zadní pokoj pod vikýřem"
+    },
+    {
+     "src": "img/V10/pohled_11.webp",
+     "nazev": "Detail: koupelna s vanou"
+    },
+    {
+     "src": "img/V10/pohled_12.webp",
+     "nazev": "Detail: zadní hala, příchod po schodech z přízemí"
+    },
+    {
+     "src": "img/V10/pohled_13.webp",
+     "nazev": "Detail: z ulice u vstupu"
+    },
+    {
+     "src": "img/V10/pohled_14.webp",
+     "nazev": "Detail: ze dvora z výšky očí"
+    },
     {
      "src": "img/V10/pohled_15.webp",
      "nazev": "Vizualizace: krb zapuštěný v nice podélné zdi, přímo před komínem"
