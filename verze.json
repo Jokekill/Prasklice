@@ -625,6 +625,62 @@
       "poznamky": "bim/varianty/V9/V9_poznamky.md",
       "pohledy": [
         [
+          "bim/varianty/V9/V9_detail_za_kuchynskou_linkou.png",
+          "Detail: od kuchyňské linky přes ostrůvek do obýváku"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_z_pohovky_na_krb.png",
+          "Detail: z pohovky na krb"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_jidelni_stul_k_oknum.png",
+          "Detail: jídelní stůl u oken do ulice"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_ochoz_kuchyne_pres_prostor.png",
+          "Detail: z ochozu nad kuchyní přes otevřený prostor"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_tocite_schody_zespodu.png",
+          "Detail: točité schody zespodu z haly"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_pruhled_do_haly_z_ochozu.png",
+          "Detail: z ochozu dolů do haly přes schodiště"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_chodba_vestavene_skrine.png",
+          "Detail: hala se schody a chodba s vestavěnými skříněmi"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_chodba_k_hale_a_obyvaku.png",
+          "Detail: chodbou k hale a obýváku"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_podkrovi_z_postele.png",
+          "Detail: podkrovní pokoj 3.01 od postele"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_zadni_pokoj_s_vikyrem.png",
+          "Detail: zadní pokoj pod vikýřem"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_koupelna_vana.png",
+          "Detail: koupelna s vanou"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_zadni_hala_prichod_z_prizemi.png",
+          "Detail: zadní hala, příchod po schodech z přízemí"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_ulice_u_vstupu.png",
+          "Detail: z ulice u vstupu"
+        ],
+        [
+          "bim/varianty/V9/V9_detail_dvur_z_terenu.png",
+          "Detail: ze dvora z výšky očí"
+        ],
+        [
           "bim/varianty/V9/V9_vizualizace_obyvak_do_krovu.png",
           "Vizualizace: obývák otevřený do krovu v celé šířce mezi oběma ochozy"
         ],
@@ -786,6 +842,62 @@
       "mistnosti": "analysis/mistnosti_V10.json",
       "poznamky": "bim/varianty/V10/V10_poznamky.md",
       "pohledy": [
+        [
+          "bim/varianty/V10/V10_detail_za_kuchynskou_linkou.png",
+          "Detail: od kuchyňské linky přes ostrůvek do obýváku"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_z_pohovky_na_krb.png",
+          "Detail: z pohovky na krb"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_jidelni_stul_k_oknum.png",
+          "Detail: jídelní stůl u oken do ulice"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_ochoz_kuchyne_pres_prostor.png",
+          "Detail: z ochozu nad kuchyní přes otevřený prostor"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_tocite_schody_zespodu.png",
+          "Detail: točité schody zespodu z haly"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_pruhled_do_haly_z_ochozu.png",
+          "Detail: z ochozu dolů do haly přes schodiště"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_chodba_vestavene_skrine.png",
+          "Detail: hala se schody a chodba s vestavěnými skříněmi"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_chodba_k_hale_a_obyvaku.png",
+          "Detail: chodbou k hale a obýváku"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_podkrovi_z_postele.png",
+          "Detail: podkrovní pokoj 3.01 od postele"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_zadni_pokoj_s_vikyrem.png",
+          "Detail: zadní pokoj pod vikýřem"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_koupelna_vana.png",
+          "Detail: koupelna s vanou"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_zadni_hala_prichod_z_prizemi.png",
+          "Detail: zadní hala, příchod po schodech z přízemí"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_ulice_u_vstupu.png",
+          "Detail: z ulice u vstupu"
+        ],
+        [
+          "bim/varianty/V10/V10_detail_dvur_z_terenu.png",
+          "Detail: ze dvora z výšky očí"
+        ],
         [
           "bim/varianty/V10/V10_vizualizace_krb_ve_zdi.png",
           "Vizualizace: krb zapuštěný v nice podélné zdi, přímo před komínem"

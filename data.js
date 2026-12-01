@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "30. 11. 2026 19:26",
+ "generovano": "1. 12. 2026 6:39",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -5379,138 +5379,166 @@ window.WEB = {
    "pohledy": [
     {
      "src": "img/V9/pohled_1.webp",
-     "nazev": "Vizualizace: obývák otevřený do krovu v celé šířce mezi oběma ochozy"
+     "nazev": "Detail: od kuchyňské linky přes ostrůvek do obýváku"
     },
     {
      "src": "img/V9/pohled_2.webp",
-     "nazev": "Vizualizace: krb pod krovem, za ním hala s točitými schody"
+     "nazev": "Detail: z pohovky na krb"
     },
     {
      "src": "img/V9/pohled_3.webp",
-     "nazev": "Vizualizace: od jídelny ke kuchyni pod ochozem"
+     "nazev": "Detail: jídelní stůl u oken do ulice"
     },
     {
      "src": "img/V9/pohled_4.webp",
-     "nazev": "Vizualizace: strmý žebřík na konci řady vysokých skříní"
+     "nazev": "Detail: z ochozu nad kuchyní přes otevřený prostor"
     },
     {
      "src": "img/V9/pohled_5.webp",
-     "nazev": "Vizualizace: z předsíně podél skříní a žebříku do obýváku"
+     "nazev": "Detail: točité schody zespodu z haly"
     },
     {
      "src": "img/V9/pohled_6.webp",
-     "nazev": "Vizualizace: od krbu na jídelnu a kuchyni"
+     "nazev": "Detail: z ochozu dolů do haly přes schodiště"
     },
     {
      "src": "img/V9/pohled_7.webp",
-     "nazev": "Vizualizace: hala s točitými schody, vlevo pracovna, vpravo chodba"
-    },
-    {
-     "src": "img/V9/pohled_8.webp",
-     "nazev": "Vizualizace: ochoz s knihovnou na místě bývalého pokoje 3.02"
-    },
-    {
-     "src": "img/V9/pohled_9.webp",
-     "nazev": "Vizualizace: z ochozu přes obývák k ochozu nad kuchyní"
-    },
-    {
-     "src": "img/V9/pohled_10.webp",
-     "nazev": "Vizualizace: ochoz nad kuchyní s knihovnou podél štítu"
-    },
-    {
-     "src": "img/V9/pohled_11.webp",
-     "nazev": "Vizualizace: ochoz nad kuchyní, poklop se žebříkem"
-    },
-    {
-     "src": "img/V9/pohled_12.webp",
-     "nazev": "Vizualizace: pokoj 3.01 u západního štítu"
-    },
-    {
-     "src": "img/V9/pohled_13.webp",
-     "nazev": "Vizualizace: pracovna 2.02"
-    },
-    {
-     "src": "img/V9/pohled_14.webp",
-     "nazev": "Vizualizace: pokoj 2.01 do ulice"
+     "nazev": "Detail: hala se schody a chodba s vestavěnými skříněmi"
     },
     {
      "src": "img/V9/pohled_15.webp",
-     "nazev": "Vizualizace: koupelna 2"
+     "nazev": "Vizualizace: obývák otevřený do krovu v celé šířce mezi oběma ochozy"
     },
     {
      "src": "img/V9/pohled_16.webp",
-     "nazev": "Vizualizace: technická místnost pod vikýřem"
+     "nazev": "Vizualizace: krb pod krovem, za ním hala s točitými schody"
     },
     {
      "src": "img/V9/pohled_17.webp",
-     "nazev": "Vizualizace: z ulice"
+     "nazev": "Vizualizace: od jídelny ke kuchyni pod ochozem"
     },
     {
      "src": "img/V9/pohled_18.webp",
-     "nazev": "Vizualizace: nadhled ze dvora"
+     "nazev": "Vizualizace: strmý žebřík na konci řady vysokých skříní"
     },
     {
      "src": "img/V9/pohled_19.webp",
-     "nazev": "Obývák otevřený do krovu"
+     "nazev": "Vizualizace: z předsíně podél skříní a žebříku do obýváku"
     },
     {
      "src": "img/V9/pohled_20.webp",
-     "nazev": "Krb a hala se schody"
+     "nazev": "Vizualizace: od krbu na jídelnu a kuchyni"
     },
     {
      "src": "img/V9/pohled_21.webp",
-     "nazev": "Kuchyně pod ochozem"
+     "nazev": "Vizualizace: hala s točitými schody, vlevo pracovna, vpravo chodba"
     },
     {
      "src": "img/V9/pohled_22.webp",
-     "nazev": "Žebřík u skříní"
+     "nazev": "Vizualizace: ochoz s knihovnou na místě bývalého pokoje 3.02"
     },
     {
      "src": "img/V9/pohled_23.webp",
-     "nazev": "Předsíň se žebříkem"
+     "nazev": "Vizualizace: z ochozu přes obývák k ochozu nad kuchyní"
     },
     {
      "src": "img/V9/pohled_24.webp",
-     "nazev": "Hala s točitými schody"
+     "nazev": "Vizualizace: ochoz nad kuchyní s knihovnou podél štítu"
     },
     {
      "src": "img/V9/pohled_25.webp",
-     "nazev": "Ochoz s knihovnou"
+     "nazev": "Vizualizace: ochoz nad kuchyní, poklop se žebříkem"
     },
     {
      "src": "img/V9/pohled_26.webp",
-     "nazev": "Z ochozu přes obývák"
+     "nazev": "Vizualizace: pokoj 3.01 u západního štítu"
     },
     {
      "src": "img/V9/pohled_27.webp",
-     "nazev": "Ochoz nad kuchyní"
+     "nazev": "Vizualizace: pracovna 2.02"
     },
     {
      "src": "img/V9/pohled_28.webp",
-     "nazev": "Ochoz nad kuchyní k poklopu"
+     "nazev": "Vizualizace: pokoj 2.01 do ulice"
     },
     {
      "src": "img/V9/pohled_29.webp",
-     "nazev": "Pokoj 3.01"
+     "nazev": "Vizualizace: koupelna 2"
     },
     {
      "src": "img/V9/pohled_30.webp",
-     "nazev": "Pracovna 2.02"
+     "nazev": "Vizualizace: technická místnost pod vikýřem"
     },
     {
      "src": "img/V9/pohled_31.webp",
-     "nazev": "Pokoj 2.01"
+     "nazev": "Vizualizace: z ulice"
     },
     {
      "src": "img/V9/pohled_32.webp",
-     "nazev": "Chodba"
+     "nazev": "Vizualizace: nadhled ze dvora"
     },
     {
      "src": "img/V9/pohled_33.webp",
-     "nazev": "Koupelna 2"
+     "nazev": "Obývák otevřený do krovu"
     },
     {
      "src": "img/V9/pohled_34.webp",
+     "nazev": "Krb a hala se schody"
+    },
+    {
+     "src": "img/V9/pohled_35.webp",
+     "nazev": "Kuchyně pod ochozem"
+    },
+    {
+     "src": "img/V9/pohled_36.webp",
+     "nazev": "Žebřík u skříní"
+    },
+    {
+     "src": "img/V9/pohled_37.webp",
+     "nazev": "Předsíň se žebříkem"
+    },
+    {
+     "src": "img/V9/pohled_38.webp",
+     "nazev": "Hala s točitými schody"
+    },
+    {
+     "src": "img/V9/pohled_39.webp",
+     "nazev": "Ochoz s knihovnou"
+    },
+    {
+     "src": "img/V9/pohled_40.webp",
+     "nazev": "Z ochozu přes obývák"
+    },
+    {
+     "src": "img/V9/pohled_41.webp",
+     "nazev": "Ochoz nad kuchyní"
+    },
+    {
+     "src": "img/V9/pohled_42.webp",
+     "nazev": "Ochoz nad kuchyní k poklopu"
+    },
+    {
+     "src": "img/V9/pohled_43.webp",
+     "nazev": "Pokoj 3.01"
+    },
+    {
+     "src": "img/V9/pohled_44.webp",
+     "nazev": "Pracovna 2.02"
+    },
+    {
+     "src": "img/V9/pohled_45.webp",
+     "nazev": "Pokoj 2.01"
+    },
+    {
+     "src": "img/V9/pohled_46.webp",
+     "nazev": "Chodba"
+    },
+    {
+     "src": "img/V9/pohled_47.webp",
+     "nazev": "Koupelna 2"
+    },
+    {
+     "src": "img/V9/pohled_48.webp",
      "nazev": "Technická místnost"
     }
    ],
@@ -5749,7 +5777,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>Rekonstrukce – varianta 9 (studie): úprava V8 – bez pokoje 3.02, delší ochoz s knihovnou, obývák celý do krovu, žebřík u skříní</h2>\n<p>Zadání (29. 11. 2026), vychází z V8:</p>\n<ul><li>\nprůchozí pokoj 3.02 v podkroví se ruší a ochoz s knihovnou se o něj posouvá na západ;\n</li><li>\nposunout i točité schody: kuchyně s obývákem má teď málo volného prostoru až do krovu, to je potřeba zlepšit;\n</li><li>\nstrmý žebřík na ochoz nad kuchyní má stát na vyznačeném místě, tedy na západním konci řady vysokých skříní.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<p><strong>Střecha se nepřekrývá:</strong> tepelná izolace je mezi krokvemi a pod nimi, se sádrokartonem. Vnitřní šikmina je proto o 0,20 m níž než spodní líc stávající střechy (svisle 0,45 m pod horním lícem krytiny). Uliční fasáda a podélná zeď končí na koruně +5,65 (horní líc vazných trámů) a šikmina začíná hned nad ní. Pod hřebenem je v podkroví 2,35 m, na y 2,0 1,16 m, na y 4,5 1,67 m a na y 5,0 1,28 m. Plný strop 2 m je jen v pásu asi 0,9 m u hřebene.</p>\n<h3>Co se změnilo proti V8</h3>\n<ul><li>\n<strong>Ochoz s knihovnou 3.02 (26,3 m², ve V8 jako 3.03 23,3 m²):</strong>\n<ul><li>\nSahá od pokoje 3.01 (příčka na x 7,95) po x 12,60. Průchozí pokoj 3.02 zanikl.\n</li><li>\nKnihovna na míru do stropu je na příčce k pokoji 3.01, po obou stranách dveří. Pod jižní šikminou je psací stolek.\n</li><li>\nDvě křesla, stolek a lampa jsou pod hřebenem u hrany do obýváku.\n</li><li>\nPokoj 3.01 je beze změny a vchází se do něj z ochozu.\n</li></ul>\n</li><li>\n<strong>Obývák otevřený do krovu v celé šířce:</strong>\n<ul><li>\nHrana ochozu ustoupila z x 14,40 na x 12,60 (líc stěny pracovny).\n</li><li>\nMezi ochozem a ochozem nad kuchyní je volný prostor až do krovu 4,2 m (ve V8 2,4 m). Do krovu jde celý obývák s jídelnou (24,3 m²), dřív jen jeho část.\n</li><li>\nKrb stojí volně pod krovem a jeho plášť končí nad kouřovodem (+5,48).\n</li></ul>\n</li><li>\n<strong>Točité schody:</strong>\n<ul><li>\nJsou o 1,10 m dál na západ (střed x 10,05, y 4,30). Otvor ve stropu x 9,30–10,80 leží mezi vaznými trámy č. 2 a 3, oba zůstávají.\n</li><li>\nNastupuje se z nové <strong>haly 2.03 (10,3 m²)</strong>. Hala je pod ochozem (strop 2,50 m) a spojuje chodbu, pracovnu a obývák.\n</li><li>\nParametry jsou stejné (D 1,40, 13 × 209 mm). Nad výstupem na ochoz je 2,31 m (s izolací pod krokvemi).\n</li><li>\nOtvor má zábradlí ze všech stran kromě výstupu na jihozápadě.\n</li></ul>\n</li><li>\n<strong>Pracovna 2.02 (10,3 m², ve V8 11,7 m²):</strong>\n<ul><li>\nJe to obdélník 3,56 × 2,88 m podél ulice s 1 oknem.\n</li><li>\nDveře vedou z haly. Je v ní stůl pod oknem, regál, rozkládací pohovka a knihovna.\n</li></ul>\n</li><li>\n<strong>Chodba 2.04</strong> vede od pokoje nad průjezdem podél vestavěných skříní a ústí do haly se schody.\n</li><li>\n<strong>Strmý žebřík na ochoz nad kuchyní:</strong>\n<ul><li>\nStojí na místě z náčrtu, v řadě vysokých skříní na jejich západním konci (x 16,92–17,47), takže předsíň zůstává volná.\n</li><li>\nSklon je asi 78°. Pata je v předsíni, nahoru se leze směrem k jihu a z poklopu se vystupuje dopředu pod hřebenem.\n</li><li>\nNad výstupem je 1,71 m (s izolací pod krokvemi), ve V8 to bylo 0,9–1,4 m u šikminy.\n</li><li>\nPoklop 0,66 × 0,85 m má zábradlí z východu a severu, ze západu je hrana ochozu se zábradlím.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (17,6 m²):</strong> knihovna podél štítu jde až k severní šikmině. Křeslo a lampa zůstávají.\n</li><li>\n<strong>Předsíň:</strong> botník je vedle dveří u vysokých skříní.\n</li><li>\nZbytek (kuchyně, zadní trakt se špajzem, průběžný vikýř, okna do ulice, druhý vchod z ulice) je beze změny proti V8.\n</li><li>\n<strong>Střešní okna:</strong> 2 jsou nad ochozem, 3 nad obývákem, 1 nad kuchyní a 1 nad schodištěm.\n</li><li>\n<strong>Krov:</strong> nekoliduje s ničím novým. Zůstává jen kolize vazného trámu č. 2 s vestavěnou skříní v chodbě (jako ve V7 a V8).\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt 87,2 m²: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 24,3, kuchyně 17,6;\n</li><li>\nzadní trakt 64,2 m²: stejný jako ve V8.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 64,0 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 17,6 m² (podlahová plocha, velká část je nízká).\n</li><li>\n<strong>Pokoj nad průjezdem N.01</strong> (24,4 m²) je beze změny.\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Žebřík:</strong> při sklonu kolem 78° se leze čelem k žebříku. Je potřeba posoudit, jestli pro běžné používání nestačí jen madla, nebo jestli není vhodnější schodišťový žebřík (střídavé stupně).\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 leží na stěně pracovny (lehká příčka), potřebuje průvlak nebo nosnou stěnu. Statika stropu nad kuchyní je stejná jako ve V8.\n</li><li>\n<strong>Krb:</strong> volně stojící plášť pod krovem a kouřovod do komína musí posoudit kominík.\n</li><li>\n<strong>Technická místnost, špajz, koupelna 2 a průběžný vikýř</strong> jako ve V8: mělká technická místnost, nucené větrání, výměna vikýře přes 13,9 m a prostup komína.\n</li><li>\n<strong>Souhlas stavebního úřadu</strong> stejně jako ve V8.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V9_rekonstrukce.blend</code> (kolekce <code>V9_Rekonstrukce</code>, nábytek je v <code>V9_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V9\\Prasklice_V9_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V9\\vykresy\\</code>\n<ul><li>\nP02 1.NP, P03 2.NP s nábytkem, P04 podkroví s oběma ochozy;\n</li><li>\nR01 x = 13,8 (obývák do krovu, krb, špajz, koupelna 2, technická), R02 x = 10,05 (točité schody, hala, ochoz), R03 y = 3,6, R04 x = 17,2 (strmý žebřík u skříní, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V9\\V9_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V9\\V9_vizualizace_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b33_varianta9.py</code> (model, staví se z <code>Prasklice_V8_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b34_varianta9_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V9</code>);\n</li><li>\n<code>scripts\\b35_varianta9_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b36_varianta9_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>",
+   "poznamky": "<h2>Rekonstrukce – varianta 9 (studie): úprava V8 – bez pokoje 3.02, delší ochoz s knihovnou, obývák celý do krovu, žebřík u skříní</h2>\n<p>Zadání (29. 11. 2026), vychází z V8:</p>\n<ul><li>\nprůchozí pokoj 3.02 v podkroví se ruší a ochoz s knihovnou se o něj posouvá na západ;\n</li><li>\nposunout i točité schody: kuchyně s obývákem má teď málo volného prostoru až do krovu, to je potřeba zlepšit;\n</li><li>\nstrmý žebřík na ochoz nad kuchyní má stát na vyznačeném místě, tedy na západním konci řady vysokých skříní.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<p><strong>Střecha se nepřekrývá:</strong> tepelná izolace je mezi krokvemi a pod nimi, se sádrokartonem. Vnitřní šikmina je proto o 0,20 m níž než spodní líc stávající střechy (svisle 0,45 m pod horním lícem krytiny). Uliční fasáda a podélná zeď končí na koruně +5,65 (horní líc vazných trámů) a šikmina začíná hned nad ní. Pod hřebenem je v podkroví 2,35 m, na y 2,0 1,16 m, na y 4,5 1,67 m a na y 5,0 1,28 m. Plný strop 2 m je jen v pásu asi 0,9 m u hřebene. Příčky zadního traktu končí u podélné zdi pod spodním lícem pozednice a vestavěné skříně v chodbě pod spodním lícem vazných trámů (+5,44), takže se s krovem nekříží.</p>\n<h3>Co se změnilo proti V8</h3>\n<ul><li>\n<strong>Ochoz s knihovnou 3.02 (26,3 m², ve V8 jako 3.03 23,3 m²):</strong>\n<ul><li>\nSahá od pokoje 3.01 (příčka na x 7,95) po x 12,60. Průchozí pokoj 3.02 zanikl.\n</li><li>\nKnihovna na míru do stropu je na příčce k pokoji 3.01, po obou stranách dveří. Pod jižní šikminou je psací stolek.\n</li><li>\nDvě křesla, stolek a lampa jsou pod hřebenem u hrany do obýváku.\n</li><li>\nPokoj 3.01 je beze změny a vchází se do něj z ochozu.\n</li></ul>\n</li><li>\n<strong>Obývák otevřený do krovu v celé šířce:</strong>\n<ul><li>\nHrana ochozu ustoupila z x 14,40 na x 12,60 (líc stěny pracovny).\n</li><li>\nMezi ochozem a ochozem nad kuchyní je volný prostor až do krovu 4,2 m (ve V8 2,4 m). Do krovu jde celý obývák s jídelnou (24,3 m²), dřív jen jeho část.\n</li><li>\nKrb stojí volně pod krovem a jeho plášť končí nad kouřovodem (+5,48).\n</li></ul>\n</li><li>\n<strong>Točité schody:</strong>\n<ul><li>\nJsou o 1,10 m dál na západ (střed x 10,05, y 4,30). Otvor ve stropu x 9,30–10,80 leží mezi vaznými trámy č. 2 a 3, oba zůstávají.\n</li><li>\nNastupuje se z nové <strong>haly 2.03 (10,3 m²)</strong>. Hala je pod ochozem (strop 2,50 m) a spojuje chodbu, pracovnu a obývák.\n</li><li>\nParametry jsou stejné (D 1,40, 13 × 209 mm). Nad výstupem na ochoz je 2,31 m (s izolací pod krokvemi).\n</li><li>\nOtvor má zábradlí ze všech stran kromě výstupu na jihozápadě.\n</li></ul>\n</li><li>\n<strong>Pracovna 2.02 (10,3 m², ve V8 11,7 m²):</strong>\n<ul><li>\nJe to obdélník 3,56 × 2,88 m podél ulice s 1 oknem.\n</li><li>\nDveře vedou z haly. Je v ní stůl pod oknem, regál, rozkládací pohovka a knihovna.\n</li></ul>\n</li><li>\n<strong>Chodba 2.04</strong> vede od pokoje nad průjezdem podél vestavěných skříní a ústí do haly se schody.\n</li><li>\n<strong>Strmý žebřík na ochoz nad kuchyní:</strong>\n<ul><li>\nStojí na místě z náčrtu, v řadě vysokých skříní na jejich západním konci (x 16,92–17,47), takže předsíň zůstává volná.\n</li><li>\nSklon je asi 78°. Pata je v předsíni, nahoru se leze směrem k jihu a z poklopu se vystupuje dopředu pod hřebenem.\n</li><li>\nNad výstupem je 1,71 m (s izolací pod krokvemi), ve V8 to bylo 0,9–1,4 m u šikminy.\n</li><li>\nPoklop 0,66 × 0,85 m má zábradlí z východu a severu, ze západu je hrana ochozu se zábradlím.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (17,6 m²):</strong> knihovna podél štítu jde až k severní šikmině. Křeslo a lampa zůstávají.\n</li><li>\n<strong>Předsíň:</strong> botník je vedle dveří u vysokých skříní.\n</li><li>\nZbytek (kuchyně, zadní trakt se špajzem, průběžný vikýř, okna do ulice, druhý vchod z ulice) je beze změny proti V8.\n</li><li>\n<strong>Střešní okna:</strong> 2 jsou nad ochozem, 3 nad obývákem, 1 nad kuchyní a 1 nad schodištěm.\n</li><li>\n<strong>Krov:</strong> nekoliduje s ničím novým. Zůstává jen kolize vazného trámu č. 2 s vestavěnou skříní v chodbě (jako ve V7 a V8).\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt 87,2 m²: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 24,3, kuchyně 17,6;\n</li><li>\nzadní trakt 64,2 m²: stejný jako ve V8.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 64,0 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 17,6 m² (podlahová plocha, velká část je nízká).\n</li><li>\n<strong>Pokoj nad průjezdem N.01</strong> (24,4 m²) je beze změny.\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Žebřík:</strong> při sklonu kolem 78° se leze čelem k žebříku. Je potřeba posoudit, jestli pro běžné používání nestačí jen madla, nebo jestli není vhodnější schodišťový žebřík (střídavé stupně).\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 leží na stěně pracovny (lehká příčka), potřebuje průvlak nebo nosnou stěnu. Statika stropu nad kuchyní je stejná jako ve V8.\n</li><li>\n<strong>Krb:</strong> volně stojící plášť pod krovem a kouřovod do komína musí posoudit kominík.\n</li><li>\n<strong>Technická místnost, špajz, koupelna 2 a průběžný vikýř</strong> jako ve V8: mělká technická místnost, nucené větrání, výměna vikýře přes 13,9 m a prostup komína.\n</li><li>\n<strong>Souhlas stavebního úřadu</strong> stejně jako ve V8.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V9_rekonstrukce.blend</code> (kolekce <code>V9_Rekonstrukce</code>, nábytek je v <code>V9_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V9\\Prasklice_V9_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V9\\vykresy\\</code>\n<ul><li>\nP02 1.NP, P03 2.NP s nábytkem, P04 podkroví s oběma ochozy;\n</li><li>\nR01 x = 13,8 (obývák do krovu, krb, špajz, koupelna 2, technická), R02 x = 10,05 (točité schody, hala, ochoz), R03 y = 3,6, R04 x = 17,2 (strmý žebřík u skříní, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V9\\V9_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V9\\V9_vizualizace_*.png</code>.\n</li><li>\n<strong>Detailní vizualizace (Cycles, 2880 × 1800, druhá sada z nových míst):</strong> <code>bim\\varianty\\V9\\V9_detail_*.png</code> (skript vizualizací s <code>-- detail</code>).\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b33_varianta9.py</code> (model, staví se z <code>Prasklice_V8_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b34_varianta9_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V9</code>);\n</li><li>\n<code>scripts\\b35_varianta9_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b36_varianta9_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>",
    "rendery": {
     "ulice": "img/V9/ulice.webp",
     "dvur": "img/V9/dvur.webp",
@@ -6124,147 +6152,147 @@ window.WEB = {
    ],
    "pohledy": [
     {
-     "src": "img/V10/pohled_1.webp",
+     "src": "img/V10/pohled_15.webp",
      "nazev": "Vizualizace: krb zapuštěný v nice podélné zdi, přímo před komínem"
     },
     {
-     "src": "img/V10/pohled_2.webp",
+     "src": "img/V10/pohled_16.webp",
      "nazev": "Vizualizace: otočený žebřík vede rovnou na hranu ochozu nad kuchyní"
     },
     {
-     "src": "img/V10/pohled_3.webp",
+     "src": "img/V10/pohled_17.webp",
      "nazev": "Vizualizace: obývák otevřený do krovu mezi oběma ochozy"
     },
     {
-     "src": "img/V10/pohled_4.webp",
+     "src": "img/V10/pohled_18.webp",
      "nazev": "Vizualizace: krb v nice, za ním hala s točitými schody"
     },
     {
-     "src": "img/V10/pohled_5.webp",
+     "src": "img/V10/pohled_19.webp",
      "nazev": "Vizualizace: od jídelny ke kuchyni pod ochozem"
     },
     {
-     "src": "img/V10/pohled_6.webp",
+     "src": "img/V10/pohled_20.webp",
      "nazev": "Vizualizace: z předsíně podél prodloužené řady skříní"
     },
     {
-     "src": "img/V10/pohled_7.webp",
+     "src": "img/V10/pohled_21.webp",
      "nazev": "Vizualizace: od krbu na jídelnu a kuchyni"
     },
     {
-     "src": "img/V10/pohled_8.webp",
+     "src": "img/V10/pohled_22.webp",
      "nazev": "Vizualizace: hala s točitými schody"
     },
     {
-     "src": "img/V10/pohled_9.webp",
+     "src": "img/V10/pohled_23.webp",
      "nazev": "Vizualizace: ochoz nad kuchyní, výstup ze žebříku přes hranu"
     },
     {
-     "src": "img/V10/pohled_10.webp",
+     "src": "img/V10/pohled_24.webp",
      "nazev": "Vizualizace: ochoz nad kuchyní s knihovnou podél štítu"
     },
     {
-     "src": "img/V10/pohled_11.webp",
+     "src": "img/V10/pohled_25.webp",
      "nazev": "Vizualizace: ochoz s knihovnou"
     },
     {
-     "src": "img/V10/pohled_12.webp",
+     "src": "img/V10/pohled_26.webp",
      "nazev": "Vizualizace: z ochozu přes obývák k ochozu nad kuchyní"
     },
     {
-     "src": "img/V10/pohled_13.webp",
+     "src": "img/V10/pohled_27.webp",
      "nazev": "Vizualizace: pokoj 3.01 u západního štítu"
     },
     {
-     "src": "img/V10/pohled_14.webp",
+     "src": "img/V10/pohled_28.webp",
      "nazev": "Vizualizace: pracovna 2.02"
     },
     {
-     "src": "img/V10/pohled_15.webp",
+     "src": "img/V10/pohled_29.webp",
      "nazev": "Vizualizace: pokoj 2.01 do ulice"
     },
     {
-     "src": "img/V10/pohled_16.webp",
+     "src": "img/V10/pohled_30.webp",
      "nazev": "Vizualizace: koupelna 2"
     },
     {
-     "src": "img/V10/pohled_17.webp",
+     "src": "img/V10/pohled_31.webp",
      "nazev": "Vizualizace: technická místnost pod vikýřem"
     },
     {
-     "src": "img/V10/pohled_18.webp",
+     "src": "img/V10/pohled_32.webp",
      "nazev": "Vizualizace: z ulice"
     },
     {
-     "src": "img/V10/pohled_19.webp",
+     "src": "img/V10/pohled_33.webp",
      "nazev": "Vizualizace: nadhled ze dvora"
     },
     {
-     "src": "img/V10/pohled_20.webp",
+     "src": "img/V10/pohled_34.webp",
      "nazev": "Krb zapuštěný ve zdi"
     },
     {
-     "src": "img/V10/pohled_21.webp",
+     "src": "img/V10/pohled_35.webp",
      "nazev": "Žebřík na hranu ochozu"
     },
     {
-     "src": "img/V10/pohled_22.webp",
+     "src": "img/V10/pohled_36.webp",
      "nazev": "Obývák otevřený do krovu"
     },
     {
-     "src": "img/V10/pohled_23.webp",
+     "src": "img/V10/pohled_37.webp",
      "nazev": "Krb a hala se schody"
     },
     {
-     "src": "img/V10/pohled_24.webp",
+     "src": "img/V10/pohled_38.webp",
      "nazev": "Kuchyně pod ochozem"
     },
     {
-     "src": "img/V10/pohled_25.webp",
+     "src": "img/V10/pohled_39.webp",
      "nazev": "Předsíň a řada skříní"
     },
     {
-     "src": "img/V10/pohled_26.webp",
+     "src": "img/V10/pohled_40.webp",
      "nazev": "Hala s točitými schody"
     },
     {
-     "src": "img/V10/pohled_27.webp",
+     "src": "img/V10/pohled_41.webp",
      "nazev": "Ochoz s knihovnou"
     },
     {
-     "src": "img/V10/pohled_28.webp",
+     "src": "img/V10/pohled_42.webp",
      "nazev": "Z ochozu přes obývák"
     },
     {
-     "src": "img/V10/pohled_29.webp",
+     "src": "img/V10/pohled_43.webp",
      "nazev": "Ochoz nad kuchyní"
     },
     {
-     "src": "img/V10/pohled_30.webp",
+     "src": "img/V10/pohled_44.webp",
      "nazev": "Ochoz nad kuchyní k žebříku"
     },
     {
-     "src": "img/V10/pohled_31.webp",
+     "src": "img/V10/pohled_45.webp",
      "nazev": "Pokoj 3.01"
     },
     {
-     "src": "img/V10/pohled_32.webp",
+     "src": "img/V10/pohled_46.webp",
      "nazev": "Pracovna 2.02"
     },
     {
-     "src": "img/V10/pohled_33.webp",
+     "src": "img/V10/pohled_47.webp",
      "nazev": "Pokoj 2.01"
     },
     {
-     "src": "img/V10/pohled_34.webp",
+     "src": "img/V10/pohled_48.webp",
      "nazev": "Chodba"
     },
     {
-     "src": "img/V10/pohled_35.webp",
+     "src": "img/V10/pohled_49.webp",
      "nazev": "Koupelna 2"
     },
     {
-     "src": "img/V10/pohled_36.webp",
+     "src": "img/V10/pohled_50.webp",
      "nazev": "Technická místnost"
     }
    ],
@@ -6503,7 +6531,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>Rekonstrukce – varianta 10 (studie): úprava V9 – otočený žebřík na hranu ochozu, delší řada skříní, krb zapuštěný ve zdi</h2>\n<p>Zadání (30. 11. 2026), vychází z V9:</p>\n<ul><li>\nstrmý žebřík na ochoz nad kuchyní otočit o 90° a klidně ho vést na okraj ochozu (ochoz se může trochu zúžit);\n</li><li>\nv kuchyni přidat ještě jednu vysokou skříň, aby se řada prodloužila;\n</li><li>\nkrb zapustit do stěny jako designový prvek, aby byl zároveň blíž ke komínu.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8 a V9: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<p><strong>Střecha se nepřekrývá:</strong> tepelná izolace je mezi krokvemi a pod nimi, se sádrokartonem. Vnitřní šikmina je proto o 0,20 m níž než spodní líc stávající střechy (svisle 0,45 m pod horním lícem krytiny). Uliční fasáda a podélná zeď končí na koruně +5,65 (horní líc vazných trámů) a šikmina začíná hned nad ní. Pod hřebenem je v podkroví 2,35 m, na y 2,0 1,16 m, na y 4,5 1,67 m a na y 5,0 1,28 m. Plný strop 2 m je jen v pásu asi 0,9 m u hřebene.</p>\n<h3>Co se změnilo proti V9</h3>\n<ul><li>\n<strong>Strmý žebřík otočený o 90°:</strong>\n<ul><li>\nStojí v obýváku těsně před koncem řady vysokých skříní (x 16,31–16,89, y 4,15–4,70). Leze se k východu a vystupuje se rovnou přes hranu ochozu.\n</li><li>\nPoklop ve stropu odpadá. V zábradlí na hraně ochozu je mezera 0,55 m pro výstup a štěřiny žebříku pokračují 1 m nad podlahu ochozu jako madla.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm.\n</li><li>\nNad výstupem je 1,51–1,95 m, uprostřed žebříku 1,73 m (ve V9 1,71 m nad poklopem), včetně izolace pod krokvemi. Žebřík je proto o kus jižněji než skříně, blíž k hřebeni.\n</li><li>\nPata žebříku nepřekáží: jídelní stůl je u ulice, předsíň zůstává volná.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (16,8 m², ve V9 17,6 m²):</strong> je o 0,15 m užší, hrana je na x 16,95. Knihovna podél štítu, křeslo a lampa jsou beze změny.\n</li><li>\n<strong>Kuchyně s předsíní 2.06 (16,8 m²):</strong> řada vysokých skříní do stropu je o jednu skříň delší (x 16,95–17,55, na místě bývalého žebříku). Za ní je lednice a další 3 skříně až ke štítu.\n</li><li>\n<strong>Krb zapuštěný ve zdi:</strong>\n<ul><li>\nV podélné zdi je nika 1,70 × 1,70 m, hluboká 0,22 m. Zeď je silná 0,45 m, zůstane z ní 0,23 m.\n</li><li>\nKrb je uprostřed niky přímo před komínem (x 12,85–13,95, komín je za zdí na x 12,95–13,45). Z líce zdi vystupuje jen 0,25 m.\n</li><li>\nPo stranách niky je místo na polena.\n</li><li>\nKouřovod vede rovně dozadu přes zeď do komína. Plášť nad krbem odpadá a stěna nad nikou zůstává čistá až do krovu.\n</li><li>\nKrb je o 0,45 m blíž k hale a obývák je díky tomu o něco volnější. Pohovka a stolek jsou posunuté s ním.\n</li></ul>\n</li><li>\n<strong>Obývák s jídelnou 2.05 (25,1 m²)</strong> je dál celý otevřený do krovu (x 12,60–16,95).\n</li><li>\nZbytek je beze změny proti V9: ochoz s knihovnou, točité schody v hale, pracovna, zadní trakt a vikýř.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 25,1, kuchyně 16,8;\n</li><li>\nzadní trakt 64,2 m² jako ve V8 a V9.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 63,2 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 214,6 m².\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Nika pro krb:</strong>\n<ul><li>\nOslabuje nosnou podélnou zeď (0,45 → 0,23 m v šířce 1,70 m). Nad nikou je potřeba překlad. Velikost niky a překlad musí posoudit statik.\n</li><li>\nKouřovod do komína musí posoudit kominík, včetně odstupu od hořlavých hmot.\n</li><li>\nPro zapuštění se hodí krbová vložka s obestavbou z nehořlavého materiálu.\n</li></ul>\n</li><li>\n<strong>Žebřík:</strong>\n<ul><li>\nPři sklonu 78° se leze čelem k žebříku.\n</li><li>\nVýstup přes hranu ochozu je bez poklopu, mezera v zábradlí by mohla mít branku nebo řetěz.\n</li><li>\nPřípadně by šel nahradit schodišťovým žebříkem se střídavými stupni.\n</li></ul>\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 potřebuje průvlak nebo nosnou stěnu (jako ve V9). Hrana stropu nad kuchyní je teď na x 16,95.\n</li><li>\n<strong>Jinak stejné jako ve V9:</strong> technická místnost, špajz, koupelna 2, průběžný vikýř a souhlas stavebního úřadu.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V10_rekonstrukce.blend</code> (kolekce <code>V10_Rekonstrukce</code>, nábytek je v <code>V10_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V10\\Prasklice_V10_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V10\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb v nice, komín), R02 x = 10,05 (točité schody), R03 y = 4,4 (žebřík na hranu ochozu), R04 x = 17,2 (skříně, předsíň, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V10\\V10_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V10\\V10_vizualizace_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b37_varianta10.py</code> (model, staví se z <code>Prasklice_V9_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b38_varianta10_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V10</code>);\n</li><li>\n<code>scripts\\b39_varianta10_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b40_varianta10_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>",
+   "poznamky": "<h2>Rekonstrukce – varianta 10 (studie): úprava V9 – otočený žebřík na hranu ochozu, delší řada skříní, krb zapuštěný ve zdi</h2>\n<p>Zadání (30. 11. 2026), vychází z V9:</p>\n<ul><li>\nstrmý žebřík na ochoz nad kuchyní otočit o 90° a klidně ho vést na okraj ochozu (ochoz se může trochu zúžit);\n</li><li>\nv kuchyni přidat ještě jednu vysokou skříň, aby se řada prodloužila;\n</li><li>\nkrb zapustit do stěny jako designový prvek, aby byl zároveň blíž ke komínu.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8 a V9: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<p><strong>Střecha se nepřekrývá:</strong> tepelná izolace je mezi krokvemi a pod nimi, se sádrokartonem. Vnitřní šikmina je proto o 0,20 m níž než spodní líc stávající střechy (svisle 0,45 m pod horním lícem krytiny). Uliční fasáda a podélná zeď končí na koruně +5,65 (horní líc vazných trámů) a šikmina začíná hned nad ní. Pod hřebenem je v podkroví 2,35 m, na y 2,0 1,16 m, na y 4,5 1,67 m a na y 5,0 1,28 m. Plný strop 2 m je jen v pásu asi 0,9 m u hřebene. Příčky zadního traktu končí u podélné zdi pod spodním lícem pozednice a vestavěné skříně v chodbě pod spodním lícem vazných trámů (+5,44), takže se s krovem nekříží.</p>\n<h3>Co se změnilo proti V9</h3>\n<ul><li>\n<strong>Strmý žebřík otočený o 90°:</strong>\n<ul><li>\nStojí v obýváku těsně před koncem řady vysokých skříní (x 16,31–16,89, y 4,15–4,70). Leze se k východu a vystupuje se rovnou přes hranu ochozu.\n</li><li>\nPoklop ve stropu odpadá. V zábradlí na hraně ochozu je mezera 0,55 m pro výstup a štěřiny žebříku pokračují 1 m nad podlahu ochozu jako madla.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm.\n</li><li>\nNad výstupem je 1,51–1,95 m, uprostřed žebříku 1,73 m (ve V9 1,71 m nad poklopem), včetně izolace pod krokvemi. Žebřík je proto o kus jižněji než skříně, blíž k hřebeni.\n</li><li>\nPata žebříku nepřekáží: jídelní stůl je u ulice, předsíň zůstává volná.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (16,8 m², ve V9 17,6 m²):</strong> je o 0,15 m užší, hrana je na x 16,95. Knihovna podél štítu, křeslo a lampa jsou beze změny.\n</li><li>\n<strong>Kuchyně s předsíní 2.06 (16,8 m²):</strong> řada vysokých skříní do stropu je o jednu skříň delší (x 16,95–17,55, na místě bývalého žebříku). Za ní je lednice a další 3 skříně až ke štítu.\n</li><li>\n<strong>Krb zapuštěný ve zdi:</strong>\n<ul><li>\nV podélné zdi je nika 1,70 × 1,70 m, hluboká 0,22 m. Zeď je silná 0,45 m, zůstane z ní 0,23 m.\n</li><li>\nKrb je uprostřed niky přímo před komínem (x 12,85–13,95, komín je za zdí na x 12,95–13,45). Z líce zdi vystupuje jen 0,25 m.\n</li><li>\nPo stranách niky je místo na polena.\n</li><li>\nKouřovod vede rovně dozadu přes zeď do komína. Plášť nad krbem odpadá a stěna nad nikou zůstává čistá až do krovu.\n</li><li>\nKrb je o 0,45 m blíž k hale a obývák je díky tomu o něco volnější. Pohovka a stolek jsou posunuté s ním.\n</li></ul>\n</li><li>\n<strong>Obývák s jídelnou 2.05 (25,1 m²)</strong> je dál celý otevřený do krovu (x 12,60–16,95).\n</li><li>\nZbytek je beze změny proti V9: ochoz s knihovnou, točité schody v hale, pracovna, zadní trakt a vikýř.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 25,1, kuchyně 16,8;\n</li><li>\nzadní trakt 64,2 m² jako ve V8 a V9.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 63,2 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 214,6 m².\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Nika pro krb:</strong>\n<ul><li>\nOslabuje nosnou podélnou zeď (0,45 → 0,23 m v šířce 1,70 m). Nad nikou je potřeba překlad. Velikost niky a překlad musí posoudit statik.\n</li><li>\nKouřovod do komína musí posoudit kominík, včetně odstupu od hořlavých hmot.\n</li><li>\nPro zapuštění se hodí krbová vložka s obestavbou z nehořlavého materiálu.\n</li></ul>\n</li><li>\n<strong>Žebřík:</strong>\n<ul><li>\nPři sklonu 78° se leze čelem k žebříku.\n</li><li>\nVýstup přes hranu ochozu je bez poklopu, mezera v zábradlí by mohla mít branku nebo řetěz.\n</li><li>\nPřípadně by šel nahradit schodišťovým žebříkem se střídavými stupni.\n</li></ul>\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 potřebuje průvlak nebo nosnou stěnu (jako ve V9). Hrana stropu nad kuchyní je teď na x 16,95.\n</li><li>\n<strong>Jinak stejné jako ve V9:</strong> technická místnost, špajz, koupelna 2, průběžný vikýř a souhlas stavebního úřadu.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V10_rekonstrukce.blend</code> (kolekce <code>V10_Rekonstrukce</code>, nábytek je v <code>V10_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V10\\Prasklice_V10_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V10\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb v nice, komín), R02 x = 10,05 (točité schody), R03 y = 4,4 (žebřík na hranu ochozu), R04 x = 17,2 (skříně, předsíň, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V10\\V10_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V10\\V10_vizualizace_*.png</code>.\n</li><li>\n<strong>Detailní vizualizace (Cycles, 2880 × 1800, druhá sada z nových míst):</strong> <code>bim\\varianty\\V10\\V10_detail_*.png</code> (skript vizualizací s <code>-- detail</code>).\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b37_varianta10.py</code> (model, staví se z <code>Prasklice_V9_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b38_varianta10_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V10</code>);\n</li><li>\n<code>scripts\\b39_varianta10_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b40_varianta10_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>",
    "rendery": {
     "ulice": "img/V10/ulice.webp",
     "dvur": "img/V10/dvur.webp",
