@@ -33,6 +33,14 @@
     VIZ_obraz_0: { t: 12, c: [.55, .38, .22] }, VIZ_obraz_1: { t: 12, c: [.25, .35, .42] }, VIZ_obraz_2: { t: 12, c: [.62, .55, .40] },
     VIZ_kniha_a: { t: 0, c: [.15, .25, .35] }, VIZ_kniha_b: { t: 0, c: [.80, .75, .65] }, VIZ_kniha_c: { t: 0, c: [.12, .22, .35] },
   };
+  // podrobné vybavení V11 (scripts/b47_vybaveni.py)
+  Object.assign(MAT, {
+    VIZ_porcelan: { t: 0, c: [.90, .90, .89], g: 1 }, VIZ_chrom: { t: 11, c: [.80, .80, .82] }, VIZ_cerna_mat: { t: 0, c: [.035, .035, .037], g: .3 }, VIZ_seda: { t: 0, c: [.30, .30, .31], g: .3 },
+    VIZ_papir: { t: 0, c: [.90, .89, .86] }, VIZ_rucnik: { t: 12, c: [.42, .52, .50] }, VIZ_rucnik2: { t: 12, c: [.84, .80, .72] }, VIZ_zaves: { t: 12, c: [.84, .80, .72] },
+    VIZ_kosik: { t: 12, c: [.50, .36, .21] }, VIZ_rohoz: { t: 12, c: [.22, .19, .16] }, VIZ_dlazba_vnitrni: { t: 14, g: .4 },
+  });
+  [[.14, .18, .27], [.80, .77, .70], [.45, .20, .16], [.28, .34, .27], [.58, .48, .36], [.08, .08, .09], [.50, .56, .62], [.68, .52, .42]].forEach((c, i) => MAT["VIZ_textil_" + i] = { t: 12, c });
+  [[.45, .10, .06], [.72, .45, .14], [.35, .40, .16], [.70, .62, .48]].forEach((c, i) => MAT["VIZ_zavarenina_" + i] = { t: 0, c, g: .5 });
   kn.forEach((c, i) => MAT["VIZ_kniha_" + i] = { t: 0, c });
   kn2.forEach((c, i) => MAT["VIZ_kniha2_" + i] = { t: 0, c });
   function material(n) {
@@ -104,6 +112,8 @@
     else if(uT==11){ vec3 r=reflect(-V,nf); float e=.45+.4*smoothstep(-.6,.8,r.z)+.12*sin(r.x*5.+r.y*4.); c=uC*e; L=mix(L,vec3(dot(L,vec3(.333))),.4)+.12; }
     else if(uT==12){ float px=length(fwidth(vP)); c*=1.+(ns(vP*260.)-.5)*.25*clamp(.0035/px,0.,1.); c+=c*pow(1.-max(dot(nf,V),0.),3.)*.25; }
     else if(uT==13){ c=planks(vP.xy,vec3(.40,.37,.33),vec3(.50,.47,.42),vec3(.22,.21,.19),.40,.60,.004,.3); }
+    else if(uT==14){ vec2 f=fract(vP.xy/.60); float d=min(min(f.x,1.-f.x),min(f.y,1.-f.y))*.60, px=max(fwidth(vP.x),fwidth(vP.y))+1e-5;
+      c=mix(mix(vec3(.40,.39,.36),vec3(.54,.52,.48),fbm(vP*3.)),vec3(.30,.29,.27),(1.-smoothstep(.0025,.0025+px,d))*clamp(.006/px,0.,1.)); }
     else c*=.985+.03*ns(vP*30.);
     if(uG>0. && (uT!=1||n.z>.5)) add=L*uG*(.02+.35*fre);
     o=vec4(agx((c*L+add)*uExp),al); }`;
@@ -132,7 +142,7 @@
     ["2.01", "Pokoj 2.01", 6.4, 3.9, Z2, 5.6, 1.0], ["2.02", "Pracovna 2.02", 7.9, 4.0, Z2, 8.8, 0.8], ["2.04", "Chodba", 5.2, 5.1, Z2, 12.0, 5.1],
     ["2.07", "Pokoj do dvora", 8.0, 7.4, ZR, 5.4, 9.6], ["2.09", "Koupelna", 11.6, 7.2, ZR, 11.5, 10.5], ["2.11", "Koupelna 2", 16.2, 9.0, ZR, 13.2, 9.2],
     ["2.12", "Technická místnost", 16.2, 10.9, ZR, 13.0, 10.6], ["2.13", "Nad schodištěm", 17.5, 11.3, ZR, 18.4, 7.0], ["3.02", "Ochoz s knihovnou", 10.9, 3.2, ZL, 8.1, 3.2],
-    ["3.03", "Ochoz nad kuchyní", 17.4, 2.6, ZL, 19.8, 4.2], ["3.01", "Pokoj v podkroví", 7.5, 3.0, ZL, 4.6, 3.9], ["1.10", "Schodiště v přízemí", 17.3, 11.5, 0, 18.9, 9.0],
+    ["3.03", "Ochoz nad kuchyní", 17.35, 3.9, ZL, 19.9, 3.0], ["3.01", "Pokoj v podkroví", 7.5, 3.0, ZL, 4.6, 3.9], ["1.10", "Schodiště v přízemí", 17.3, 11.5, 0, 18.9, 9.0],
     ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr u dveří", 16.6, 17.0, -0.06, 17.2, 12.0],
   ] }[VID];
   const keys = new Set();
@@ -273,7 +283,7 @@
       if (h >= P.z - .34 && P.vz <= 0) { P.zem = true; P.vz = 0; P.cil = h; P.z = h; } else P.zem = false;
     } while (zb > 1e-5);
     if (!P.zem) { const h = podlaha(P.x, P.y, P.z, .05); P.vz -= 9.81 * dt; P.z += P.vz * dt; if (P.z <= h) { P.z = h; P.vz = 0; P.zem = true; } if (P.z < -3) skok(MISTA[0]); }
-    const chce = keys.has("KeyC") ? KLEK : STOJ, hl = strop(P.x, P.y, P.z) - P.z - .12;
+    const chce = keys.has("KeyC") ? KLEK : STOJ, hl = Math.min(strop(P.x, P.y, P.z), strop(P.x, P.y - .12, P.z), strop(P.x, P.y + .12, P.z)) - P.z - .17;
     P.eye += (Math.max(Math.min(chce, hl), .95) - P.eye) * Math.min(1, dt * 9);
   }
 

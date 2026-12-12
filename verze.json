@@ -1059,9 +1059,11 @@
         "Ochoz s knihovnou je kratší (19,3 m², ve V10 26,3 m²), takže v otevřeném prostoru zůstávají vidět 2 vazné trámy.",
         "Pokoje do ulice jsou menší: pokoj 2.01 má 10,5 m², pracovna 2.02 má 9,2 m² a tvar L kolem točitých schodů. Každý má 1 okno a vlastní dveře z chodby.",
         "Strmý žebřík na ochoz nad kuchyní stojí v koutě u štítu na konci řady vysokých skříní. Vystupuje se pod hřeben, kde je 1,9 m.",
+        "Varná deska je v lince podél štítu vedle dřezu, ostrůvek slouží jako pracovní plocha a bar s přesahem na kolena.",
         "Schodiště z přízemí začíná u dvora, vede podél štítu a nahoře se stočí přímo ke dveřím do kuchyně.",
         "Z místnosti 1.10 vedou nové dveře na dvůr, stávající okno vedle nich se zúží.",
         "Krb v nice, točité schody, pokoj v podkroví a zadní trakt jsou stejné jako ve V10.",
+        "Vybavení má skutečné rozměry a průchody jsou zkontrolované: hlavní cesta má všude aspoň 0,80 m, nejužší místo je u žebříku (0,56–0,60 m).",
         "Nutno ověřit: hrana kratšího ochozu potřebuje vlastní průvlak, otvory ve stropech výměny a dveře na dvůr nový překlad (statik). Výkresy TZB jsou zatím jen pro V9 a V10."
       ],
       "vykresy": "bim/varianty/V11/vykresy",
@@ -1123,6 +1125,42 @@
         [
           "bim/varianty/V11/V11_vizualizace_pracovna_2_02.png",
           "Vizualizace: pracovna 2.02 ve tvaru L"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_kuchyne_linka_varna_deska.png",
+          "Vizualizace: linka s varnou deskou, troubou a dřezem"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_koupelna_2_09.png",
+          "Vizualizace: koupelna s vanou, dvěma umyvadly, WC a sprchou"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_koupelna_2_11.png",
+          "Vizualizace: koupelna 2 se sprchou a WC"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_satna.png",
+          "Vizualizace: šatna"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_spajz.png",
+          "Vizualizace: špajz"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_technicka.png",
+          "Vizualizace: technická místnost"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_pokoj_2_07.png",
+          "Vizualizace: pokoj do dvora"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_podkrovi_3_01.png",
+          "Vizualizace: pokoj v podkroví"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_vstup_1_04.png",
+          "Vizualizace: vstup v přízemí s věšákem a lavicí"
         ],
         [
           "bim/varianty/V11/V11_vizualizace_schodiste_nastup_od_dvora.png",
