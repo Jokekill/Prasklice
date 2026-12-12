@@ -54,11 +54,12 @@ Místnosti, které se nemají počítat do součtů ploch, se zapisují do `verz
 
 Barvy verzí jsou ve `styl.css` připravené až do V6 (`--c-V4` …). Pro další verze stačí přidat řádek.
 
-## Procházka (V10)
+## Procházka (V10, V11)
 
-Po změně modelu nebo vizualizací V10 se model pro procházku vytvoří znovu (asi 10–15 minut, světlo se počítá na grafické kartě):
+Po změně modelu nebo vizualizací se model pro procházku vytvoří znovu (asi 10–15 minut, světlo se počítá na grafické kartě):
 ```
-E:\Tools\Blender\blender.exe -b blender/Prasklice_V10_rekonstrukce.blend --python scripts/b42_prochazka_export.py -- final
+E:\Tools\Blender\blender.exe -b blender/Prasklice_V10_rekonstrukce.blend --python scripts/b42_prochazka_export.py -- final V10
+E:\Tools\Blender\blender.exe -b blender/Prasklice_V11_rekonstrukce.blend --python scripts/b42_prochazka_export.py -- final V11
 ```
 S `-- test` místo `-- final` je to za minutu v hrubší kvalitě. Tlačítko na stránce verze přidá `scripts/20_web.py`, když soubor `prochazka/<verze>.js` existuje.
 

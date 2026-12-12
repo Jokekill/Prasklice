@@ -1046,6 +1046,136 @@
       "blend": "blender/Prasklice_V10_rekonstrukce.blend",
       "kolekce": "V10_Rekonstrukce",
       "kolekce_navic": []
+    },
+    {
+      "id": "V11",
+      "nazev": "Varianta 11",
+      "kratky": "V11",
+      "typ": "studie",
+      "datum": "12. 12. 2026",
+      "shrnuti": "Úprava V10: obývák s kuchyní je delší o jedno okno, nad ním jsou volné 2 vazné trámy, žebřík na ochoz stojí v rohu kuchyňské linky a z přízemí vede nové schodiště od dveří na dvůr přímo ke kuchyni.",
+      "body": [
+        "Obývák s jídelnou má 36,2 m² (ve V10 25,1 m²) a o jedno okno do ulice víc. S kuchyní je to jeden prostor o 53 m².",
+        "Ochoz s knihovnou je kratší (19,3 m², ve V10 26,3 m²), takže v otevřeném prostoru zůstávají vidět 2 vazné trámy.",
+        "Pokoje do ulice jsou menší: pokoj 2.01 má 10,5 m², pracovna 2.02 má 9,2 m² a tvar L kolem točitých schodů. Každý má 1 okno a vlastní dveře z chodby.",
+        "Strmý žebřík na ochoz nad kuchyní stojí v koutě u štítu na konci řady vysokých skříní. Vystupuje se pod hřeben, kde je 1,9 m.",
+        "Schodiště z přízemí začíná u dvora, vede podél štítu a nahoře se stočí přímo ke dveřím do kuchyně.",
+        "Z místnosti 1.10 vedou nové dveře na dvůr, stávající okno vedle nich se zúží.",
+        "Krb v nice, točité schody, pokoj v podkroví a zadní trakt jsou stejné jako ve V10.",
+        "Nutno ověřit: hrana kratšího ochozu potřebuje vlastní průvlak, otvory ve stropech výměny a dveře na dvůr nový překlad (statik). Výkresy TZB jsou zatím jen pro V9 a V10."
+      ],
+      "vykresy": "bim/varianty/V11/vykresy",
+      "mistnosti": "analysis/mistnosti_V11.json",
+      "poznamky": "bim/varianty/V11/V11_poznamky.md",
+      "pohledy": [
+        [
+          "bim/varianty/V11/V11_vizualizace_obyvak_2_volne_tramy.png",
+          "Vizualizace: obývák s kuchyní, 2 volné vazné trámy a zkrácený ochoz"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_obyvak_do_krovu.png",
+          "Vizualizace: obývák otevřený do krovu, od ostrůvku k točitým schodům"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_od_schodu_pres_obyvak.png",
+          "Vizualizace: od točitých schodů přes obývák ke kuchyni"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_cteci_kout_pridane_okno.png",
+          "Vizualizace: čtecí kout u přidaného okna"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_obyvak_krb_hala.png",
+          "Vizualizace: krb v nice a hala s točitými schody"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_kuchyne_od_jidelny.png",
+          "Vizualizace: od jídelny ke kuchyni"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_kuchynsky_roh.png",
+          "Vizualizace: roh kuchyňské linky, za panelem je žebřík"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_kout_se_zebrikem.png",
+          "Vizualizace: žebřík v koutě u štítu, z předsíně"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_ochoz_kuchyne_vystup_ze_zebriku.png",
+          "Vizualizace: ochoz nad kuchyní, výstup ze žebříku"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_z_ochozu_do_obyvaku.png",
+          "Vizualizace: z ochozu přes volné trámy ke kuchyni"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_ochoz_knihovna.png",
+          "Vizualizace: zkrácený ochoz s knihovnou"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_hala_tocite_schody.png",
+          "Vizualizace: hala s točitými schody"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_pokoj_2_01.png",
+          "Vizualizace: menší pokoj 2.01"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_pracovna_2_02.png",
+          "Vizualizace: pracovna 2.02 ve tvaru L"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_schodiste_nastup_od_dvora.png",
+          "Vizualizace: schodiště v 1.10, nástup u dvora"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_schodiste_dvere_na_dvur.png",
+          "Vizualizace: nové dveře z 1.10 na dvůr"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_schodiste_vystup_ke_kuchyni.png",
+          "Vizualizace: výstup ze schodů u dveří do kuchyně"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_ulice.png",
+          "Vizualizace: z ulice"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_dvur_dvere.png",
+          "Vizualizace: ze dvora, nové dveře vlevo"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_dvur_nadhled.png",
+          "Vizualizace: nadhled ze dvora"
+        ],
+        [
+          "bim/varianty/V11/V11_pohled_obyvak_2_volne_tramy.png",
+          "Obývák a 2 volné trámy"
+        ],
+        [
+          "bim/varianty/V11/V11_pohled_kuchyne.png",
+          "Kuchyně pod ochozem"
+        ],
+        [
+          "bim/varianty/V11/V11_pohled_kout_se_zebrikem.png",
+          "Kout se žebříkem"
+        ],
+        [
+          "bim/varianty/V11/V11_pohled_schodiste_1NP_nastup.png",
+          "Schodiště z 1.NP, nástup"
+        ],
+        [
+          "bim/varianty/V11/V11_pohled_schodiste_2NP_vystup_ke_kuchyni.png",
+          "Schodiště, výstup ke kuchyni"
+        ],
+        [
+          "bim/varianty/V11/V11_pohled_dvur_dvere.png",
+          "Dveře na dvůr"
+        ]
+      ],
+      "blend": "blender/Prasklice_V11_rekonstrukce.blend",
+      "kolekce": "V11_Rekonstrukce",
+      "kolekce_navic": []
     }
   ]
 }

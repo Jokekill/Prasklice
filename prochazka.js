@@ -3,7 +3,7 @@
 (() => {
   "use strict";
   const $ = s => document.querySelector(s);
-  const VID = (/[?&]v=(V\d+)\b/.exec(location.search) || [])[1] || "V10";
+  const VID = (/[?&]v=(V\d+)\b/.exec(location.search) || [])[1] === "V10" ? "V10" : "V11";
   const TOUCH = matchMedia("(pointer: coarse)").matches;
   if (TOUCH) document.body.classList.add("touch");
   $("#back").href = `index.html#v/${VID}`;
@@ -117,14 +117,24 @@
   const Z2 = 3.03, ZL = 5.75, ZR = 2.71;
   const R = 0.18, STOJ = 1.65, KLEK = 1.05;
   const P = { x: 15.9, y: 0.95, z: Z2, vz: 0, yaw: 0, pitch: -0.05, eye: STOJ, zeb: false, zem: true };
-  const MISTA = [ // kód, popisek, x, y, z, kam se dívat (x, y)
+  const MISTA = { // kód, popisek, x, y, z, kam se dívat (x, y)
+    V10: [
     ["2.05", "Obývák", 16.35, 1.15, Z2, 12.4, 5.2], ["2.06", "Kuchyně", 18.75, 2.7, Z2, 15.0, 2.2], ["2.05", "U krbu", 15.35, 5.0, Z2, 13.3, 6.1],
     ["2.03", "Hala s točitými schody", 12.2, 5.6, Z2, 9.8, 4.2], ["2.02", "Pracovna", 9.6, 2.9, Z2, 11.8, 1.0], ["2.04", "Chodba", 5.2, 5.1, Z2, 12.0, 5.1],
     ["2.01", "Pokoj 2.01", 8.35, 2.0, Z2, 5.2, 2.9], ["2.07", "Pokoj do dvora", 8.0, 7.4, ZR, 5.4, 9.6], ["2.09", "Koupelna", 11.6, 7.2, ZR, 11.5, 10.5],
     ["2.11", "Koupelna 2", 16.2, 9.0, ZR, 13.2, 9.2], ["2.12", "Technická místnost", 16.2, 10.9, ZR, 13.0, 10.6], ["2.13", "Schodiště a vstup", 17.5, 11.3, ZR, 18.6, 7.0],
     ["3.02", "Ochoz s knihovnou", 12.1, 3.0, ZL, 8.1, 3.4], ["3.03", "Ochoz nad kuchyní", 17.4, 3.4, ZL, 19.9, 3.0], ["3.01", "Pokoj v podkroví", 7.5, 3.0, ZL, 4.6, 3.9],
     ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.4, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr", 10.0, 17.5, -0.06, 11.0, 10.0],
-  ];
+  ],
+    V11: [
+    ["2.05", "Obývák", 16.35, 1.15, Z2, 11.4, 4.8], ["2.05", "Čtecí kout u přidaného okna", 13.4, 2.6, Z2, 10.4, 1.2], ["2.06", "Kuchyně", 18.6, 2.7, Z2, 14.5, 2.6],
+    ["2.06", "Kout se žebříkem", 18.9, 5.7, Z2, 19.5, 4.7], ["2.05", "U krbu", 15.35, 5.0, Z2, 13.3, 6.1], ["2.03", "Hala s točitými schody", 12.2, 5.6, Z2, 9.8, 4.2],
+    ["2.01", "Pokoj 2.01", 6.4, 3.9, Z2, 5.6, 1.0], ["2.02", "Pracovna 2.02", 7.9, 4.0, Z2, 8.8, 0.8], ["2.04", "Chodba", 5.2, 5.1, Z2, 12.0, 5.1],
+    ["2.07", "Pokoj do dvora", 8.0, 7.4, ZR, 5.4, 9.6], ["2.09", "Koupelna", 11.6, 7.2, ZR, 11.5, 10.5], ["2.11", "Koupelna 2", 16.2, 9.0, ZR, 13.2, 9.2],
+    ["2.12", "Technická místnost", 16.2, 10.9, ZR, 13.0, 10.6], ["2.13", "Nad schodištěm", 17.5, 11.3, ZR, 18.4, 7.0], ["3.02", "Ochoz s knihovnou", 10.9, 3.2, ZL, 8.1, 3.2],
+    ["3.03", "Ochoz nad kuchyní", 17.4, 2.6, ZL, 19.8, 4.2], ["3.01", "Pokoj v podkroví", 7.5, 3.0, ZL, 4.6, 3.9], ["1.10", "Schodiště v přízemí", 17.3, 11.5, 0, 18.9, 9.0],
+    ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr u dveří", 16.6, 17.0, -0.06, 17.2, 12.0],
+  ] }[VID];
   const keys = new Set();
   let D = null, gl, dt0 = 0, expo = 1.87, bezi = false, G = null, pohyb = [0, 0], hintT = 0;
 
@@ -221,17 +231,22 @@
 
   // točité schody: drží chodce na výstupní čáře; žebřík: vlastní pohyb
   const TOC = { x: 10.05, y: 4.30, r0: .30, r1: .50 };
-  const ZEB = { y0: 4.15, y1: 4.70, yc: 4.425, x: z => 16.03 + (z - Z2) / 4.7 };
+  // žebřík: os = osa, po které stoupá (sm = směr), b0–b1 = šířka napříč, a0 = poloha chodce u paty (ve směru stoupání)
+  const ZEB = { V10: { os: "x", pr: "y", sm: 1, b0: 4.15, b1: 4.70, a0: 16.03, dole: 15.95, n0: 16.0, n1: 16.35, nahore: 17.30, h0: 16.8, h1: 17.16 },
+    V11: { os: "y", pr: "x", sm: -1, b0: 19.20, b1: 19.82, a0: -5.16, dole: -5.34, n0: -5.24, n1: -4.85, nahore: -3.92, h0: -4.5, h1: -4.08 } }[VID];
+  const zebA = z => ZEB.a0 + (z - Z2) / 4.7;
   function krok(dt, f, s, rych) { // f vpřed, s vpravo (−1…1)
     const c = Math.cos(P.yaw), n = Math.sin(P.yaw);
     let wx = c * f + n * s, wy = n * f - c * s;
     const l = Math.hypot(wx, wy); if (l > 1) { wx /= l; wy /= l; }
     if (P.zeb) {
-      P.z += f * (c >= 0 ? 1 : -1) * 1.1 * dt;          // žebřík stoupá k východu: čelem k němu W = nahoru P.y += (ZEB.yc - P.y) * Math.min(1, dt * 6);
-      P.x += (ZEB.x(P.z) - P.x) * Math.min(1, dt * 10);
+      const cel = (ZEB.os === "x" ? c : n) * ZEB.sm;       // čelem k žebříku: W = nahoru
+      P.z += f * (cel >= 0 ? 1 : -1) * 1.1 * dt;
+      P[ZEB.pr] += ((ZEB.b0 + ZEB.b1) / 2 - P[ZEB.pr]) * Math.min(1, dt * 6);
+      P[ZEB.os] += (ZEB.sm * zebA(P.z) - P[ZEB.os]) * Math.min(1, dt * 10);
       P.eye += (STOJ - P.eye) * Math.min(1, dt * 8);
-      if (P.z >= ZL) { P.z = ZL; P.x = 17.30; P.zeb = false; hint("Ochoz nad kuchyní"); }
-      else if (P.z <= Z2) { P.z = Z2; P.x = 15.95; P.zeb = false; }
+      if (P.z >= ZL) { P.z = ZL; P[ZEB.os] = ZEB.sm * ZEB.nahore; P.zeb = false; hint("Ochoz nad kuchyní"); }
+      else if (P.z <= Z2) { P.z = Z2; P[ZEB.os] = ZEB.sm * ZEB.dole; P.zeb = false; }
       return;
     }
     let zb = Math.hypot(wx, wy) * rych * dt;
@@ -240,9 +255,10 @@
       const d = Math.min(zb, .04); zb -= d;
       const px = P.x, py = P.y;
       P.x += ux * d; P.y += uy * d;
-      if (P.y > ZEB.y0 && P.y < ZEB.y1 && d > 0) { // nástup na žebřík
-        if (Math.abs(P.z - Z2) < .1 && ux > .6 && px < 16.35 && P.x > 16.0) { P.zeb = true; hint("Žebřík: W nahoru, S dolů"); return; }
-        if (Math.abs(P.z - ZL) < .1 && ux < -.6 && P.x < 17.16 && P.x > 16.8) { P.zeb = true; P.z = ZL - .05; P.x = ZEB.x(P.z); hint("Žebřík: W nahoru, S dolů"); return; }
+      if (P[ZEB.pr] > ZEB.b0 && P[ZEB.pr] < ZEB.b1 && d > 0) { // nástup na žebřík
+        const a = P[ZEB.os] * ZEB.sm, pa = (ZEB.os === "x" ? px : py) * ZEB.sm, ua = (ZEB.os === "x" ? ux : uy) * ZEB.sm;
+        if (Math.abs(P.z - Z2) < .1 && ua > .6 && pa < ZEB.n1 && a > ZEB.n0) { P.zeb = true; hint("Žebřík: W nahoru, S dolů"); return; }
+        if (Math.abs(P.z - ZL) < .1 && ua < -.6 && a < ZEB.h1 && a > ZEB.h0) { P.zeb = true; P.z = ZL - .05; P[ZEB.os] = ZEB.sm * zebA(P.z); hint("Žebřík: W nahoru, S dolů"); return; }
       }
       const tx = P.x - TOC.x, ty = P.y - TOC.y, tr = Math.hypot(tx, ty);
       const naTocitych = tr < .72 && P.z > Z2 + .5 && P.z < ZL - .30;
