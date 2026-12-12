@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "8. 12. 2026 20:52",
+ "generovano": "12. 12. 2026 14:03",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -92,6 +92,8 @@ window.WEB = {
      "pdf": "pdf/stav/V03_Pohled_vychodni.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [],
    "mistnosti": [
     {
@@ -434,6 +436,8 @@ window.WEB = {
      "pdf": "pdf/V1/V1_R03_Podelny_rez_y_3_2_lavka.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V1/pohled_1.webp",
@@ -911,6 +915,8 @@ window.WEB = {
      "pdf": "pdf/V2/V2_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V2/pohled_1.webp",
@@ -1493,6 +1499,8 @@ window.WEB = {
      "pdf": "pdf/V3/V3_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V3/pohled_1.webp",
@@ -2081,6 +2089,8 @@ window.WEB = {
      "pdf": "pdf/V4/V4_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V4/pohled_1.webp",
@@ -2665,6 +2675,8 @@ window.WEB = {
      "pdf": "pdf/V5/V5_V02_Pohled_dvorni_sever_stresni_okna.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V5/pohled_1.webp",
@@ -3201,6 +3213,8 @@ window.WEB = {
      "pdf": "pdf/V6/V6_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V6/pohled_1.webp",
@@ -3901,6 +3915,8 @@ window.WEB = {
      "pdf": "pdf/V7/V7_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V7/pohled_1.webp",
@@ -4610,6 +4626,8 @@ window.WEB = {
      "pdf": "pdf/V8/V8_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V8/pohled_1.webp",
@@ -5376,6 +5394,57 @@ window.WEB = {
      "pdf": "pdf/V9/V9_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [
+    {
+     "kod": "T00",
+     "nazev": "Energetická bilance a koncepce TZB",
+     "src": null,
+     "pdf": "pdf/V9/V9_T00_Energeticka_bilance_a_koncepce_TZB.pdf"
+    },
+    {
+     "kod": "T01",
+     "nazev": "Vytápění 2.NP – podlahové topení",
+     "src": "img/V9/vykres_T01.webp",
+     "pdf": "pdf/V9/V9_T01_Vytapeni_2_NP_podlahove_topeni.pdf"
+    },
+    {
+     "kod": "T02",
+     "nazev": "Vytápění podkroví – podlahové topení",
+     "src": "img/V9/vykres_T02.webp",
+     "pdf": "pdf/V9/V9_T02_Vytapeni_podkrovi_podlahove_topeni.pdf"
+    },
+    {
+     "kod": "T03",
+     "nazev": "Elektro 2.NP – silnoproud",
+     "src": "img/V9/vykres_T03.webp",
+     "pdf": "pdf/V9/V9_T03_Elektro_2_NP_silnoproud.pdf"
+    },
+    {
+     "kod": "T04",
+     "nazev": "Elektro podkroví – silnoproud",
+     "src": "img/V9/vykres_T04.webp",
+     "pdf": "pdf/V9/V9_T04_Elektro_podkrovi_silnoproud.pdf"
+    },
+    {
+     "kod": "T05",
+     "nazev": "Voda a kanalizace 2.NP",
+     "src": "img/V9/vykres_T05.webp",
+     "pdf": "pdf/V9/V9_T05_Voda_a_kanalizace_2_NP.pdf"
+    },
+    {
+     "kod": "T06",
+     "nazev": "Větrání s rekuperací 2.NP",
+     "src": "img/V9/vykres_T06.webp",
+     "pdf": "pdf/V9/V9_T06_Vetrani_s_rekuperaci_2_NP.pdf"
+    },
+    {
+     "kod": "T07",
+     "nazev": "Větrání s rekuperací podkroví",
+     "src": "img/V9/vykres_T07.webp",
+     "pdf": "pdf/V9/V9_T07_Vetrani_s_rekuperaci_podkrovi.pdf"
+    }
+   ],
+   "prochazka": null,
    "pohledy": [
     {
      "src": "img/V9/pohled_1.webp",
@@ -6178,6 +6247,57 @@ window.WEB = {
      "pdf": "pdf/V10/V10_V02_Pohled_dvorni_sever_vikyre.pdf"
     }
    ],
+   "tzb": [
+    {
+     "kod": "T00",
+     "nazev": "Energetická bilance a koncepce TZB",
+     "src": null,
+     "pdf": "pdf/V10/V10_T00_Energeticka_bilance_a_koncepce_TZB.pdf"
+    },
+    {
+     "kod": "T01",
+     "nazev": "Vytápění 2.NP – podlahové topení",
+     "src": "img/V10/vykres_T01.webp",
+     "pdf": "pdf/V10/V10_T01_Vytapeni_2_NP_podlahove_topeni.pdf"
+    },
+    {
+     "kod": "T02",
+     "nazev": "Vytápění podkroví – podlahové topení",
+     "src": "img/V10/vykres_T02.webp",
+     "pdf": "pdf/V10/V10_T02_Vytapeni_podkrovi_podlahove_topeni.pdf"
+    },
+    {
+     "kod": "T03",
+     "nazev": "Elektro 2.NP – silnoproud",
+     "src": "img/V10/vykres_T03.webp",
+     "pdf": "pdf/V10/V10_T03_Elektro_2_NP_silnoproud.pdf"
+    },
+    {
+     "kod": "T04",
+     "nazev": "Elektro podkroví – silnoproud",
+     "src": "img/V10/vykres_T04.webp",
+     "pdf": "pdf/V10/V10_T04_Elektro_podkrovi_silnoproud.pdf"
+    },
+    {
+     "kod": "T05",
+     "nazev": "Voda a kanalizace 2.NP",
+     "src": "img/V10/vykres_T05.webp",
+     "pdf": "pdf/V10/V10_T05_Voda_a_kanalizace_2_NP.pdf"
+    },
+    {
+     "kod": "T06",
+     "nazev": "Větrání s rekuperací 2.NP",
+     "src": "img/V10/vykres_T06.webp",
+     "pdf": "pdf/V10/V10_T06_Vetrani_s_rekuperaci_2_NP.pdf"
+    },
+    {
+     "kod": "T07",
+     "nazev": "Větrání s rekuperací podkroví",
+     "src": "img/V10/vykres_T07.webp",
+     "pdf": "pdf/V10/V10_T07_Vetrani_s_rekuperaci_podkrovi.pdf"
+    }
+   ],
+   "prochazka": "prochazka.html?v=V10&t=1797080494",
    "pohledy": [
     {
      "src": "img/V10/pohled_1.webp",
@@ -6615,7 +6735,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>Rekonstrukce – varianta 10 (studie): úprava V9 – otočený žebřík na hranu ochozu, delší řada skříní, krb zapuštěný ve zdi</h2>\n<p>Zadání (30. 11. 2026), vychází z V9:</p>\n<ul><li>\nstrmý žebřík na ochoz nad kuchyní otočit o 90° a klidně ho vést na okraj ochozu (ochoz se může trochu zúžit);\n</li><li>\nv kuchyni přidat ještě jednu vysokou skříň, aby se řada prodloužila;\n</li><li>\nkrb zapustit do stěny jako designový prvek, aby byl zároveň blíž ke komínu.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8 a V9: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<p><strong>Střecha se nepřekrývá:</strong> tepelná izolace je mezi krokvemi a pod nimi, se sádrokartonem. Vnitřní šikmina je proto o 0,20 m níž než spodní líc stávající střechy (svisle 0,45 m pod horním lícem krytiny). Uliční fasáda a podélná zeď končí na koruně +5,65 (horní líc vazných trámů) a šikmina začíná hned nad ní. Pod hřebenem je v podkroví 2,35 m, na y 2,0 1,16 m, na y 4,5 1,67 m a na y 5,0 1,28 m. Plný strop 2 m je jen v pásu asi 0,9 m u hřebene. Příčky zadního traktu končí u podélné zdi pod spodním lícem pozednice a vestavěné skříně v chodbě pod spodním lícem vazných trámů (+5,44), takže se s krovem nekříží.</p>\n<h3>Co se změnilo proti V9</h3>\n<ul><li>\n<strong>Strmý žebřík otočený o 90°:</strong>\n<ul><li>\nStojí v obýváku těsně před koncem řady vysokých skříní (x 16,31–16,89, y 4,15–4,70). Leze se k východu a vystupuje se rovnou přes hranu ochozu.\n</li><li>\nPoklop ve stropu odpadá. V zábradlí na hraně ochozu je mezera 0,55 m pro výstup a štěřiny žebříku pokračují 1 m nad podlahu ochozu jako madla.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm.\n</li><li>\nNad výstupem je 1,51–1,95 m, uprostřed žebříku 1,73 m (ve V9 1,71 m nad poklopem), včetně izolace pod krokvemi. Žebřík je proto o kus jižněji než skříně, blíž k hřebeni.\n</li><li>\nPata žebříku nepřekáží: jídelní stůl je u ulice, předsíň zůstává volná.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (16,8 m², ve V9 17,6 m²):</strong> je o 0,15 m užší, hrana je na x 16,95. Knihovna podél štítu, křeslo a lampa jsou beze změny.\n</li><li>\n<strong>Kuchyně s předsíní 2.06 (16,8 m²):</strong> řada vysokých skříní do stropu je o jednu skříň delší (x 16,95–17,55, na místě bývalého žebříku). Za ní je lednice a další 3 skříně až ke štítu.\n</li><li>\n<strong>Krb zapuštěný ve zdi:</strong>\n<ul><li>\nV podélné zdi je nika 1,70 × 1,70 m, hluboká 0,22 m. Zeď je silná 0,45 m, zůstane z ní 0,23 m.\n</li><li>\nKrb je uprostřed niky přímo před komínem (x 12,85–13,95, komín je za zdí na x 12,95–13,45). Z líce zdi vystupuje jen 0,25 m.\n</li><li>\nPo stranách niky je místo na polena.\n</li><li>\nKouřovod vede rovně dozadu přes zeď do komína. Plášť nad krbem odpadá a stěna nad nikou zůstává čistá až do krovu.\n</li><li>\nKrb je o 0,45 m blíž k hale a obývák je díky tomu o něco volnější. Pohovka a stolek jsou posunuté s ním.\n</li></ul>\n</li><li>\n<strong>Obývák s jídelnou 2.05 (25,1 m²)</strong> je dál celý otevřený do krovu (x 12,60–16,95).\n</li><li>\nZbytek je beze změny proti V9: ochoz s knihovnou, točité schody v hale, pracovna, zadní trakt a vikýř.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 25,1, kuchyně 16,8;\n</li><li>\nzadní trakt 64,2 m² jako ve V8 a V9.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 63,2 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 214,6 m².\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Nika pro krb:</strong>\n<ul><li>\nOslabuje nosnou podélnou zeď (0,45 → 0,23 m v šířce 1,70 m). Nad nikou je potřeba překlad. Velikost niky a překlad musí posoudit statik.\n</li><li>\nKouřovod do komína musí posoudit kominík, včetně odstupu od hořlavých hmot.\n</li><li>\nPro zapuštění se hodí krbová vložka s obestavbou z nehořlavého materiálu.\n</li></ul>\n</li><li>\n<strong>Žebřík:</strong>\n<ul><li>\nPři sklonu 78° se leze čelem k žebříku.\n</li><li>\nVýstup přes hranu ochozu je bez poklopu, mezera v zábradlí by mohla mít branku nebo řetěz.\n</li><li>\nPřípadně by šel nahradit schodišťovým žebříkem se střídavými stupni.\n</li></ul>\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 potřebuje průvlak nebo nosnou stěnu (jako ve V9). Hrana stropu nad kuchyní je teď na x 16,95.\n</li><li>\n<strong>Jinak stejné jako ve V9:</strong> technická místnost, špajz, koupelna 2, průběžný vikýř a souhlas stavebního úřadu.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V10_rekonstrukce.blend</code> (kolekce <code>V10_Rekonstrukce</code>, nábytek je v <code>V10_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V10\\Prasklice_V10_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V10\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb v nice, komín), R02 x = 10,05 (točité schody), R03 y = 4,4 (žebřík na hranu ochozu), R04 x = 17,2 (skříně, předsíň, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V10\\V10_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V10\\V10_vizualizace_*.png</code>.\n</li><li>\n<strong>Detailní vizualizace (Cycles, 2880 × 1800, druhá sada z nových míst):</strong> <code>bim\\varianty\\V10\\V10_detail_*.png</code> (skript vizualizací s <code>-- detail</code>).\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b37_varianta10.py</code> (model, staví se z <code>Prasklice_V9_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b38_varianta10_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V10</code>);\n</li><li>\n<code>scripts\\b39_varianta10_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b40_varianta10_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>\n<h3>TZB: energie, podlahové vytápění, elektro, voda, větrání (koncepce, 2. 12. 2026)</h3>\n<p>Výkresy jsou v <code>bim\\varianty\\V10\\tzb\\</code> (PDF A3 1:100 a SVG nad půdorysy z Bonsai). Generuje je <code>scripts\\b41_tzb_varianty.py V10</code>.</p>\n<ul><li>\n<strong>T00 Energetická bilance:</strong> tepelné ztráty po místnostech, zdroj tepla, roční spotřeba, příkon elektro, předpoklady a co je nutné ověřit.\n</li><li>\n<strong>T01, T02 Podlahové vytápění 2.NP a podkroví:</strong> 16 okruhů. R1 v technické místnosti má 7 okruhů, R2 ve vestavěné skříni v chodbě 2.04 má 9 okruhů. Rozteč je 100–200 mm, nejdelší okruh má asi 86 m. Špajz a technická místnost jsou bez podlahovky. V podkroví se topí jen tam, kde je světlá výška aspoň 1,0 m.\n</li><li>\n<strong>T03, T04 Elektro:</strong> rozvaděč RB je v hale 2.13. Výkresy ukazují světla, vypínače, zásuvky, pevné přívody spotřebičů, datové zásuvky a hlásiče požáru. Je tam i 21 okruhů rozvaděče a příkonová bilance.\n</li><li>\n<strong>T05 Voda a kanalizace:</strong> stoupačka vody V1 vede z 1.NP. Zásobník teplé vody 200 l je v technické místnosti, k oběma koupelnám vede cirkulace. Odpady jsou ve třech stoupačkách: S1 koupelna, S2 koupelna 2 a technická, S3 kuchyň.\n</li><li>\n<strong>T06, T07 Větrání:</strong> rekuperace asi 300 m³/h je v technické místnosti, sání a výfuk vedou dvorní stěnou. Přívod je asi 210 m³/h, odvod asi 200 m³/h.\n</li></ul>\n<p><strong>Hlavní čísla:</strong> tepelná ztráta bytu je asi 4,9 kW. Zdrojem je tepelné čerpadlo vzduch–voda 6 kW s venkovní jednotkou ve dvoře, krb je doplňkový zdroj. Spád je 35/30 °C. Vytápění potřebuje asi 10,5 MWh tepla ročně. Elektřiny se za rok spotřebuje asi 7,5 MWh, včetně teplé vody a domácnosti. Soudobý příkon je asi 13,4 kW, takže stačí hlavní jistič 3×25 A. Plyn není potřeba.</p>\n<p>Krb je v nice podélné zdi. Podlahovka vynechává 0,4 m kolem niky a předložky. Žebřík stojí v obýváku na hraně ochozu.</p>\n<p><strong>Předpoklady k ověření:</strong></p>\n<ul><li>\nUliční fasáda zůstává bez zateplení (U 1,30) a je to největší únik tepla. Dvorní stěna, vikýř a východní štít jsou zateplené 140 mm.\n</li><li>\nStřecha je zateplená mezi a pod krokvemi (U 0,16). Přízemí je temperované na 15 °C.\n</li><li>\nStatik musí posoudit přitížení stávajícího stropu podlahovkou: suchý systém asi 40 kg/m², anhydrit asi 75 kg/m².\n</li><li>\nLežaté odpady v podlaze zadního traktu potřebují skladbu podlahy aspoň 12 cm.\n</li><li>\nVenkovní jednotka tepelného čerpadla ve dvoře: ověřit hluk, souhlas souseda a stavební úřad.\n</li><li>\nU distributora ověřit kapacitu přípojky a sazbu pro tepelné čerpadlo.\n</li></ul>",
+   "poznamky": "<h2>Rekonstrukce – varianta 10 (studie): úprava V9 – otočený žebřík na hranu ochozu, delší řada skříní, krb zapuštěný ve zdi</h2>\n<p>Zadání (30. 11. 2026), vychází z V9:</p>\n<ul><li>\nstrmý žebřík na ochoz nad kuchyní otočit o 90° a klidně ho vést na okraj ochozu (ochoz se může trochu zúžit);\n</li><li>\nv kuchyni přidat ještě jednu vysokou skříň, aby se řada prodloužila;\n</li><li>\nkrb zapustit do stěny jako designový prvek, aby byl zároveň blíž ke komínu.\n</li></ul>\n<p>Výšky jsou stejné jako ve V8 a V9: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<p><strong>Střecha se nepřekrývá:</strong> tepelná izolace je mezi krokvemi a pod nimi, se sádrokartonem. Vnitřní šikmina je proto o 0,20 m níž než spodní líc stávající střechy (svisle 0,45 m pod horním lícem krytiny). Uliční fasáda a podélná zeď končí na koruně +5,65 (horní líc vazných trámů) a šikmina začíná hned nad ní. Pod hřebenem je v podkroví 2,35 m, na y 2,0 1,16 m, na y 4,5 1,67 m a na y 5,0 1,28 m. Plný strop 2 m je jen v pásu asi 0,9 m u hřebene. Příčky zadního traktu končí u podélné zdi pod spodním lícem pozednice a vestavěné skříně v chodbě pod spodním lícem vazných trámů (+5,44), takže se s krovem nekříží.</p>\n<h3>Co se změnilo proti V9</h3>\n<ul><li>\n<strong>Strmý žebřík otočený o 90°:</strong>\n<ul><li>\nStojí v obýváku těsně před koncem řady vysokých skříní (x 16,31–16,89, y 4,15–4,70). Leze se k východu a vystupuje se rovnou přes hranu ochozu.\n</li><li>\nPoklop ve stropu odpadá. V zábradlí na hraně ochozu je mezera 0,55 m pro výstup a štěřiny žebříku pokračují 1 m nad podlahu ochozu jako madla.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm.\n</li><li>\nNad výstupem je 1,51–1,95 m, uprostřed žebříku 1,73 m (ve V9 1,71 m nad poklopem), včetně izolace pod krokvemi. Žebřík je proto o kus jižněji než skříně, blíž k hřebeni.\n</li><li>\nPata žebříku nepřekáží: jídelní stůl je u ulice, předsíň zůstává volná.\n</li></ul>\n</li><li>\n<strong>Ochoz nad kuchyní 3.03 (16,8 m², ve V9 17,6 m²):</strong> je o 0,15 m užší, hrana je na x 16,95. Knihovna podél štítu, křeslo a lampa jsou beze změny.\n</li><li>\n<strong>Kuchyně s předsíní 2.06 (16,8 m²):</strong> řada vysokých skříní do stropu je o jednu skříň delší (x 16,95–17,55, na místě bývalého žebříku). Za ní je lednice a další 3 skříně až ke štítu.\n</li><li>\n<strong>Krb zapuštěný ve zdi:</strong>\n<ul><li>\nV podélné zdi je nika 1,70 × 1,70 m, hluboká 0,22 m. Zeď je silná 0,45 m, zůstane z ní 0,23 m.\n</li><li>\nKrb je uprostřed niky přímo před komínem (x 12,85–13,95, komín je za zdí na x 12,95–13,45). Z líce zdi vystupuje jen 0,25 m.\n</li><li>\nPo stranách niky je místo na polena.\n</li><li>\nKouřovod vede rovně dozadu přes zeď do komína. Plášť nad krbem odpadá a stěna nad nikou zůstává čistá až do krovu.\n</li><li>\nKrb je o 0,45 m blíž k hale a obývák je díky tomu o něco volnější. Pohovka a stolek jsou posunuté s ním.\n</li></ul>\n</li><li>\n<strong>Obývák s jídelnou 2.05 (25,1 m²)</strong> je dál celý otevřený do krovu (x 12,60–16,95).\n</li><li>\nZbytek je beze změny proti V9: ochoz s knihovnou, točité schody v hale, pracovna, zadní trakt a vikýř.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,4 m²:</strong>\n<ul><li>\nhlavní trakt: pokoj 16,8, pracovna 10,3, hala se schody 10,3, chodba 8,0, obývák 25,1, kuchyně 16,8;\n</li><li>\nzadní trakt 64,2 m² jako ve V8 a V9.\n</li></ul>\n</li><li>\n<strong>Podkroví a ochozy mají 63,2 m²:</strong> 3.01 20,1, 3.02 ochoz s knihovnou 26,3 a 3.03 ochoz nad kuchyní 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 214,6 m².\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Nika pro krb:</strong>\n<ul><li>\nOslabuje nosnou podélnou zeď (0,45 → 0,23 m v šířce 1,70 m). Nad nikou je potřeba překlad. Velikost niky a překlad musí posoudit statik.\n</li><li>\nKouřovod do komína musí posoudit kominík, včetně odstupu od hořlavých hmot.\n</li><li>\nPro zapuštění se hodí krbová vložka s obestavbou z nehořlavého materiálu.\n</li></ul>\n</li><li>\n<strong>Žebřík:</strong>\n<ul><li>\nPři sklonu 78° se leze čelem k žebříku.\n</li><li>\nVýstup přes hranu ochozu je bez poklopu, mezera v zábradlí by mohla mít branku nebo řetěz.\n</li><li>\nPřípadně by šel nahradit schodišťovým žebříkem se střídavými stupni.\n</li></ul>\n</li><li>\n<strong>Statika:</strong> okraj stropu na x 12,60 potřebuje průvlak nebo nosnou stěnu (jako ve V9). Hrana stropu nad kuchyní je teď na x 16,95.\n</li><li>\n<strong>Jinak stejné jako ve V9:</strong> technická místnost, špajz, koupelna 2, průběžný vikýř a souhlas stavebního úřadu.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Procházka ve 3D:</strong> <code>web\\prochazka.html?v=V10</code> (v prohlížeči, WASD + myš; export <code>scripts\\b42_prochazka_export.py</code>).\n</li><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V10_rekonstrukce.blend</code> (kolekce <code>V10_Rekonstrukce</code>, nábytek je v <code>V10_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V10\\Prasklice_V10_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V10\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb v nice, komín), R02 x = 10,05 (točité schody), R03 y = 4,4 (žebřík na hranu ochozu), R04 x = 17,2 (skříně, předsíň, ochoz nad kuchyní);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Pohledy (EEVEE):</strong> <code>bim\\varianty\\V10\\V10_pohled_*.png</code>.\n</li><li>\n<strong>Vizualizace (Cycles):</strong> <code>bim\\varianty\\V10\\V10_vizualizace_*.png</code>.\n</li><li>\n<strong>Detailní vizualizace (Cycles, 2880 × 1800, druhá sada z nových míst):</strong> <code>bim\\varianty\\V10\\V10_detail_*.png</code> (skript vizualizací s <code>-- detail</code>).\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b37_varianta10.py</code> (model, staví se z <code>Prasklice_V9_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b38_varianta10_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V10</code>);\n</li><li>\n<code>scripts\\b39_varianta10_pohledy.py</code> (pohledy);\n</li><li>\n<code>scripts\\b40_varianta10_vizualizace.py</code> (vizualizace, <code>-- test</code> / <code>-- final</code>).\n</li></ul>\n</li></ul>\n<h3>TZB: energie, podlahové vytápění, elektro, voda, větrání (koncepce, 2. 12. 2026)</h3>\n<p>Výkresy jsou v <code>bim\\varianty\\V10\\tzb\\</code> (PDF A3 1:100 a SVG nad půdorysy z Bonsai). Generuje je <code>scripts\\b41_tzb_varianty.py V10</code>.</p>\n<ul><li>\n<strong>T00 Energetická bilance:</strong> tepelné ztráty po místnostech, zdroj tepla, roční spotřeba, příkon elektro, předpoklady a co je nutné ověřit.\n</li><li>\n<strong>T01, T02 Podlahové vytápění 2.NP a podkroví:</strong> 16 okruhů. R1 v technické místnosti má 7 okruhů, R2 ve vestavěné skříni v chodbě 2.04 má 9 okruhů. Rozteč je 100–200 mm, nejdelší okruh má asi 86 m. Špajz a technická místnost jsou bez podlahovky. V podkroví se topí jen tam, kde je světlá výška aspoň 1,0 m.\n</li><li>\n<strong>T03, T04 Elektro:</strong> rozvaděč RB je v hale 2.13. Výkresy ukazují světla, vypínače, zásuvky, pevné přívody spotřebičů, datové zásuvky a hlásiče požáru. Je tam i 21 okruhů rozvaděče a příkonová bilance.\n</li><li>\n<strong>T05 Voda a kanalizace:</strong> stoupačka vody V1 vede z 1.NP. Zásobník teplé vody 200 l je v technické místnosti, k oběma koupelnám vede cirkulace. Odpady jsou ve třech stoupačkách: S1 koupelna, S2 koupelna 2 a technická, S3 kuchyň.\n</li><li>\n<strong>T06, T07 Větrání:</strong> rekuperace asi 300 m³/h je v technické místnosti, sání a výfuk vedou dvorní stěnou. Přívod je asi 210 m³/h, odvod asi 200 m³/h.\n</li></ul>\n<p><strong>Hlavní čísla:</strong> tepelná ztráta bytu je asi 4,9 kW. Zdrojem je tepelné čerpadlo vzduch–voda 6 kW s venkovní jednotkou ve dvoře, krb je doplňkový zdroj. Spád je 35/30 °C. Vytápění potřebuje asi 10,5 MWh tepla ročně. Elektřiny se za rok spotřebuje asi 7,5 MWh, včetně teplé vody a domácnosti. Soudobý příkon je asi 13,4 kW, takže stačí hlavní jistič 3×25 A. Plyn není potřeba.</p>\n<p>Krb je v nice podélné zdi. Podlahovka vynechává 0,4 m kolem niky a předložky. Žebřík stojí v obýváku na hraně ochozu.</p>\n<p><strong>Předpoklady k ověření:</strong></p>\n<ul><li>\nUliční fasáda zůstává bez zateplení (U 1,30) a je to největší únik tepla. Dvorní stěna, vikýř a východní štít jsou zateplené 140 mm.\n</li><li>\nStřecha je zateplená mezi a pod krokvemi (U 0,16). Přízemí je temperované na 15 °C.\n</li><li>\nStatik musí posoudit přitížení stávajícího stropu podlahovkou: suchý systém asi 40 kg/m², anhydrit asi 75 kg/m².\n</li><li>\nLežaté odpady v podlaze zadního traktu potřebují skladbu podlahy aspoň 12 cm.\n</li><li>\nVenkovní jednotka tepelného čerpadla ve dvoře: ověřit hluk, souhlas souseda a stavební úřad.\n</li><li>\nU distributora ověřit kapacitu přípojky a sazbu pro tepelné čerpadlo.\n</li></ul>",
    "rendery": {
     "ulice": "img/V10/ulice.webp",
     "dvur": "img/V10/dvur.webp",

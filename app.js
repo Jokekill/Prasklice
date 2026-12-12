@@ -140,6 +140,8 @@
     const g3d = newGroup(patra.filter(p => p.rez3d).map(p => ({ src: p.rez3d, title: `${v.nazev} – 3D řez: ${p.nazev}`, sub: "axonometrie, střecha skrytá", transp: true })));
     const other = v.vykresy.filter(x => !x.kod.startsWith("P"));
     const gOth = newGroup(other.map(x => ({ src: x.src, title: `${x.kod} ${x.nazev}`, sub: v.nazev, pdf: x.pdf })));
+    const tzb = v.tzb || [], tzbV = tzb.filter(x => x.src), tzbT = tzb.filter(x => !x.src);
+    const gTzb = newGroup(tzbV.map(x => ({ src: x.src, title: `${x.kod} ${x.nazev}`, sub: v.nazev + " · koncepční návrh TZB", pdf: x.pdf })));
     const gPoh = newGroup(v.pohledy.map(p => ({ src: p.src, title: p.nazev, sub: v.nazev + " · pohled z modelu" })));
 
     const floorHtml = fl ? (() => {
@@ -164,6 +166,7 @@
         <div class="txt">
           <h1>${dot(v)}${esc(v.nazev)} <span class="badge">${esc(v.typ || "")}</span> <span class="badge">${esc(v.datum || "")}</span></h1>
           <p class="lead">${esc(v.shrnuti || "")}</p>
+          ${v.prochazka ? `<p><a class="btn walk" href="${esc(v.prochazka)}">Projít se uvnitř ve 3D →</a> <span class="muted">v prohlížeči, pohyb WASD a myší</span></p>` : ""}
           ${v.body && v.body.length ? `<ul>${v.body.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
         </div>
         <div class="ext">${extItems.map((e, i) => `<figure>${shot(gExt, i, e.src, e.title)}<figcaption>${esc(e.title.split(" – ").pop())}</figcaption></figure>`).join("")}</div>
@@ -177,10 +180,14 @@
       ${other.length ? `<section><div class="sec-h"><h2>Řezy a pohledy</h2><span class="muted">${other.length} výkresů</span></div>
         <div class="grid">${other.map((x, i) => `<div class="card tile">${shot(gOth, i, x.src, x.nazev)}
           <div class="meta"><div><b>${esc(x.kod)}</b>${esc(x.nazev)}</div>${x.pdf ? `<a class="btn" href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF</a>` : ""}</div></div>`).join("")}</div></section>` : ""}
+      ${tzb.length ? `<section id="tzb"><div class="sec-h"><h2>Energie a technické vybavení (TZB)</h2><span class="muted">podlahové topení, elektro, voda a kanalizace, větrání · koncepční návrh, ne projekt</span></div>
+        ${tzbT.map(x => `<p><a class="btn" href="${esc(x.pdf)}" target="_blank" rel="noopener">${esc(x.kod)} · ${esc(x.nazev)} (PDF)</a></p>`).join("")}
+        <div class="grid">${tzbV.map((x, i) => `<div class="card tile">${shot(gTzb, i, x.src, x.nazev)}
+          <div class="meta"><div><b>${esc(x.kod)}</b>${esc(x.nazev)}</div>${x.pdf ? `<a class="btn" href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF</a>` : ""}</div></div>`).join("")}</div></section>` : ""}
       ${v.pohledy.length ? `<section><div class="sec-h"><h2>Pohledy dovnitř</h2></div>
         <div class="grid">${v.pohledy.map((p, i) => `<div class="card tile photo">${shot(gPoh, i, p.src, p.nazev)}<div class="meta"><div>${esc(p.nazev)}</div></div></div>`).join("")}</div></section>` : ""}
       <section><div class="sec-h"><h2>PDF ke stažení</h2><span class="muted">výkresy A3, měřítko 1:100</span></div>
-        <div class="card pad pdfs">${v.vykresy.filter(x => x.pdf).map(x => `<a class="btn" href="${esc(x.pdf)}" target="_blank" rel="noopener">${esc(x.kod)} · ${esc(x.nazev)}</a>`).join("") || `<span class="muted">Žádné PDF.</span>`}</div></section>
+        <div class="card pad pdfs">${v.vykresy.concat(tzb).filter(x => x.pdf).map(x => `<a class="btn" href="${esc(x.pdf)}" target="_blank" rel="noopener">${esc(x.kod)} · ${esc(x.nazev)}</a>`).join("") || `<span class="muted">Žádné PDF.</span>`}</div></section>
       ${v.poznamky ? `<section><details class="card notes" open><summary>Poznámky k verzi</summary><div class="md">${v.poznamky}</div></details></section>` : ""}`;
 
     $("#app").querySelectorAll("[data-floor]").forEach(b => b.addEventListener("click", () => {

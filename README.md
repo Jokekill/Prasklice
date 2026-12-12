@@ -30,7 +30,9 @@ Asi za minutu je nová podoba online.
 | `verze.json` | **Texty k verzím** (název, datum, shrnutí, hlavní body, které výkresy a modely použít). Upravuje se ručně. |
 | `data.js` | Vygenerovaná data. **Neupravovat ručně**, přepisuje ho `scripts/20_web.py`. |
 | `img/<verze>/` | Výkresy (`vykres_*.webp`), 3D rendery (`ulice`, `dvur`, `rez_1np`, `rez_2np`, `rez_podkrovi`), pohledy dovnitř (`pohled_N`) |
-| `pdf/<verze>/` | PDF výkresy ke stažení |
+| `pdf/<verze>/` | PDF výkresy ke stažení (včetně výkresů TZB `T00`–`T07`) |
+| `prochazka.html`, `prochazka.js` | 3D procházka v prohlížeči (WebGL 2, bez knihoven): WASD + myš, na mobilu dotykem |
+| `prochazka/<verze>.js` | Model pro procházku se zapečeným světlem. **Neupravovat ručně**, vytváří ho `scripts/b42_prochazka_export.py`. |
 
 ## Přidání nové verze (např. V4)
 
@@ -52,6 +54,14 @@ Místnosti, které se nemají počítat do součtů ploch, se zapisují do `verz
 
 Barvy verzí jsou ve `styl.css` připravené až do V6 (`--c-V4` …). Pro další verze stačí přidat řádek.
 
+## Procházka (V10)
+
+Po změně modelu nebo vizualizací V10 se model pro procházku vytvoří znovu (asi 10–15 minut, světlo se počítá na grafické kartě):
+```
+E:\Tools\Blender\blender.exe -b blender/Prasklice_V10_rekonstrukce.blend --python scripts/b42_prochazka_export.py -- final
+```
+S `-- test` místo `-- final` je to za minutu v hrubší kvalitě. Tlačítko na stránce verze přidá `scripts/20_web.py`, když soubor `prochazka/<verze>.js` existuje.
+
 ## Skripty
 
 - `scripts/20_web.py` sestaví web:
@@ -62,6 +72,7 @@ Barvy verzí jsou ve `styl.css` připravené až do V6 (`--c-V4` …). Pro dalš
   - `data.js`.
   Obrázky, které jsou aktuální, přeskočí.
 - `scripts/b13_web_rendery.py` vytvoří v Blenderu 3D obrázky verze (z ulice, ze dvora, řezy po podlažích bez střechy).
+- `scripts/b41_tzb_varianty.py` vytvoří výkresy TZB variant (`bim/varianty/<verze>/tzb/`); na web je přidá `20_web.py`.
 - `scripts/b14_web_obrazky.py` ořízne bílé okraje a převede obrázky na WebP (v Blenderu, přes numpy).
 
 Krov (vazné trámy, kleštiny, zadní vaznice se sloupky) je změřený ve skenu (`scripts/21_tramy*.py`, `analysis/mereni.md`) a staví ho `b02` do podkolekce `*_Krov`, takže je ve všech modelech. Po změně je nutné přegenerovat všechny modely (b02 → b06/b08/b11/b15/b18 s IFC skripty).

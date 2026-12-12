@@ -104,6 +104,8 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 5px; }
 .dtitle { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 2px 2px 10px; font-size: 14px; }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 500; cursor: pointer; white-space: nowrap; }
 .btn:hover { border-color: #c9c3b6; background: var(--soft); }
+.btn.walk { background: var(--accent); border-color: var(--accent); color: #fff; font-size: 15px; padding: 9px 16px; }
+.btn.walk:hover { background: #9c4526; border-color: #9c4526; }
 .note { font-size: 13px; color: #6d5b2a; background: #fbf3dc; border: 1px solid #efe0b3; padding: 6px 10px; border-radius: 7px; margin-bottom: 10px; }
 .side { display: flex; flex-direction: column; gap: 18px; }
 .side .shot { aspect-ratio: 18 / 13; }

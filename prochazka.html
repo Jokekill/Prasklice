@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Procházka domem – RD Prasklice</title>
+<style>
+  :root { --accent: #b5532f; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #20211f; color: #f4f1ea; font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+  .panel { background: rgba(28, 28, 26, .78); border-radius: 10px; }
+  #room { position: fixed; left: 16px; top: 16px; padding: 8px 14px; pointer-events: none; }
+  #room b { display: block; font-size: 17px; font-weight: 600; }
+  #room span { color: #cfc9bc; font-size: 13px; }
+  #map { position: fixed; left: 16px; bottom: 16px; width: 270px; height: 178px; pointer-events: none; }
+  #tools { position: fixed; right: 16px; top: 16px; display: flex; gap: 8px; }
+  button, .btn { font: inherit; font-size: 14px; color: #f4f1ea; background: rgba(28, 28, 26, .78); border: 1px solid rgba(255, 255, 255, .22); border-radius: 8px; padding: 7px 13px; cursor: pointer; text-decoration: none; }
+  button:hover, .btn:hover { background: rgba(70, 66, 60, .9); }
+  button:focus-visible, .btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  #hint { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); padding: 8px 16px; font-size: 14px; pointer-events: none; opacity: 0; transition: opacity .3s; text-align: center; }
+  #hint.on { opacity: 1; }
+  #dot { position: fixed; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: rgba(255, 255, 255, .75); box-shadow: 0 0 2px #000; pointer-events: none; }
+  #menu { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(20, 20, 18, .45); padding: 16px; overflow: auto; }
+  #menu[hidden] { display: none; }
+  .box { max-width: 760px; width: 100%; padding: 24px 28px; background: rgba(28, 28, 26, .93); border-radius: 12px; margin: auto; }
+  h1 { font-size: 23px; margin: 0 0 4px; line-height: 1.25; }
+  h2 { font-size: 15px; margin: 20px 0 8px; }
+  p { margin: 0 0 10px; color: #ddd7cb; }
+  #go { background: var(--accent); border-color: var(--accent); font-size: 17px; padding: 11px 26px; margin-top: 6px; }
+  #go:hover { background: #9c4526; }
+  #go[disabled] { opacity: .6; cursor: default; }
+  .keys { display: grid; grid-template-columns: max-content 1fr; gap: 5px 14px; margin: 14px 0; }
+  .keys dt { font-weight: 600; } .keys dd { margin: 0; color: #ddd7cb; }
+  .jump { display: flex; flex-wrap: wrap; gap: 7px; }
+  .touch #dot { display: none; }
+  .touch #map { width: 180px; height: 119px; bottom: auto; top: 84px; }
+  @media (max-width: 600px) { .box { padding: 18px; } }
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="3D procházka domem"></canvas>
+<div id="room" class="panel" hidden><b></b><span></span></div>
+<canvas id="map" class="panel" hidden></canvas>
+<div id="dot"></div>
+<div id="tools"><button id="bmenu">Menu (M)</button><a class="btn" id="back" href="index.html">Zpět na web</a></div>
+<div id="hint" class="panel"></div>
+<div id="menu"><div class="box">
+  <h1>Procházka domem – <span id="nazev">varianta</span></h1>
+  <p id="stav">Načítám model, chvilku to potrvá…</p>
+  <dl class="keys" id="keys"></dl>
+  <button id="go" disabled>Načítám…</button>
+  <h2>Skočit rovnou do místnosti</h2>
+  <div class="jump" id="jump"></div>
+</div></div>
+<script src="prochazka.js?v=202612121403"></script>
+</body>
+</html>
