@@ -1059,10 +1059,15 @@
         "Ochoz s knihovnou je kratší (19,3 m², ve V10 26,3 m²), takže v otevřeném prostoru zůstávají vidět 2 vazné trámy.",
         "Pokoje do ulice jsou menší: pokoj 2.01 má 10,5 m², pracovna 2.02 má 9,2 m² a tvar L kolem točitých schodů. Každý má 1 okno a vlastní dveře z chodby.",
         "Strmý žebřík na ochoz nad kuchyní stojí v koutě u štítu na konci řady vysokých skříní. Vystupuje se pod hřeben, kde je 1,9 m.",
-        "Varná deska je v lince podél štítu vedle dřezu, ostrůvek slouží jako pracovní plocha a bar s přesahem na kolena.",
+        "Varná deska je v lince podél štítu vedle dřezu, ostrůvek je pracovní plocha se zásuvkami (bez barových židlí, jídelní stůl stojí hned vedle).",
         "Schodiště z přízemí začíná u dvora, vede podél štítu a nahoře se stočí přímo ke dveřím do kuchyně.",
         "Z místnosti 1.10 vedou nové dveře na dvůr, stávající okno vedle nich se zúží.",
         "Krb v nice, točité schody, pokoj v podkroví a zadní trakt jsou stejné jako ve V10.",
+        "Zabydlení (13. 12. 2026): pohovka čelem k promítací stěně mezi obývákem a pracovnou (projektor s krátkou projekcí na skříňce), jídelní stůl podél ostrůvku, vánoční stromek u krbu, kytky a světýlka na trámech, hrací deka.",
+        "Kuchyň: velká lednice 0,91 m a kávový kout s pákovým kávovarem, mlýnkem a vlastním malým dřezem v řadě vysokých skříní, kuchyňský robot na lince, mikrovlnka v ostrůvku.",
+        "Sprchy v obou koupelnách mají niku v obkladu. Pracovna má obraz Poslední večeře 2,5 × 1,5 m, po domě jsou další obrazy a fotky.",
+        "Dětský kout: postýlka a přebalovací komoda v pokoji 2.07. Úklidová nika ve špajzu, prádelní pult v technické místnosti, klávesy a kytara na ochozu 3.02.",
+        "Přízemí: botník se zrcadlem, šatní skříň a kočárek ve vstupu, skříně pod schody a 2 kola v 1.10. Na dvoře je stůl s lavicemi.",
         "Vybavení má skutečné rozměry a průchody jsou zkontrolované: hlavní cesta má všude aspoň 0,80 m, nejužší místo je u žebříku (0,56–0,60 m).",
         "Nutno ověřit: hrana kratšího ochozu potřebuje vlastní průvlak, otvory ve stropech výměny a dveře na dvůr nový překlad (statik). Výkresy TZB jsou zatím jen pro V9 a V10."
       ],
@@ -1083,8 +1088,12 @@
           "Vizualizace: od točitých schodů přes obývák ke kuchyni"
         ],
         [
-          "bim/varianty/V11/V11_vizualizace_cteci_kout_pridane_okno.png",
-          "Vizualizace: čtecí kout u přidaného okna"
+          "bim/varianty/V11/V11_vizualizace_promitaci_stena.png",
+          "Vizualizace: pohovka a promítací stěna, hrací deka"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_vanocni_stromek_krb.png",
+          "Vizualizace: vánoční stromek u krbu, kytky a světýlka na trámech"
         ],
         [
           "bim/varianty/V11/V11_vizualizace_obyvak_krb_hala.png",
@@ -1129,6 +1138,26 @@
         [
           "bim/varianty/V11/V11_vizualizace_kuchyne_linka_varna_deska.png",
           "Vizualizace: linka s varnou deskou, troubou a dřezem"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_kavovy_kout_lednice.png",
+          "Vizualizace: velká lednice a kávový kout s vlastním dřezem"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_pracovna_posledni_vecere.png",
+          "Vizualizace: pracovna s Poslední večeří (2,5 × 1,5 m)"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_ochoz_hudebni_kout.png",
+          "Vizualizace: ochoz 3.02: klávesy a kytara"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_pod_schody_kola.png",
+          "Vizualizace: přízemí 1.10: úložné skříně pod schody a kola"
+        ],
+        [
+          "bim/varianty/V11/V11_vizualizace_dvur_posezeni.png",
+          "Vizualizace: posezení na dvoře"
         ],
         [
           "bim/varianty/V11/V11_vizualizace_koupelna_2_09.png",

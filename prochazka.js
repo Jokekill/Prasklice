@@ -41,6 +41,16 @@
   });
   [[.14, .18, .27], [.80, .77, .70], [.45, .20, .16], [.28, .34, .27], [.58, .48, .36], [.08, .08, .09], [.50, .56, .62], [.68, .52, .42]].forEach((c, i) => MAT["VIZ_textil_" + i] = { t: 12, c });
   [[.45, .10, .06], [.72, .45, .14], [.35, .40, .16], [.70, .62, .48]].forEach((c, i) => MAT["VIZ_zavarenina_" + i] = { t: 0, c, g: .5 });
+  // zabydlení V11 (scripts/b49_zabydleni.py)
+  Object.assign(MAT, {
+    VIZ_projekce: { t: 0, c: [.93, .93, .92] }, VIZ_projektor: { t: 0, c: [.62, .62, .63], g: .4 }, VIZ_klavir: { t: 0, c: [.02, .02, .022], g: 1 },
+    VIZ_kytara: { t: 0, c: [.72, .50, .26], g: .6 }, VIZ_robot: { t: 0, c: [.55, .06, .05], g: .8 }, VIZ_kraft: { t: 12, c: [.55, .42, .28] },
+    VIZ_kava_zrna: { t: 0, c: [.12, .06, .03], g: .3 }, VIZ_jehlici: { t: 0, c: [.03, .11, .05] }, VIZ_ozdoba_cervena: { t: 0, c: [.55, .04, .04], g: 1 },
+    VIZ_ozdoba_zlata: { t: 11, c: [.80, .60, .25] }, VIZ_svetylko: { t: 7, c: [7, 5, 3] }, VIZ_kolo_zelene: { t: 0, c: [.10, .28, .20], g: .6 },
+    VIZ_kolo_bile: { t: 0, c: [.80, .80, .78], g: .5 }, VIZ_hraci_deka: { t: 12, c: [.78, .66, .52] }, VIZ_posledni_vecere: { t: 15 },
+  });
+  [[.62, .28, .16], [.78, .58, .25], [.36, .45, .35], [.14, .20, .34], [.88, .84, .75], [.70, .45, .45], [.12, .12, .13], [.45, .62, .75], [.48, .46, .20], [.50, .20, .12]]
+    .forEach((c, i) => MAT["VIZ_umeni_" + i] = { t: 0, c });
   kn.forEach((c, i) => MAT["VIZ_kniha_" + i] = { t: 0, c });
   kn2.forEach((c, i) => MAT["VIZ_kniha2_" + i] = { t: 0, c });
   function material(n) {
@@ -71,7 +81,7 @@
   const FS = `#version 300 es
   precision highp float; precision highp int;
   in vec3 vP, vN, vC, vL; in vec2 vU; out vec4 o;
-  uniform sampler2D uLM; uniform int uT, uLight, uAxis; uniform vec3 uC, uC2, uEye, uZem; uniform float uG, uExp, uTime, uR, uGam;
+  uniform sampler2D uLM, uPic; uniform int uT, uLight, uAxis; uniform vec3 uC, uC2, uEye, uZem; uniform float uG, uExp, uTime, uR, uGam;
   ${COMMON}
   float h1(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
   float h3(vec3 p){ p=fract(p*.3183099+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
@@ -114,6 +124,7 @@
     else if(uT==13){ c=planks(vP.xy,vec3(.40,.37,.33),vec3(.50,.47,.42),vec3(.22,.21,.19),.40,.60,.004,.3); }
     else if(uT==14){ vec2 f=fract(vP.xy/.60); float d=min(min(f.x,1.-f.x),min(f.y,1.-f.y))*.60, px=max(fwidth(vP.x),fwidth(vP.y))+1e-5;
       c=mix(mix(vec3(.40,.39,.36),vec3(.54,.52,.48),fbm(vP*3.)),vec3(.30,.29,.27),(1.-smoothstep(.0025,.0025+px,d))*clamp(.006/px,0.,1.)); }
+    else if(uT==15){ vec2 q=clamp(vec2((3.20-vP.y)/2.5,(vP.z-3.95)/1.5),0.,1.); c=pow(texture(uPic,q).rgb,vec3(2.2)); }  // Poslední večeře, 2,5 × 1,5 m na x 9,87
     else c*=.985+.03*ns(vP*30.);
     if(uG>0. && (uT!=1||n.z>.5)) add=L*uG*(.02+.35*fre);
     o=vec4(agx((c*L+add)*uExp),al); }`;
@@ -137,13 +148,14 @@
     ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.4, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr", 10.0, 17.5, -0.06, 11.0, 10.0],
   ],
     V11: [
-    ["2.05", "Obývák", 16.35, 1.15, Z2, 11.4, 4.8], ["2.05", "Čtecí kout u přidaného okna", 13.4, 2.6, Z2, 10.4, 1.2], ["2.06", "Kuchyně", 18.6, 2.7, Z2, 14.5, 2.6],
-    ["2.06", "Kout se žebříkem", 18.9, 5.7, Z2, 19.5, 4.7], ["2.05", "U krbu", 15.35, 5.0, Z2, 13.3, 6.1], ["2.03", "Hala s točitými schody", 12.2, 5.6, Z2, 9.8, 4.2],
-    ["2.01", "Pokoj 2.01", 6.4, 3.9, Z2, 5.6, 1.0], ["2.02", "Pracovna 2.02", 7.9, 4.0, Z2, 8.8, 0.8], ["2.04", "Chodba", 5.2, 5.1, Z2, 12.0, 5.1],
+    ["2.05", "Obývák", 16.75, 0.95, Z2, 11.4, 3.6], ["2.05", "Pohovka a promítací stěna", 14.35, 3.35, Z2, 10.0, 1.9], ["2.06", "Kuchyně", 18.6, 2.7, Z2, 14.5, 2.6],
+    ["2.06", "Kávový kout a lednice", 18.3, 3.05, Z2, 18.3, 5.2],
+    ["2.06", "Kout se žebříkem", 18.9, 5.7, Z2, 19.5, 4.7], ["2.05", "U krbu a stromečku", 15.85, 4.7, Z2, 13.6, 6.0], ["2.03", "Hala s točitými schody", 12.2, 5.6, Z2, 9.8, 4.2],
+    ["2.01", "Pokoj 2.01", 6.4, 3.9, Z2, 5.6, 1.0], ["2.02", "Pracovna s Poslední večeří", 7.9, 4.0, Z2, 9.9, 1.9], ["2.04", "Chodba", 5.2, 5.1, Z2, 12.0, 5.1],
     ["2.07", "Pokoj do dvora", 8.0, 7.4, ZR, 5.4, 9.6], ["2.09", "Koupelna", 11.6, 7.2, ZR, 11.5, 10.5], ["2.11", "Koupelna 2", 16.2, 9.0, ZR, 13.2, 9.2],
-    ["2.12", "Technická místnost", 16.2, 10.9, ZR, 13.0, 10.6], ["2.13", "Nad schodištěm", 17.5, 11.3, ZR, 18.4, 7.0], ["3.02", "Ochoz s knihovnou", 10.9, 3.2, ZL, 8.1, 3.2],
+    ["2.12", "Technická místnost", 16.2, 10.9, ZR, 13.0, 10.6], ["2.13", "Nad schodištěm", 17.5, 11.3, ZR, 18.4, 7.0], ["3.02", "Ochoz – klávesy a kytara", 9.6, 3.2, ZL, 11.2, 2.6], ["3.02", "Ochoz s knihovnou", 9.6, 3.2, ZL, 8.1, 3.2],
     ["3.03", "Ochoz nad kuchyní", 17.35, 3.9, ZL, 19.9, 3.0], ["3.01", "Pokoj v podkroví", 7.5, 3.0, ZL, 4.6, 3.9], ["1.10", "Schodiště v přízemí", 17.3, 11.5, 0, 18.9, 9.0],
-    ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr u dveří", 16.6, 17.0, -0.06, 17.2, 12.0],
+    ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr u dveří", 16.6, 17.0, -0.06, 17.2, 12.0], ["", "Posezení na dvoře", 17.4, 15.0, -0.06, 15.4, 13.6],
   ] }[VID];
   const keys = new Set();
   let D = null, gl, dt0 = 0, expo = 1.87, bezi = false, G = null, pohyb = [0, 0], hintT = 0;
@@ -334,7 +346,7 @@
     const u = {}; for (let i = 0, n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i < n; i++) { const a = gl.getActiveUniform(p, i); u[a.name] = gl.getUniformLocation(p, a.name); }
     return { p, u };
   }
-  let pr, ps, vao, vao0, lmTex;
+  let pr, ps, vao, vao0, lmTex, picTex;
   async function priprav() {
     const cv = $("#c");
     gl = cv.getContext("webgl2", { antialias: true, powerPreference: "high-performance" });
@@ -353,6 +365,15 @@
     lmTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, lmTex);
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true); gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, gl.RGB, gl.UNSIGNED_BYTE, src);
+    for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
+    picTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, picTex);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([140, 120, 95]));
+    if (D.kresleni.some(k => k.m === "VIZ_posledni_vecere")) {        // obraz se dotáhne na pozadí
+      const ob = new Image(); ob.src = "prochazka/posledni_vecere.jpg";
+      ob.decode().then(() => { gl.bindTexture(gl.TEXTURE_2D, picTex); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, gl.RGB, gl.UNSIGNED_BYTE, ob); gl.generateMipmap(gl.TEXTURE_2D);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); }).catch(() => {});
+    }
     for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
     for (const k of ["pos", "nor", "uv", "col", "idx", "kol", "lmsrc"]) D[k] = null;
     D.kresleni.forEach(k => k.mat = material(k.m));
@@ -380,6 +401,7 @@
     gl.uniformMatrix4fv(u.uVP, false, mul(pj, view)); gl.uniform3fv(u.uEye, E); gl.uniform1f(u.uExp, expo); gl.uniform1f(u.uTime, t % 1000);
     gl.uniform1f(u.uR, D.lm.R); gl.uniform1f(u.uGam, D.lm.G); gl.uniform3fv(u.uZem, D.zem || [.95, .95, .95]);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, lmTex); gl.uniform1i(u.uLM, 0);
+    gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, picTex); gl.uniform1i(u.uPic, 1); gl.activeTexture(gl.TEXTURE0);
     for (const d of D.kresleni) {
       const m = d.mat;
       if (m.t === 9) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); }
