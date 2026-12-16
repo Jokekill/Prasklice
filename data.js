@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "13. 12. 2026 22:15",
+ "generovano": "16. 12. 2026 12:40",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -7047,17 +7047,18 @@ window.WEB = {
     "Ochoz s knihovnou je kratší (19,3 m², ve V10 26,3 m²), takže v otevřeném prostoru zůstávají vidět 2 vazné trámy.",
     "Pokoje do ulice jsou menší: pokoj 2.01 má 10,5 m², pracovna 2.02 má 9,2 m² a tvar L kolem točitých schodů. Každý má 1 okno a vlastní dveře z chodby.",
     "Strmý žebřík na ochoz nad kuchyní stojí v koutě u štítu na konci řady vysokých skříní. Vystupuje se pod hřeben, kde je 1,9 m.",
-    "Varná deska je v lince podél štítu vedle dřezu, ostrůvek je pracovní plocha se zásuvkami (bez barových židlí, jídelní stůl stojí hned vedle).",
+    "Varná deska je v lince podél štítu vedle dřezu. Ostrůvek má přesah 0,30 m a u něj 3 barové stoličky.",
     "Schodiště z přízemí začíná u dvora, vede podél štítu a nahoře se stočí přímo ke dveřím do kuchyně.",
     "Z místnosti 1.10 vedou nové dveře na dvůr, stávající okno vedle nich se zúží.",
     "Krb v nice, točité schody, pokoj v podkroví a zadní trakt jsou stejné jako ve V10.",
-    "Zabydlení (13. 12. 2026): pohovka čelem k promítací stěně mezi obývákem a pracovnou (projektor s krátkou projekcí na skříňce), jídelní stůl podél ostrůvku, vánoční stromek u krbu, kytky a světýlka na trámech, hrací deka.",
-    "Kuchyň: velká lednice 0,91 m a kávový kout s pákovým kávovarem, mlýnkem a vlastním malým dřezem v řadě vysokých skříní, kuchyňský robot na lince, mikrovlnka v ostrůvku.",
+    "Zabydlení (13. a 16. 12. 2026): pohovka čelem k promítací stěně mezi obývákem a pracovnou (projektor s krátkou projekcí na skříňce), jídelní stůl pro 6 napříč u oken, kytky a světýlka na trámech, u krbu velký fíkus, hrací deka.",
+    "Kávový bar s pákovým kávovarem, mlýnkem, hrnky a vlastním malým dřezem stojí v obýváku vedle krbu, na stěně ke koupelně 2.09 (voda a odpad jsou hned za zdí). V kuchyni je velká lednice 0,91 m, vedle ní vestavný konvektomat ve výšce očí a potravinová skříň. Kuchyňský robot stojí na lince, mikrovlnka je v ostrůvku.",
     "Sprchy v obou koupelnách mají niku v obkladu. Pracovna má obraz Poslední večeře 2,5 × 1,5 m, po domě jsou další obrazy a fotky.",
     "Dětský kout: postýlka a přebalovací komoda v pokoji 2.07. Úklidová nika ve špajzu, prádelní pult v technické místnosti, klávesy a kytara na ochozu 3.02.",
     "Přízemí: botník se zrcadlem, šatní skříň a kočárek ve vstupu, skříně pod schody a 2 kola v 1.10. Na dvoře je stůl s lavicemi.",
     "Vybavení má skutečné rozměry a průchody jsou zkontrolované: hlavní cesta má všude aspoň 0,80 m, nejužší místo je u žebříku (0,56–0,60 m).",
-    "Nutno ověřit: hrana kratšího ochozu potřebuje vlastní průvlak, otvory ve stropech výměny a dveře na dvůr nový překlad (statik). Výkresy TZB jsou zatím jen pro V9 a V10."
+    "Nutno ověřit: hrana kratšího ochozu potřebuje vlastní průvlak, otvory ve stropech výměny a dveře na dvůr nový překlad (statik). Výkresy TZB jsou zatím jen pro V9 a V10.",
+    "Vánoční výzdoba (stromek u krbu, adventní věnec, hvězdy v oknech) je ve vlastní variantě „V11 Vánoce“."
    ],
    "vykresy": [
     {
@@ -7116,7 +7117,7 @@ window.WEB = {
     }
    ],
    "tzb": [],
-   "prochazka": "prochazka.html?v=V11&t=1797196515",
+   "prochazka": "prochazka.html?v=V11&t=1797420272",
    "pohledy": [
     {
      "src": "img/V11/pohled_1.webp",
@@ -7136,150 +7137,154 @@ window.WEB = {
     },
     {
      "src": "img/V11/pohled_5.webp",
-     "nazev": "Vizualizace: vánoční stromek u krbu, kytky a světýlka na trámech"
+     "nazev": "Vizualizace: krb v nice, fíkus, kytky a světýlka na trámech"
     },
     {
      "src": "img/V11/pohled_6.webp",
-     "nazev": "Vizualizace: krb v nice a hala s točitými schody"
+     "nazev": "Vizualizace: kávový bar u krbu s vlastním dřezem"
     },
     {
      "src": "img/V11/pohled_7.webp",
-     "nazev": "Vizualizace: od jídelny ke kuchyni"
+     "nazev": "Vizualizace: krb v nice a hala s točitými schody"
     },
     {
      "src": "img/V11/pohled_8.webp",
-     "nazev": "Vizualizace: roh kuchyňské linky, za panelem je žebřík"
+     "nazev": "Vizualizace: od jídelny ke kuchyni"
     },
     {
      "src": "img/V11/pohled_9.webp",
-     "nazev": "Vizualizace: žebřík v koutě u štítu, z předsíně"
+     "nazev": "Vizualizace: roh kuchyňské linky, za panelem je žebřík"
     },
     {
      "src": "img/V11/pohled_10.webp",
-     "nazev": "Vizualizace: ochoz nad kuchyní, výstup ze žebříku"
+     "nazev": "Vizualizace: žebřík v koutě u štítu, z předsíně"
     },
     {
      "src": "img/V11/pohled_11.webp",
-     "nazev": "Vizualizace: z ochozu přes volné trámy ke kuchyni"
+     "nazev": "Vizualizace: ochoz nad kuchyní, výstup ze žebříku"
     },
     {
      "src": "img/V11/pohled_12.webp",
-     "nazev": "Vizualizace: zkrácený ochoz s knihovnou"
+     "nazev": "Vizualizace: z ochozu přes volné trámy ke kuchyni"
     },
     {
      "src": "img/V11/pohled_13.webp",
-     "nazev": "Vizualizace: hala s točitými schody"
+     "nazev": "Vizualizace: zkrácený ochoz s knihovnou"
     },
     {
      "src": "img/V11/pohled_14.webp",
-     "nazev": "Vizualizace: menší pokoj 2.01"
+     "nazev": "Vizualizace: hala s točitými schody"
     },
     {
      "src": "img/V11/pohled_15.webp",
-     "nazev": "Vizualizace: pracovna 2.02 ve tvaru L"
+     "nazev": "Vizualizace: menší pokoj 2.01"
     },
     {
      "src": "img/V11/pohled_16.webp",
-     "nazev": "Vizualizace: linka s varnou deskou, troubou a dřezem"
+     "nazev": "Vizualizace: pracovna 2.02 ve tvaru L"
     },
     {
      "src": "img/V11/pohled_17.webp",
-     "nazev": "Vizualizace: velká lednice a kávový kout s vlastním dřezem"
+     "nazev": "Vizualizace: linka s varnou deskou, troubou a dřezem"
     },
     {
      "src": "img/V11/pohled_18.webp",
-     "nazev": "Vizualizace: pracovna s Poslední večeří (2,5 × 1,5 m)"
+     "nazev": "Vizualizace: velká lednice, konvektomat a potravinová skříň"
     },
     {
      "src": "img/V11/pohled_19.webp",
-     "nazev": "Vizualizace: ochoz 3.02: klávesy a kytara"
+     "nazev": "Vizualizace: pracovna s Poslední večeří (2,5 × 1,5 m)"
     },
     {
      "src": "img/V11/pohled_20.webp",
-     "nazev": "Vizualizace: přízemí 1.10: úložné skříně pod schody a kola"
+     "nazev": "Vizualizace: ochoz 3.02: klávesy a kytara"
     },
     {
      "src": "img/V11/pohled_21.webp",
-     "nazev": "Vizualizace: posezení na dvoře"
+     "nazev": "Vizualizace: přízemí 1.10: úložné skříně pod schody a kola"
     },
     {
      "src": "img/V11/pohled_22.webp",
-     "nazev": "Vizualizace: koupelna s vanou, dvěma umyvadly, WC a sprchou"
+     "nazev": "Vizualizace: posezení na dvoře"
     },
     {
      "src": "img/V11/pohled_23.webp",
-     "nazev": "Vizualizace: koupelna 2 se sprchou a WC"
+     "nazev": "Vizualizace: koupelna s vanou, dvěma umyvadly, WC a sprchou"
     },
     {
      "src": "img/V11/pohled_24.webp",
-     "nazev": "Vizualizace: šatna"
+     "nazev": "Vizualizace: koupelna 2 se sprchou a WC"
     },
     {
      "src": "img/V11/pohled_25.webp",
-     "nazev": "Vizualizace: špajz"
+     "nazev": "Vizualizace: šatna"
     },
     {
      "src": "img/V11/pohled_26.webp",
-     "nazev": "Vizualizace: technická místnost"
+     "nazev": "Vizualizace: špajz"
     },
     {
      "src": "img/V11/pohled_27.webp",
-     "nazev": "Vizualizace: pokoj do dvora"
+     "nazev": "Vizualizace: technická místnost"
     },
     {
      "src": "img/V11/pohled_28.webp",
-     "nazev": "Vizualizace: pokoj v podkroví"
+     "nazev": "Vizualizace: pokoj do dvora"
     },
     {
      "src": "img/V11/pohled_29.webp",
-     "nazev": "Vizualizace: vstup v přízemí s věšákem a lavicí"
+     "nazev": "Vizualizace: pokoj v podkroví"
     },
     {
      "src": "img/V11/pohled_30.webp",
-     "nazev": "Vizualizace: schodiště v 1.10, nástup u dvora"
+     "nazev": "Vizualizace: vstup v přízemí s věšákem a lavicí"
     },
     {
      "src": "img/V11/pohled_31.webp",
-     "nazev": "Vizualizace: nové dveře z 1.10 na dvůr"
+     "nazev": "Vizualizace: schodiště v 1.10, nástup u dvora"
     },
     {
      "src": "img/V11/pohled_32.webp",
-     "nazev": "Vizualizace: výstup ze schodů u dveří do kuchyně"
+     "nazev": "Vizualizace: nové dveře z 1.10 na dvůr"
     },
     {
      "src": "img/V11/pohled_33.webp",
-     "nazev": "Vizualizace: z ulice"
+     "nazev": "Vizualizace: výstup ze schodů u dveří do kuchyně"
     },
     {
      "src": "img/V11/pohled_34.webp",
-     "nazev": "Vizualizace: ze dvora, nové dveře vlevo"
+     "nazev": "Vizualizace: z ulice"
     },
     {
      "src": "img/V11/pohled_35.webp",
-     "nazev": "Vizualizace: nadhled ze dvora"
+     "nazev": "Vizualizace: ze dvora, nové dveře vlevo"
     },
     {
      "src": "img/V11/pohled_36.webp",
-     "nazev": "Obývák a 2 volné trámy"
+     "nazev": "Vizualizace: nadhled ze dvora"
     },
     {
      "src": "img/V11/pohled_37.webp",
-     "nazev": "Kuchyně pod ochozem"
+     "nazev": "Obývák a 2 volné trámy"
     },
     {
      "src": "img/V11/pohled_38.webp",
-     "nazev": "Kout se žebříkem"
+     "nazev": "Kuchyně pod ochozem"
     },
     {
      "src": "img/V11/pohled_39.webp",
-     "nazev": "Schodiště z 1.NP, nástup"
+     "nazev": "Kout se žebříkem"
     },
     {
      "src": "img/V11/pohled_40.webp",
-     "nazev": "Schodiště, výstup ke kuchyni"
+     "nazev": "Schodiště z 1.NP, nástup"
     },
     {
      "src": "img/V11/pohled_41.webp",
+     "nazev": "Schodiště, výstup ke kuchyni"
+    },
+    {
+     "src": "img/V11/pohled_42.webp",
      "nazev": "Dveře na dvůr"
     }
    ],
@@ -7518,7 +7523,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>Rekonstrukce – varianta 11 (studie): úprava V10 – větší obývák s kuchyní, 2 volné trámy, žebřík v rohu linky, nové schodiště z přízemí</h2>\n<p>Zadání (12. 12. 2026), vychází z V10 a z náčrtu do půdorysu:</p>\n<ul><li>\nobývák s kuchyní rozšířit o jedno okno a zmenšit dva pokoje do ulice;\n</li><li>\nzkrátit ochoz nad obývákem, aby ve vzduchu zůstaly volné 2 trámy;\n</li><li>\nstrmý žebřík na ochoz nad kuchyní přesunout do rohu kuchyňské linky;\n</li><li>\nv místnosti 1.10 udělat schodiště podle výkresu místnosti 115 a přidat dveře na dvůr.\n</li></ul>\n<p>Výšky jsou stejné jako ve V10: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<h3>Co se změnilo proti V10</h3>\n<ul><li>\n<strong>Obývák s jídelnou 2.05 (36,2 m², ve V10 25,1 m²):</strong>\n<ul><li>\nZačíná už na x 10,02 a má o jedno okno do ulice víc (x 10,55–11,45). U něj je čtecí kout s křeslem a knihovnou.\n</li><li>\nS kuchyní 2.06 (16,8 m²) je to jeden prostor o 53 m² se 4 okny do ulice.\n</li></ul>\n</li><li>\n<strong>Dva volné vazné trámy:</strong> ochoz s knihovnou 3.02 končí na x 11,40 místo 12,60. V otevřeném prostoru mezi ochozy (5,55 m) jsou vidět trámy na x 12,09 a 16,02. Ochoz má 19,3 m² (ve V10 26,3 m²).\n</li><li>\n<strong>Pokoj 2.01 (10,5 m², ve V10 16,8 m²):</strong> 1 okno, postel 1,40 × 2,00 m, skříň 1,25 m a stolek. Příčka mezi pokoji je na x 7,22 mezi 1. a 2. oknem.\n</li><li>\n<strong>Pracovna 2.02 (9,2 m², ve V10 10,3 m²):</strong> 1 okno, tvar L kolem točitých schodů, vejde se i postel 0,90 × 2,00 m. Dveře má z chodby. Točité schody zůstaly na místě.\n</li><li>\n<strong>Strmý žebřík v rohu kuchyňské linky:</strong>\n<ul><li>\nStojí v koutě u štítu na konci řady vysokých skříní (x 19,23–19,78, y 4,30–4,88). Od kuchyně ho kryje panel ve stejném dekoru, otevřený je do předsíně.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm. Leze se k jihu a vystupuje se pod hřeben, kde je 1,88 m a víc (ve V10 1,73 m).\n</li><li>\nVe stropě je otvor 0,67 × 0,90 m se zábradlím ze západu a severu. Na hraně ochozu k obýváku je zábradlí souvislé.\n</li><li>\nKnihovna na ochozu je o kus kratší, aby byl před výstupem volný prostor.\n</li><li>\nŘada skříní je o jednu kratší: 3 vysoké skříně a lednice. Linka podél štítu má 3,6 m a je v ní dřez, varná deska s troubou a digestoř.\n</li></ul>\n</li><li>\n<strong>Schodiště z přízemí (1.10 → 2.13):</strong>\n<ul><li>\nNástup je u dvora vedle nových dveří. Rovné rameno stoupá podél štítu k podélné zdi a nahoře se 3 kosými stupni stočí ke dveřím do kuchyně.\n</li><li>\nMá 16 × 169 mm, šířka stupně 260 mm, šířka ramene 1,02–1,22 m. U paty je volno 1,25–1,40 m.\n</li><li>\nNad výstupem je 2,37–2,74 m. Pod ramenem je úložný prostor.\n</li></ul>\n</li><li>\n<strong>Dveře z 1.10 na dvůr:</strong> 0,91 × 2,10 m vlevo u zdi. Stávající okno vedle nich se zúží na 0,52 m, horní hrana otvoru zůstává.\n</li><li>\n<strong>Dveře ze schodiště do kuchyně</strong> jsou posunuté o 0,80 m na západ (x 17,50–18,30), aby byly přímo u výstupu ze schodů.\n</li><li>\n<strong>Beze změny:</strong> krb v nice, pokoj 3.01, vikýř, zadní trakt (pokoj, šatna, koupelny, špajz, technická místnost).\n</li></ul>\n<h3>Vybavení a průchody (kontrola 12. 12. 2026)</h3>\n<ul><li>\n<strong>Varná deska</strong> je v lince podél štítu, ne na ostrůvku:\n<ul><li>\nMezi dřezem a varnou deskou je 0,72 m plochy, za varnou deskou další 1 m. Digestoř je 0,65 m nad deskou.\n</li><li>\nOstrůvek má jen pracovní plochu a zásuvky (v jedné je mikrovlnka). Barové židle nejsou, jídelní stůl stojí podél ostrůvku.\n</li></ul>\n</li><li>\n<strong>Opravené rozměry:</strong>\n<ul><li>\njídelní stůl je dál od oken, od hrany stolu ke zdi je 0,76 m (dřív 0,44 m), na sezení u okna je tak dost místa;\n</li><li>\npokoj 2.01: skříň už nestojí proti posteli, průchod je 0,76 m (dřív 0,58 m);\n</li><li>\npokoj 2.07: noční stolek už nestojí ve dveřích ze šatny, stůl nezasahuje do postele;\n</li><li>\nšpajz: ulička 0,60 m (dřív 0,52 m), šatna 0,66 m (dřív 0,61 m);\n</li><li>\ntechnická místnost: rekuperace už nevisí v cestě u dveří;\n</li><li>\nkoupelna 2.11: vstup do sprchy je 0,76 m;\n</li><li>\nochoz 3.02: křeslo stojí dál od šikminy.\n</li></ul>\n</li><li>\n<strong>Nejužší místa, kudy se chodí:</strong> pata žebříku 0,60 m, výstup ze žebříku na ochoz 0,56 m, ulička ve špajzu 0,60 m, koupelna 2.11 mezi WC a sušákem 0,60 m. Hlavní cesta schodiště – kuchyně – obývák – chodba má všude aspoň 0,80 m (světlost dveří).\n</li><li>\n<strong>Vnitřní dveře</strong> nejsou v modelu zakreslené jako křídla, jen jako otvory. Směr otevírání je potřeba dořešit, hlavně u koupelen a technické místnosti.\n</li></ul>\n<h3>Zabydlení (13. 12. 2026)</h3>\n<ul><li>\n<strong>Obývák:</strong>\n<ul><li>\nPohovka stojí čelem k západní stěně mezi obývákem a pracovnou. Na ní je promítací plocha 2,40 × 1,35 m (16 : 9, asi 108″), spodní hrana 0,80 m nad podlahou, od pohovky asi 3 m.\n</li><li>\nProjektor s ultrakrátkou projekcí stojí na nízké skříňce pod plátnem, takže není potřeba držák na stropě ani kabel přes místnost. Vedle jsou 2 reproduktory.\n</li><li>\nJídelní stůl pro 6 stojí podél ostrůvku. Křeslo u krbu a knihovna v obýváku nejsou.\n</li><li>\nMezi konferenčním stolkem a plátnem je hrací deka s hračkami, u krbu vánoční stromek s dárky. Na obou volných trámech jsou kytky a světýlka.\n</li></ul>\n</li><li>\n<strong>Kuchyň:</strong>\n<ul><li>\nV řadě vysokých skříní je velká dvoudveřová lednice (šířka 0,91 m) a kávový kout široký 1,27 m.\n</li><li>\nKávový kout má zásuvné dveře, pracovní desku ve výšce 0,94 m a vlastní malý dřez s baterií (napojení na vodu a odpad z kuchyně). Je tam pákový kávovar, mlýnek, hrnky, šálky a dózy s kávou.\n</li><li>\nKuchyňský robot stojí na lince za varnou deskou. Mikrovlnka je v zásuvce ostrůvku.\n</li></ul>\n</li><li>\n<strong>Sprchy:</strong> v obou koupelnách je v obkladu nika 0,29 × 0,50 m, hluboká 80 mm (ve 120 mm příčce mezi koupelnou a technickou místností / WC). Statik a instalatér musí potvrdit, že v příčce v tom místě nevedou trubky.\n</li><li>\n<strong>Obrazy:</strong> v pracovně 2.02 visí nad postelí reprodukce Poslední večeře 2,5 × 1,5 m. Je to volné dílo, obrázek je z Wikimedia Commons. Další obrazy a fotky jsou v obýváku, na chodbě, v hale, v pokoji 2.07, ve vstupu a podél schodů v 1.10.\n</li><li>\n<strong>Hudba:</strong> digitální piano, lavička a kytara na stojanu jsou na ochozu 3.02 podél zábradlí. Křeslo s lampou zůstává.\n</li><li>\n<strong>Dětský kout:</strong> postýlka 0,60 × 1,20 m pod oknem v pokoji 2.07 a přebalovací komoda u západní stěny.\n</li><li>\n<strong>Úklid a prádlo:</strong>\n<ul><li>\nVe špajzu je otevřená nika na vysavač, mop, smeták, kbelík a žehlicí prkno.\n</li><li>\nV technické místnosti je pult na skládání prádla s koši pod ním a sušák na zdi.\n</li></ul>\n</li><li>\n<strong>Přízemí:</strong>\n<ul><li>\nVe vstupu 1.04 je botník se zrcadlem, šatní skříň a místo pro kočárek.\n</li><li>\nV 1.10 jsou pod nižší částí schodů 3 skříně s dvířky. Pod vyšší částí stojí 2 kola.\n</li></ul>\n</li><li>\n<strong>Dvůr:</strong> stůl s lavicemi pro 6 až 8 lidí, květináče u dveří a světlo na zdi.\n</li><li>\n<strong>Cvičení:</strong> zatím vynechané.\n</li><li>\n<strong>Průchody:</strong> kontrola po zabydlení prošla. Nejužší místa jsou stejná jako dřív (u žebříku 0,56–0,60 m). Mezi postýlkou a postelí v 2.07 je 0,76 m, u prádelního pultu v technické místnosti 0,63 m.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,6 m²</strong>, z toho zadní trakt 64,2 m².\n</li><li>\n<strong>Podkroví a ochozy mají 56,2 m²:</strong> 3.01 20,1, 3.02 19,3 a 3.03 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 207,8 m² (V10 214,6 m²).\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Statika:</strong>\n<ul><li>\nHrana ochozu na x 11,40 už neleží u vazného trámu ani nad příčkou. Potřebuje vlastní průvlak napříč domem (asi 5,7 m) uložený na uliční a podélné zdi.\n</li><li>\nOtvor pro žebřík ve stropě nad kuchyní a větší otvor pro schodiště ve stropě zadního traktu potřebují výměny.\n</li><li>\nNové dveře na dvůr: otvor se stávajícím oknem je dohromady asi 1,43 m široký a potřebuje nový překlad v obvodové zdi.\n</li><li>\nNika pro krb a překlad nad ní jsou stejné jako ve V10.\n</li></ul>\n</li><li>\n<strong>Schodiště:</strong> kosé stupně jsou u vnitřní hrany úzké. Přesný tvar a zábradlí určí projektant.\n</li><li>\n<strong>Žebřík:</strong> při sklonu 78° se leze čelem k žebříku. Otvor v ochozu by mohl mít poklop nebo branku.\n</li><li>\n<strong>Dvůr:</strong> výška terénu u nových dveří je jen orientační podle skenu, případně bude potřeba schod.\n</li><li>\n<strong>TZB:</strong> výkresy vytápění, elektro, vody a větrání jsou zatím jen pro V9 a V10. Pro V11 je potřeba je upravit.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Procházka ve 3D:</strong> <code>web\\prochazka.html?v=V11</code>.\n</li><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V11_rekonstrukce.blend</code> (kolekce <code>V11_Rekonstrukce</code>, nábytek je v <code>V11_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V11\\Prasklice_V11_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V11\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb), R02 x = 10,05 (točité schody), R03 y = 4,4 (2 volné trámy, žebřík), R04 x = 19,0 (schodiště z 1.NP, kuchyně);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Kontrola průchodů:</strong> <code>scripts\\b48_kontrola_pruchodu.py</code>, podrobné vybavení <code>scripts\\b47_vybaveni.py</code>.\n</li><li>\n<strong>Pohledy a vizualizace:</strong> <code>bim\\varianty\\V11\\V11_pohled_*.png</code> a <code>V11_vizualizace_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b43_varianta11.py</code> (model, staví se z <code>Prasklice_V10_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b44_varianta11_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V11</code>);\n</li><li>\n<code>scripts\\b45_varianta11_pohledy.py</code>, <code>scripts\\b46_varianta11_vizualizace.py</code>;\n</li><li>\n<code>scripts\\b42_prochazka_export.py -- final V11</code> (procházka).\n</li></ul>\n</li></ul>",
+   "poznamky": "<h2>Rekonstrukce – varianta 11 (studie): úprava V10 – větší obývák s kuchyní, 2 volné trámy, žebřík v rohu linky, nové schodiště z přízemí</h2>\n<p>Zadání (12. 12. 2026), vychází z V10 a z náčrtu do půdorysu:</p>\n<ul><li>\nobývák s kuchyní rozšířit o jedno okno a zmenšit dva pokoje do ulice;\n</li><li>\nzkrátit ochoz nad obývákem, aby ve vzduchu zůstaly volné 2 trámy;\n</li><li>\nstrmý žebřík na ochoz nad kuchyní přesunout do rohu kuchyňské linky;\n</li><li>\nv místnosti 1.10 udělat schodiště podle výkresu místnosti 115 a přidat dveře na dvůr.\n</li></ul>\n<p>Výšky jsou stejné jako ve V10: 2.NP +3,03, zadní trakt +2,71, podkroví a ochozy +5,75 (podhled +5,53).</p>\n<h3>Co se změnilo proti V10</h3>\n<ul><li>\n<strong>Obývák s jídelnou 2.05 (36,2 m², ve V10 25,1 m²):</strong>\n<ul><li>\nZačíná už na x 10,02 a má o jedno okno do ulice víc (x 10,55–11,45). U něj je čtecí kout s křeslem a knihovnou.\n</li><li>\nS kuchyní 2.06 (16,8 m²) je to jeden prostor o 53 m² se 4 okny do ulice.\n</li></ul>\n</li><li>\n<strong>Dva volné vazné trámy:</strong> ochoz s knihovnou 3.02 končí na x 11,40 místo 12,60. V otevřeném prostoru mezi ochozy (5,55 m) jsou vidět trámy na x 12,09 a 16,02. Ochoz má 19,3 m² (ve V10 26,3 m²).\n</li><li>\n<strong>Pokoj 2.01 (10,5 m², ve V10 16,8 m²):</strong> 1 okno, postel 1,40 × 2,00 m, skříň 1,25 m a stolek. Příčka mezi pokoji je na x 7,22 mezi 1. a 2. oknem.\n</li><li>\n<strong>Pracovna 2.02 (9,2 m², ve V10 10,3 m²):</strong> 1 okno, tvar L kolem točitých schodů, vejde se i postel 0,90 × 2,00 m. Dveře má z chodby. Točité schody zůstaly na místě.\n</li><li>\n<strong>Strmý žebřík v rohu kuchyňské linky:</strong>\n<ul><li>\nStojí v koutě u štítu na konci řady vysokých skříní (x 19,23–19,78, y 4,30–4,88). Od kuchyně ho kryje panel ve stejném dekoru, otevřený je do předsíně.\n</li><li>\nSklon je 78°, 10 stupňů po 27,2 cm. Leze se k jihu a vystupuje se pod hřeben, kde je 1,88 m a víc (ve V10 1,73 m).\n</li><li>\nVe stropě je otvor 0,67 × 0,90 m se zábradlím ze západu a severu. Na hraně ochozu k obýváku je zábradlí souvislé.\n</li><li>\nKnihovna na ochozu je o kus kratší, aby byl před výstupem volný prostor.\n</li><li>\nŘada skříní je o jednu kratší: 3 vysoké skříně a lednice. Linka podél štítu má 3,6 m a je v ní dřez, varná deska s troubou a digestoř.\n</li></ul>\n</li><li>\n<strong>Schodiště z přízemí (1.10 → 2.13):</strong>\n<ul><li>\nNástup je u dvora vedle nových dveří. Rovné rameno stoupá podél štítu k podélné zdi a nahoře se 3 kosými stupni stočí ke dveřím do kuchyně.\n</li><li>\nMá 16 × 169 mm, šířka stupně 260 mm, šířka ramene 1,02–1,22 m. U paty je volno 1,25–1,40 m.\n</li><li>\nNad výstupem je 2,37–2,74 m. Pod ramenem je úložný prostor.\n</li></ul>\n</li><li>\n<strong>Dveře z 1.10 na dvůr:</strong> 0,91 × 2,10 m vlevo u zdi. Stávající okno vedle nich se zúží na 0,52 m, horní hrana otvoru zůstává.\n</li><li>\n<strong>Dveře ze schodiště do kuchyně</strong> jsou posunuté o 0,80 m na západ (x 17,50–18,30), aby byly přímo u výstupu ze schodů.\n</li><li>\n<strong>Beze změny:</strong> krb v nice, pokoj 3.01, vikýř, zadní trakt (pokoj, šatna, koupelny, špajz, technická místnost).\n</li></ul>\n<h3>Vybavení a průchody (kontrola 12. 12. 2026)</h3>\n<ul><li>\n<strong>Varná deska</strong> je v lince podél štítu, ne na ostrůvku:\n<ul><li>\nMezi dřezem a varnou deskou je 0,72 m plochy, za varnou deskou další 1 m. Digestoř je 0,65 m nad deskou.\n</li><li>\nOstrůvek má pracovní plochu a zásuvky (v jedné je mikrovlnka). Deska přesahuje 0,30 m směrem do obýváku, u ní jsou 3 barové stoličky (16. 12.).\n</li></ul>\n</li><li>\n<strong>Opravené rozměry:</strong>\n<ul><li>\njídelní stůl je dál od oken, za židlemi u oken zbývá asi 0,60 m;\n</li><li>\npokoj 2.01: skříň už nestojí proti posteli, průchod je 0,76 m (dřív 0,58 m);\n</li><li>\npokoj 2.07: noční stolek už nestojí ve dveřích ze šatny, stůl nezasahuje do postele;\n</li><li>\nšpajz: ulička 0,60 m (dřív 0,52 m), šatna 0,66 m (dřív 0,61 m);\n</li><li>\ntechnická místnost: rekuperace už nevisí v cestě u dveří;\n</li><li>\nkoupelna 2.11: vstup do sprchy je 0,76 m;\n</li><li>\nochoz 3.02: křeslo stojí dál od šikminy.\n</li></ul>\n</li><li>\n<strong>Nejužší místa, kudy se chodí:</strong> pata žebříku 0,60 m, výstup ze žebříku na ochoz 0,56 m, ulička ve špajzu 0,60 m, koupelna 2.11 mezi WC a sušákem 0,60 m. Hlavní cesta schodiště – kuchyně – obývák – chodba má všude aspoň 0,80 m (světlost dveří).\n</li><li>\n<strong>Vnitřní dveře</strong> nejsou v modelu zakreslené jako křídla, jen jako otvory. Směr otevírání je potřeba dořešit, hlavně u koupelen a technické místnosti.\n</li></ul>\n<h3>Zabydlení (13. 12. 2026)</h3>\n<ul><li>\n<strong>Obývák:</strong>\n<ul><li>\nPohovka stojí čelem k západní stěně mezi obývákem a pracovnou. Na ní je promítací plocha 2,40 × 1,35 m (16 : 9, asi 108″), spodní hrana 0,80 m nad podlahou, od pohovky asi 3 m.\n</li><li>\nProjektor s ultrakrátkou projekcí stojí na nízké skříňce pod plátnem, takže není potřeba držák na stropě ani kabel přes místnost. Vedle jsou 2 reproduktory.\n</li><li>\nJídelní stůl 1,6 × 0,9 m pro 6 stojí napříč u oken (úprava 16. 12., aby se k ostrůvku vešly barové stoličky). Od barových stoliček je 0,65 m, od opěradla pohovky 0,40 m. Křeslo u krbu a knihovna v obýváku nejsou.\n</li><li>\nMezi konferenčním stolkem a plátnem je hrací deka s hračkami, u krbu velký fíkus. Na obou volných trámech jsou kytky a světýlka. Vánoční stromek, adventní věnec a hvězdy v oknech jsou ve vánoční variantě V11V.\n</li><li>\n<strong>Kávový bar</strong> (16. 12.) stojí vedle krbu na severní stěně obýváku (x 11,30–12,45 m, šířka 1,15 m). Spodní skříňka se zásuvkami, pracovní deska ve výšce 0,94 m, záda z dubových lamel s policemi na hrnky a dózy, nahoře dubová police s LED. Má vlastní malý dřez. Voda a odpad se napojí přímo ze stěny koupelny 2.09, která je za zdí. Ke krbové nice zůstává 0,10 m. Je tam pákový kávovar, mlýnek, hrnky, šálky a dózy s kávou.\n</li></ul>\n</li><li>\n<strong>Kuchyň:</strong>\n<ul><li>\nV řadě vysokých skříní je velká dvoudveřová lednice (šířka 0,91 m). Vedle ní je sloupec 0,60 m s vestavným konvektomatem (kombinovaná parní trouba) ve výšce očí, 0,80–1,42 m nad podlahou, pod ním 2 zásuvky. Poslední je potravinová skříň 0,65 m (16. 12., místo kávového koutu).\n</li><li>\nKonvektomat potřebuje samostatný okruh 16 A. Pokud bude s přívodem vody, je k němu potřeba přivést vodu (jinak má vlastní nádržku).\n</li><li>\nKuchyňský robot stojí na lince za varnou deskou. Mikrovlnka je v zásuvce ostrůvku.\n</li></ul>\n</li><li>\n<strong>Sprchy:</strong> v obou koupelnách je v obkladu nika 0,29 × 0,50 m, hluboká 80 mm (ve 120 mm příčce mezi koupelnou a technickou místností / WC). Statik a instalatér musí potvrdit, že v příčce v tom místě nevedou trubky.\n</li><li>\n<strong>Obrazy:</strong> v pracovně 2.02 visí nad postelí reprodukce Poslední večeře 2,5 × 1,5 m. Je to volné dílo, obrázek je z Wikimedia Commons. Další obrazy a fotky jsou v obýváku, na chodbě, v hale, v pokoji 2.07, ve vstupu a podél schodů v 1.10.\n</li><li>\n<strong>Hudba:</strong> digitální piano, lavička a kytara na stojanu jsou na ochozu 3.02 podél zábradlí. Křeslo s lampou zůstává.\n</li><li>\n<strong>Dětský kout:</strong> postýlka 0,60 × 1,20 m pod oknem v pokoji 2.07 a přebalovací komoda u západní stěny.\n</li><li>\n<strong>Úklid a prádlo:</strong>\n<ul><li>\nVe špajzu je otevřená nika na vysavač, mop, smeták, kbelík a žehlicí prkno.\n</li><li>\nV technické místnosti je pult na skládání prádla s koši pod ním a sušák na zdi.\n</li></ul>\n</li><li>\n<strong>Přízemí:</strong>\n<ul><li>\nVe vstupu 1.04 je botník se zrcadlem, šatní skříň a místo pro kočárek.\n</li><li>\nV 1.10 jsou pod nižší částí schodů 3 skříně s dvířky. Pod vyšší částí stojí 2 kola.\n</li></ul>\n</li><li>\n<strong>Dvůr:</strong> stůl s lavicemi pro 6 až 8 lidí, květináče u dveří a světlo na zdi.\n</li><li>\n<strong>Cvičení:</strong> zatím vynechané.\n</li><li>\n<strong>Průchody:</strong> kontrola po zabydlení prošla. Nejužší místa jsou stejná jako dřív (u žebříku 0,56–0,60 m). Mezi postýlkou a postelí v 2.07 je 0,76 m, u prádelního pultu v technické místnosti 0,63 m.\n</li></ul>\n<h3>Plochy</h3>\n<ul><li>\n<strong>2.NP bez pokoje nad průjezdem má 151,6 m²</strong>, z toho zadní trakt 64,2 m².\n</li><li>\n<strong>Podkroví a ochozy mají 56,2 m²:</strong> 3.01 20,1, 3.02 19,3 a 3.03 16,8 m².\n</li><li>\n<strong>Celkem bez N.01:</strong> 207,8 m² (V10 214,6 m²).\n</li></ul>\n<h3>Nutno ověřit</h3>\n<ul><li>\n<strong>Statika:</strong>\n<ul><li>\nHrana ochozu na x 11,40 už neleží u vazného trámu ani nad příčkou. Potřebuje vlastní průvlak napříč domem (asi 5,7 m) uložený na uliční a podélné zdi.\n</li><li>\nOtvor pro žebřík ve stropě nad kuchyní a větší otvor pro schodiště ve stropě zadního traktu potřebují výměny.\n</li><li>\nNové dveře na dvůr: otvor se stávajícím oknem je dohromady asi 1,43 m široký a potřebuje nový překlad v obvodové zdi.\n</li><li>\nNika pro krb a překlad nad ní jsou stejné jako ve V10.\n</li></ul>\n</li><li>\n<strong>Schodiště:</strong> kosé stupně jsou u vnitřní hrany úzké. Přesný tvar a zábradlí určí projektant.\n</li><li>\n<strong>Žebřík:</strong> při sklonu 78° se leze čelem k žebříku. Otvor v ochozu by mohl mít poklop nebo branku.\n</li><li>\n<strong>Dvůr:</strong> výška terénu u nových dveří je jen orientační podle skenu, případně bude potřeba schod.\n</li><li>\n<strong>TZB:</strong> výkresy vytápění, elektro, vody a větrání jsou zatím jen pro V9 a V10. Pro V11 je potřeba je upravit.\n</li></ul>\n<h3>Soubory</h3>\n<ul><li>\n<strong>Procházka ve 3D:</strong> <code>web\\prochazka.html?v=V11</code>.\n</li><li>\n<strong>Blender:</strong> <code>blender\\Prasklice_V11_rekonstrukce.blend</code> (kolekce <code>V11_Rekonstrukce</code>, nábytek je v <code>V11_Nabytek</code>).\n</li><li>\n<strong>IFC:</strong> <code>bim\\varianty\\V11\\Prasklice_V11_rekonstrukce.ifc</code>.\n</li><li>\n<strong>Výkresy (PDF a SVG):</strong> <code>bim\\varianty\\V11\\vykresy\\</code>\n<ul><li>\nP02–P04 půdorysy;\n</li><li>\nR01 x = 13,3 (krb), R02 x = 10,05 (točité schody), R03 y = 4,4 (2 volné trámy, žebřík), R04 x = 19,0 (schodiště z 1.NP, kuchyně);\n</li><li>\nV01 a V02 pohledy.\n</li></ul>\n</li><li>\n<strong>Kontrola průchodů:</strong> <code>scripts\\b48_kontrola_pruchodu.py</code>, podrobné vybavení <code>scripts\\b47_vybaveni.py</code>.\n</li><li>\n<strong>Pohledy a vizualizace:</strong> <code>bim\\varianty\\V11\\V11_pohled_*.png</code> a <code>V11_vizualizace_*.png</code>.\n</li><li>\n<strong>Skripty:</strong>\n<ul><li>\n<code>scripts\\b43_varianta11.py</code> (model, staví se z <code>Prasklice_V10_rekonstrukce.blend</code> po smazání načteného IFC);\n</li><li>\n<code>scripts\\b44_varianta11_ifc_vykresy.py</code> (IFC a výkresy, pak <code>17_export_vykresy.py … V11</code>);\n</li><li>\n<code>scripts\\b45_varianta11_pohledy.py</code>, <code>scripts\\b46_varianta11_vizualizace.py</code>;\n</li><li>\n<code>scripts\\b42_prochazka_export.py -- final V11</code> (procházka).\n</li></ul>\n</li></ul>",
    "rendery": {
     "ulice": "img/V11/ulice.webp",
     "dvur": "img/V11/dvur.webp",
@@ -7786,6 +7791,758 @@ window.WEB = {
       "nazev": "Půdorys podkroví – pokoj a ochozy (řez v +6,50)",
       "src": "img/V11/vykres_P04.webp",
       "pdf": "pdf/V11/V11_P04_Pudorys_podkrovi.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V11/rez_podkrovi.webp",
+     "mistnosti": [
+      {
+       "c": "3.01",
+       "n": "Pokoj v podkroví",
+       "st": "PUDA",
+       "a": 20.1,
+       "h": 2.35,
+       "z": 5.75
+      },
+      {
+       "c": "3.02",
+       "n": "Ochoz s knihovnou",
+       "st": "PUDA",
+       "a": 19.33,
+       "h": 2.35,
+       "z": 5.75
+      },
+      {
+       "c": "3.03",
+       "n": "Ochoz nad kuchyní",
+       "st": "PUDA",
+       "a": 16.77,
+       "h": 2.35,
+       "z": 5.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V11V",
+   "nazev": "Varianta 11 – Vánoce",
+   "kratky": "V11 Vánoce",
+   "typ": "studie",
+   "datum": "16. 12. 2026",
+   "shrnuti": "Varianta 11 ve vánočním: stejný dům a vybavení, navíc vánoční stromek u krbu, adventní věnec na stole a svítící hvězdy v oknech do ulice.",
+   "body": [
+    "Dům, dispozice, výkresy a místnosti jsou stejné jako ve Variantě 11.",
+    "Místo fíkusu u krbu stojí vánoční stromek (asi 2,1 m) s ozdobami, světýlky a dárky.",
+    "Na jídelním stole je adventní věnec se 4 svíčkami, v oknech do ulice visí svítící hvězdy.",
+    "Vizualizace, kde je výzdoba vidět, jsou vykreslené znovu, ostatní jsou převzaté z V11. Procházka je vlastní."
+   ],
+   "vykresy": [
+    {
+     "kod": "P02",
+     "nazev": "Půdorys 1.NP – nové schodiště a dveře na dvůr",
+     "src": "img/V11V/vykres_P02.webp",
+     "pdf": "pdf/V11V/V11_P02_Pudorys_1NP.pdf"
+    },
+    {
+     "kod": "P03",
+     "nazev": "Půdorys 2.NP – návrh s nábytkem (řez v +4,00)",
+     "src": "img/V11V/vykres_P03.webp",
+     "pdf": "pdf/V11V/V11_P03_Pudorys_2NP.pdf"
+    },
+    {
+     "kod": "P04",
+     "nazev": "Půdorys podkroví – pokoj a ochozy (řez v +6,50)",
+     "src": "img/V11V/vykres_P04.webp",
+     "pdf": "pdf/V11V/V11_P04_Pudorys_podkrovi.pdf"
+    },
+    {
+     "kod": "R01",
+     "nazev": "Příčný řez x = 13,30 – krb ve zdi, komín, koupelna 2",
+     "src": "img/V11V/vykres_R01.webp",
+     "pdf": "pdf/V11V/V11_R01_Pricny_rez_x_13_3_krb_zapusteny_ve_zdi_komin_spajz_koupelna_2_technicka.pdf"
+    },
+    {
+     "kod": "R02",
+     "nazev": "Příčný řez x = 10,05 – točité schody, ochoz",
+     "src": "img/V11V/vykres_R02.webp",
+     "pdf": "pdf/V11V/V11_R02_Pricny_rez_x_10_05_tocite_schody_hala_ochoz_s_knihovnou.pdf"
+    },
+    {
+     "kod": "R03",
+     "nazev": "Podélný řez y = 4,40 – 2 volné vazné trámy, žebřík",
+     "src": "img/V11V/vykres_R03.webp",
+     "pdf": "pdf/V11V/V11_R03_Podelny_rez_y_4_4_2_volne_vazne_tramy_ochoz_s_knihovnou_zebrik_u_stitu.pdf"
+    },
+    {
+     "kod": "R04",
+     "nazev": "Příčný řez x = 19,00 – schodiště z 1.NP, kuchyně",
+     "src": "img/V11V/vykres_R04.webp",
+     "pdf": "pdf/V11V/V11_R04_Pricny_rez_x_19_0_schodiste_z_1NP_predsin_kuchyne_ochoz.pdf"
+    },
+    {
+     "kod": "V01",
+     "nazev": "Pohled uliční (jih)",
+     "src": "img/V11V/vykres_V01.webp",
+     "pdf": "pdf/V11V/V11_V01_Pohled_ulicni_jih.pdf"
+    },
+    {
+     "kod": "V02",
+     "nazev": "Pohled dvorní (sever) – vikýř, dveře na dvůr",
+     "src": "img/V11V/vykres_V02.webp",
+     "pdf": "pdf/V11V/V11_V02_Pohled_dvorni_sever_vikyre.pdf"
+    }
+   ],
+   "tzb": [],
+   "prochazka": "prochazka.html?v=V11V&t=1797421119",
+   "pohledy": [
+    {
+     "src": "img/V11V/pohled_1.webp",
+     "nazev": "Vizualizace: obývák s kuchyní, 2 volné vazné trámy a zkrácený ochoz"
+    },
+    {
+     "src": "img/V11V/pohled_2.webp",
+     "nazev": "Vizualizace: obývák otevřený do krovu, od ostrůvku k točitým schodům"
+    },
+    {
+     "src": "img/V11V/pohled_3.webp",
+     "nazev": "Vizualizace: od točitých schodů přes obývák ke kuchyni"
+    },
+    {
+     "src": "img/V11V/pohled_4.webp",
+     "nazev": "Vizualizace: pohovka a promítací stěna, hrací deka"
+    },
+    {
+     "src": "img/V11V/pohled_5.webp",
+     "nazev": "Vizualizace: vánoční stromek u krbu, kytky a světýlka na trámech"
+    },
+    {
+     "src": "img/V11V/pohled_6.webp",
+     "nazev": "Vizualizace: kávový bar u krbu s vlastním dřezem"
+    },
+    {
+     "src": "img/V11V/pohled_7.webp",
+     "nazev": "Vizualizace: krb v nice a hala s točitými schody"
+    },
+    {
+     "src": "img/V11V/pohled_8.webp",
+     "nazev": "Vizualizace: od jídelny ke kuchyni"
+    },
+    {
+     "src": "img/V11V/pohled_9.webp",
+     "nazev": "Vizualizace: roh kuchyňské linky, za panelem je žebřík"
+    },
+    {
+     "src": "img/V11V/pohled_10.webp",
+     "nazev": "Vizualizace: žebřík v koutě u štítu, z předsíně"
+    },
+    {
+     "src": "img/V11V/pohled_11.webp",
+     "nazev": "Vizualizace: ochoz nad kuchyní, výstup ze žebříku"
+    },
+    {
+     "src": "img/V11V/pohled_12.webp",
+     "nazev": "Vizualizace: z ochozu přes volné trámy ke kuchyni"
+    },
+    {
+     "src": "img/V11V/pohled_13.webp",
+     "nazev": "Vizualizace: zkrácený ochoz s knihovnou"
+    },
+    {
+     "src": "img/V11V/pohled_14.webp",
+     "nazev": "Vizualizace: hala s točitými schody"
+    },
+    {
+     "src": "img/V11V/pohled_15.webp",
+     "nazev": "Vizualizace: menší pokoj 2.01"
+    },
+    {
+     "src": "img/V11V/pohled_16.webp",
+     "nazev": "Vizualizace: pracovna 2.02 ve tvaru L"
+    },
+    {
+     "src": "img/V11V/pohled_17.webp",
+     "nazev": "Vizualizace: linka s varnou deskou, troubou a dřezem"
+    },
+    {
+     "src": "img/V11V/pohled_18.webp",
+     "nazev": "Vizualizace: velká lednice, konvektomat a potravinová skříň"
+    },
+    {
+     "src": "img/V11V/pohled_19.webp",
+     "nazev": "Vizualizace: pracovna s Poslední večeří (2,5 × 1,5 m)"
+    },
+    {
+     "src": "img/V11V/pohled_20.webp",
+     "nazev": "Vizualizace: ochoz 3.02: klávesy a kytara"
+    },
+    {
+     "src": "img/V11V/pohled_21.webp",
+     "nazev": "Vizualizace: přízemí 1.10: úložné skříně pod schody a kola"
+    },
+    {
+     "src": "img/V11V/pohled_22.webp",
+     "nazev": "Vizualizace: posezení na dvoře"
+    },
+    {
+     "src": "img/V11V/pohled_23.webp",
+     "nazev": "Vizualizace: koupelna s vanou, dvěma umyvadly, WC a sprchou"
+    },
+    {
+     "src": "img/V11V/pohled_24.webp",
+     "nazev": "Vizualizace: koupelna 2 se sprchou a WC"
+    },
+    {
+     "src": "img/V11V/pohled_25.webp",
+     "nazev": "Vizualizace: šatna"
+    },
+    {
+     "src": "img/V11V/pohled_26.webp",
+     "nazev": "Vizualizace: špajz"
+    },
+    {
+     "src": "img/V11V/pohled_27.webp",
+     "nazev": "Vizualizace: technická místnost"
+    },
+    {
+     "src": "img/V11V/pohled_28.webp",
+     "nazev": "Vizualizace: pokoj do dvora"
+    },
+    {
+     "src": "img/V11V/pohled_29.webp",
+     "nazev": "Vizualizace: pokoj v podkroví"
+    },
+    {
+     "src": "img/V11V/pohled_30.webp",
+     "nazev": "Vizualizace: vstup v přízemí s věšákem a lavicí"
+    },
+    {
+     "src": "img/V11V/pohled_31.webp",
+     "nazev": "Vizualizace: schodiště v 1.10, nástup u dvora"
+    },
+    {
+     "src": "img/V11V/pohled_32.webp",
+     "nazev": "Vizualizace: nové dveře z 1.10 na dvůr"
+    },
+    {
+     "src": "img/V11V/pohled_33.webp",
+     "nazev": "Vizualizace: výstup ze schodů u dveří do kuchyně"
+    },
+    {
+     "src": "img/V11V/pohled_34.webp",
+     "nazev": "Vizualizace: z ulice"
+    },
+    {
+     "src": "img/V11V/pohled_35.webp",
+     "nazev": "Vizualizace: ze dvora, nové dveře vlevo"
+    },
+    {
+     "src": "img/V11V/pohled_36.webp",
+     "nazev": "Vizualizace: nadhled ze dvora"
+    }
+   ],
+   "mistnosti": [
+    {
+     "c": "0.01",
+     "n": "Sklep",
+     "st": "SK",
+     "a": 14.31,
+     "h": 1.98,
+     "z": -2.36
+    },
+    {
+     "c": "P.01",
+     "n": "Průjezd / garáž",
+     "st": "PR",
+     "a": 23.12,
+     "h": 3.53,
+     "z": -1.23
+    },
+    {
+     "c": "1.01",
+     "n": "Pokoj A",
+     "st": "NP1",
+     "a": 24.08,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.02",
+     "n": "Pokoj B",
+     "st": "NP1",
+     "a": 30.31,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.03",
+     "n": "Chodba",
+     "st": "NP1",
+     "a": 12.82,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.04",
+     "n": "Vstup do bytu 2.NP",
+     "st": "NP1",
+     "a": 13.85,
+     "h": 2.72,
+     "z": 0.0
+    },
+    {
+     "c": "1.06",
+     "n": "Zadní trakt 1",
+     "st": "NP1",
+     "a": 16.02,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.07",
+     "n": "Zadní trakt 2",
+     "st": "NP1",
+     "a": 5.42,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.08",
+     "n": "Zadní trakt 3",
+     "st": "NP1",
+     "a": 8.49,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.08a",
+     "n": "WC",
+     "st": "NP1",
+     "a": 2.1,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.09",
+     "n": "Zadní trakt 4",
+     "st": "NP1",
+     "a": 16.55,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "1.10",
+     "n": "Schodiště do 2.NP",
+     "st": "NP1",
+     "a": 14.71,
+     "h": 2.44,
+     "z": 0.0
+    },
+    {
+     "c": "N.01",
+     "n": "Pokoj nad průjezdem",
+     "st": "NADPR",
+     "a": 24.38,
+     "h": 5.07,
+     "z": 3.03,
+     "mimo": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch."
+    },
+    {
+     "c": "2.01",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 10.54,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.02",
+     "n": "Pracovna",
+     "st": "NP2",
+     "a": 9.15,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.03",
+     "n": "Hala s točitými schody",
+     "st": "NP2",
+     "a": 6.33,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.04",
+     "n": "Chodba",
+     "st": "NP2",
+     "a": 8.35,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.05",
+     "n": "Obývák s jídelnou",
+     "st": "NP2",
+     "a": 36.22,
+     "h": 5.07,
+     "z": 3.03
+    },
+    {
+     "c": "2.06",
+     "n": "Kuchyně s předsíní",
+     "st": "NP2",
+     "a": 16.77,
+     "h": 2.5,
+     "z": 3.03
+    },
+    {
+     "c": "2.07",
+     "n": "Pokoj",
+     "st": "NP2",
+     "a": 14.76,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "2.08",
+     "n": "Šatna",
+     "st": "NP2",
+     "a": 6.67,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "2.09",
+     "n": "Koupelna",
+     "st": "NP2",
+     "a": 10.99,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "2.10",
+     "n": "Špajz",
+     "st": "NP2",
+     "a": 5.43,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "2.11",
+     "n": "Koupelna 2",
+     "st": "NP2",
+     "a": 5.65,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "2.12",
+     "n": "Technická místnost",
+     "st": "NP2",
+     "a": 6.0,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "2.13",
+     "n": "Schodiště a vstup",
+     "st": "NP2",
+     "a": 14.71,
+     "h": 2.71,
+     "z": 2.71
+    },
+    {
+     "c": "3.01",
+     "n": "Pokoj v podkroví",
+     "st": "PUDA",
+     "a": 20.1,
+     "h": 2.35,
+     "z": 5.75
+    },
+    {
+     "c": "3.02",
+     "n": "Ochoz s knihovnou",
+     "st": "PUDA",
+     "a": 19.33,
+     "h": 2.35,
+     "z": 5.75
+    },
+    {
+     "c": "3.03",
+     "n": "Ochoz nad kuchyní",
+     "st": "PUDA",
+     "a": 16.77,
+     "h": 2.35,
+     "z": 5.75
+    }
+   ],
+   "poznamky": "<h2>V11V: Varianta 11 – Vánoce</h2>\n<p>Stejný dům jako Varianta 11, liší se jen výzdobou v obýváku. Výkresy, místnosti a vybavení platí z V11 (poznámky tam).</p>\n<h3>Vánoční výzdoba</h3>\n<ul><li>\n<strong>Vánoční stromek</strong> stojí u krbu místo fíkusu, asi 2,1 m vysoký, ve stojanu na podložce. Má červené a zlaté ozdoby, 150 světýlek, hvězdu na špičce a pod ním jsou dárky. Od krbové nice je 1,05 m.\n</li><li>\n<strong>Adventní věnec</strong> se 4 svíčkami (2 hoří) je na jídelním stole.\n</li><li>\n<strong>Hvězdy v oknech:</strong> v každém okně 2.NP do ulice visí svítící papírová hvězda.\n</li><li>\nKytky a světýlka na trámech a podél zábradlí ochozu 3.02 jsou stejné jako ve V11.\n</li></ul>\n<h3>Vizualizace a procházka</h3>\n<ul><li>\nZnovu jsou vykreslené pohledy, kde je výzdoba vidět (obývák, krb, kávový bar, hala, ochoz, ulice). Ostatní vizualizace jsou převzaté z V11.\n</li><li>\nProcházka V11V je samostatná. Stromek je v ní pevná překážka.\n</li></ul>",
+   "rendery": {
+    "ulice": "img/V11/ulice.webp",
+    "dvur": "img/V11/dvur.webp",
+    "rez_1np": "img/V11/rez_1np.webp",
+    "rez_2np": "img/V11/rez_2np.webp",
+    "rez_podkrovi": "img/V11/rez_podkrovi.webp"
+   },
+   "patra": [
+    {
+     "kod": "P01",
+     "nazev": "Sklep",
+     "vykres": {
+      "kod": "P01",
+      "nazev": "Půdorys sklepa (řez v −1,30)",
+      "src": "img/stav/vykres_P01.webp",
+      "pdf": "pdf/stav/P01_Pudorys_sklep.pdf"
+     },
+     "zdedeno": true,
+     "rez3d": null,
+     "mistnosti": [
+      {
+       "c": "0.01",
+       "n": "Sklep",
+       "st": "SK",
+       "a": 14.31,
+       "h": 1.98,
+       "z": -2.36
+      }
+     ]
+    },
+    {
+     "kod": "P02",
+     "nazev": "1.NP – přízemí",
+     "vykres": {
+      "kod": "P02",
+      "nazev": "Půdorys 1.NP – nové schodiště a dveře na dvůr",
+      "src": "img/V11V/vykres_P02.webp",
+      "pdf": "pdf/V11V/V11_P02_Pudorys_1NP.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V11/rez_1np.webp",
+     "mistnosti": [
+      {
+       "c": "P.01",
+       "n": "Průjezd / garáž",
+       "st": "PR",
+       "a": 23.12,
+       "h": 3.53,
+       "z": -1.23
+      },
+      {
+       "c": "1.01",
+       "n": "Pokoj A",
+       "st": "NP1",
+       "a": 24.08,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.02",
+       "n": "Pokoj B",
+       "st": "NP1",
+       "a": 30.31,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.03",
+       "n": "Chodba",
+       "st": "NP1",
+       "a": 12.82,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.04",
+       "n": "Vstup do bytu 2.NP",
+       "st": "NP1",
+       "a": 13.85,
+       "h": 2.72,
+       "z": 0.0
+      },
+      {
+       "c": "1.06",
+       "n": "Zadní trakt 1",
+       "st": "NP1",
+       "a": 16.02,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.07",
+       "n": "Zadní trakt 2",
+       "st": "NP1",
+       "a": 5.42,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.08",
+       "n": "Zadní trakt 3",
+       "st": "NP1",
+       "a": 8.49,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.08a",
+       "n": "WC",
+       "st": "NP1",
+       "a": 2.1,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.09",
+       "n": "Zadní trakt 4",
+       "st": "NP1",
+       "a": 16.55,
+       "h": 2.44,
+       "z": 0.0
+      },
+      {
+       "c": "1.10",
+       "n": "Schodiště do 2.NP",
+       "st": "NP1",
+       "a": 14.71,
+       "h": 2.44,
+       "z": 0.0
+      }
+     ]
+    },
+    {
+     "kod": "P03",
+     "nazev": "2.NP – patro",
+     "vykres": {
+      "kod": "P03",
+      "nazev": "Půdorys 2.NP – návrh s nábytkem (řez v +4,00)",
+      "src": "img/V11V/vykres_P03.webp",
+      "pdf": "pdf/V11V/V11_P03_Pudorys_2NP.pdf"
+     },
+     "zdedeno": false,
+     "rez3d": "img/V11/rez_2np.webp",
+     "mistnosti": [
+      {
+       "c": "N.01",
+       "n": "Pokoj nad průjezdem",
+       "st": "NADPR",
+       "a": 24.38,
+       "h": 5.07,
+       "z": 3.03,
+       "mimo": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch."
+      },
+      {
+       "c": "2.01",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 10.54,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.02",
+       "n": "Pracovna",
+       "st": "NP2",
+       "a": 9.15,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.03",
+       "n": "Hala s točitými schody",
+       "st": "NP2",
+       "a": 6.33,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.04",
+       "n": "Chodba",
+       "st": "NP2",
+       "a": 8.35,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.05",
+       "n": "Obývák s jídelnou",
+       "st": "NP2",
+       "a": 36.22,
+       "h": 5.07,
+       "z": 3.03
+      },
+      {
+       "c": "2.06",
+       "n": "Kuchyně s předsíní",
+       "st": "NP2",
+       "a": 16.77,
+       "h": 2.5,
+       "z": 3.03
+      },
+      {
+       "c": "2.07",
+       "n": "Pokoj",
+       "st": "NP2",
+       "a": 14.76,
+       "h": 2.71,
+       "z": 2.71
+      },
+      {
+       "c": "2.08",
+       "n": "Šatna",
+       "st": "NP2",
+       "a": 6.67,
+       "h": 2.71,
+       "z": 2.71
+      },
+      {
+       "c": "2.09",
+       "n": "Koupelna",
+       "st": "NP2",
+       "a": 10.99,
+       "h": 2.71,
+       "z": 2.71
+      },
+      {
+       "c": "2.10",
+       "n": "Špajz",
+       "st": "NP2",
+       "a": 5.43,
+       "h": 2.71,
+       "z": 2.71
+      },
+      {
+       "c": "2.11",
+       "n": "Koupelna 2",
+       "st": "NP2",
+       "a": 5.65,
+       "h": 2.71,
+       "z": 2.71
+      },
+      {
+       "c": "2.12",
+       "n": "Technická místnost",
+       "st": "NP2",
+       "a": 6.0,
+       "h": 2.71,
+       "z": 2.71
+      },
+      {
+       "c": "2.13",
+       "n": "Schodiště a vstup",
+       "st": "NP2",
+       "a": 14.71,
+       "h": 2.71,
+       "z": 2.71
+      }
+     ]
+    },
+    {
+     "kod": "P04",
+     "nazev": "Podkroví / půda",
+     "vykres": {
+      "kod": "P04",
+      "nazev": "Půdorys podkroví – pokoj a ochozy (řez v +6,50)",
+      "src": "img/V11V/vykres_P04.webp",
+      "pdf": "pdf/V11V/V11_P04_Pudorys_podkrovi.pdf"
      },
      "zdedeno": false,
      "rez3d": "img/V11/rez_podkrovi.webp",
