@@ -4,8 +4,8 @@
   "use strict";
   const $ = s => document.querySelector(s);
   const _VQ = (/[?&]v=(V\d+V?)\b/.exec(location.search) || [])[1];
-  const VID = _VQ === "V10" ? "V10" : _VQ === "V11V" ? "V11V" : "V11";   // V11V = vánoční varianta V11 (stejný dům, jiná výzdoba)
-  const VK = VID === "V10" ? "V10" : "V11";
+  const VID = _VQ === "V10" ? "V10" : _VQ === "V11V" ? "V11V" : _VQ === "V12" ? "V12" : "V11";   // V11V = vánoční varianta V11 (stejný dům, jiná výzdoba)
+  const VK = VID === "V10" || VID === "V12" ? VID : "V11";
   const TOUCH = matchMedia("(pointer: coarse)").matches;
   if (TOUCH) document.body.classList.add("touch");
   $("#back").href = `index.html#v/${VID}`;
@@ -158,6 +158,15 @@
     ["2.12", "Technická místnost", 16.2, 10.9, ZR, 13.0, 10.6], ["2.13", "Nad schodištěm", 17.5, 11.3, ZR, 18.4, 7.0], ["3.02", "Ochoz – klávesy a kytara", 9.6, 3.2, ZL, 11.2, 2.6], ["3.02", "Ochoz s knihovnou", 9.6, 3.2, ZL, 8.1, 3.2],
     ["3.03", "Ochoz nad kuchyní", 17.35, 3.9, ZL, 19.9, 3.0], ["3.01", "Pokoj v podkroví", 7.5, 3.0, ZL, 4.6, 3.9], ["1.10", "Schodiště v přízemí", 17.3, 11.5, 0, 18.9, 9.0],
     ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr u dveří", 16.6, 17.0, -0.06, 17.2, 12.0], ["", "Posezení na dvoře", 17.4, 15.0, -0.06, 15.4, 13.6],
+  ],
+    V12: [
+    ["2.05", "Obývák", 14.7, 5.0, Z2, 11.2, 2.0], ["2.05", "Kuchyně a jídelna", 14.5, 3.95, Z2, 19.3, 2.9], ["2.04", "U krbu", 14.4, 4.6, Z2, 12.2, 6.2], ["2.05", "Velká lednice", 18.3, 1.9, Z2, 17.4, 4.4],
+    ["2.05", "Kuchyňská linka", 17.9, 3.4, Z2, 19.7, 1.8], ["2.05", "Žebřík na loft", 17.6, 5.6, Z2, 19.4, 4.7], ["2.04", "Točité schody", 11.6, 5.2, Z2, 8.9, 4.3], ["2.04", "Chodba", 11.0, 5.6, Z2, 5.0, 5.6],
+    ["2.01", "Pokoj 2.01", 6.4, 1.4, Z2, 5.3, 4.4], ["2.02", "Pracovna", 9.9, 3.0, Z2, 8.3, 0.7], ["2.06", "Pokoj do dvora", 7.5, 7.3, Z2, 4.9, 9.6], ["2.08", "Prádelna", 9.5, 8.3, Z2, 9.6, 11.0],
+    ["2.09", "Koupelna", 11.5, 7.5, Z2, 12.2, 10.4], ["2.12", "Spíž", 16.3, 7.6, Z2, 13.6, 7.6], ["2.10", "Technická místnost", 14.4, 9.3, Z2, 14.2, 11.5], ["2.11", "Koupelna 2", 16.2, 9.4, Z2, 15.5, 11.4],
+    ["2.13", "Nad schodištěm", 17.3, 9.3, Z2, 18.3, 6.2], ["3.02", "Loft s knihovnou", 9.6, 2.8, ZL, 7.7, 3.0], ["3.02", "Z loftu do obýváku", 10.2, 3.45, ZL, 16.5, 2.7], ["3.01", "Pokoj v podkroví", 7.2, 3.4, ZL, 4.8, 3.6],
+    ["3.03", "Loft nad kuchyní", 17.4, 3.9, ZL, 19.7, 2.9], ["1.10", "Schodiště v přízemí", 17.7, 11.2, 0, 19.0, 8.5], ["1.04", "Zádveří", 18.6, 1.4, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0],
+    ["", "Dvůr", 19.4, 17.2, -0.06, 15.2, 12.6],
   ] }[VK];
   const keys = new Set();
   let D = null, gl, dt0 = 0, expo = 1.87, bezi = false, G = null, pohyb = [0, 0], hintT = 0;
@@ -254,11 +263,12 @@
   }
 
   // točité schody: drží chodce na výstupní čáře; žebřík: vlastní pohyb
-  const TOC = { x: 10.05, y: 4.30, r0: .30, r1: .50 };
+  const TOC = VK === "V12" ? { x: 8.93, y: 4.36, r0: .30, r1: .52 } : { x: 10.05, y: 4.30, r0: .30, r1: .50 };
   // žebřík: os = osa, po které stoupá (sm = směr), b0–b1 = šířka napříč, a0 = poloha chodce u paty (ve směru stoupání)
   const ZEB = { V10: { os: "x", pr: "y", sm: 1, b0: 4.15, b1: 4.70, a0: 16.03, dole: 15.95, n0: 16.0, n1: 16.35, nahore: 17.30, h0: 16.8, h1: 17.16 },
-    V11: { os: "y", pr: "x", sm: -1, b0: 19.20, b1: 19.82, a0: -5.16, dole: -5.34, n0: -5.24, n1: -4.85, nahore: -3.92, h0: -4.5, h1: -4.08 } }[VK];
-  const zebA = z => ZEB.a0 + (z - Z2) / 4.7;
+    V11: { os: "y", pr: "x", sm: -1, b0: 19.20, b1: 19.82, a0: -5.16, dole: -5.34, n0: -5.24, n1: -4.85, nahore: -3.92, h0: -4.5, h1: -4.08 },
+    V12: { os: "y", pr: "x", sm: -1, b0: 18.68, b1: 19.44, a0: -5.38, dole: -5.56, n0: -5.46, n1: -5.05, nahore: -3.90, h0: -4.5, h1: -4.06, skl: 2.894 } }[VK];   // skl = stoupání žebříku
+  const zebA = z => ZEB.a0 + (z - Z2) / (ZEB.skl || 4.7);
   function krok(dt, f, s, rych) { // f vpřed, s vpravo (−1…1)
     const c = Math.cos(P.yaw), n = Math.sin(P.yaw);
     let wx = c * f + n * s, wy = n * f - c * s;
@@ -269,7 +279,7 @@
       P[ZEB.pr] += ((ZEB.b0 + ZEB.b1) / 2 - P[ZEB.pr]) * Math.min(1, dt * 6);
       P[ZEB.os] += (ZEB.sm * zebA(P.z) - P[ZEB.os]) * Math.min(1, dt * 10);
       P.eye += (STOJ - P.eye) * Math.min(1, dt * 8);
-      if (P.z >= ZL) { P.z = ZL; P[ZEB.os] = ZEB.sm * ZEB.nahore; P.zeb = false; hint("Ochoz nad kuchyní"); }
+      if (P.z >= ZL) { P.z = ZL; P[ZEB.os] = ZEB.sm * ZEB.nahore; P.zeb = false; hint(VK === "V12" ? "Loft nad kuchyní" : "Ochoz nad kuchyní"); }
       else if (P.z <= Z2) { P.z = Z2; P[ZEB.os] = ZEB.sm * ZEB.dole; P.zeb = false; }
       return;
     }
@@ -408,7 +418,7 @@
       const m = d.mat;
       if (m.t === 9) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); }
       const dv = d.dv >= 0 ? D.dvere[d.dv] : null;
-      if (dv) gl.uniform4f(u.uDoor, dv.bb[0], dv.bb[2], Math.sin(dv.a), Math.cos(dv.a)); else gl.uniform4f(u.uDoor, 0, 0, 0, 9);
+      if (dv) gl.uniform4f(u.uDoor, dv.h ? dv.h[0] : dv.bb[0], dv.h ? dv.h[1] : dv.bb[2], Math.sin(dv.a), Math.cos(dv.a)); else gl.uniform4f(u.uDoor, 0, 0, 0, 9);
       gl.uniform1i(u.uT, m.t); gl.uniform1i(u.uLight, d.g === "LM" ? 1 : d.g === "VC" || d.g === "DV" ? 2 : 0); gl.uniform1i(u.uAxis, m.a || 0);
       gl.uniform3fv(u.uC, m.w ? m.w[0] : m.c || [.8, .8, .8]); gl.uniform3fv(u.uC2, m.w ? m.w[1] : [0, 0, 0]); gl.uniform1f(u.uG, m.g || 0);
       gl.drawElements(gl.TRIANGLES, d.n, gl.UNSIGNED_INT, d.od * 4);
@@ -426,7 +436,7 @@
     krok(dt, f, s, r);
     for (const d of D.dvere) {
       const cx = (d.bb[0] + d.bb[1]) / 2, cy = (d.bb[2] + d.bb[3]) / 2, bl = Math.hypot(P.x - cx, P.y - cy) < 1.6 && Math.abs(P.z - d.bb[4]) < 1;
-      const c = bl ? (cy > 5 ? -1.45 : 1.45) : 0; d.a += (c - d.a) * Math.min(1, dt * 5);   // otevírají se dovnitř
+      const c = bl ? (d.s ? d.s * 1.45 : cy > 5 ? -1.45 : 1.45) : 0; d.a += (c - d.a) * Math.min(1, dt * 5);   // otevírají se dovnitř
     }
   }
   function smycka(t) {

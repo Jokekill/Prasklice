@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "26. 12. 2026 17:20",
+ "generovano": "26. 12. 2026 18:55",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -8649,7 +8649,7 @@ window.WEB = {
     }
    ],
    "tzb": [],
-   "prochazka": null,
+   "prochazka": "prochazka.html?v=V12&t=1798307703",
    "pohledy": [
     {
      "src": "img/V12/pohled_1.webp",
