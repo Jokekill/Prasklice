@@ -1421,16 +1421,18 @@
       "nazev": "Varianta 12 – studie 261223",
       "kratky": "V12",
       "typ": "studie",
-      "datum": "30. 12. 2026",
-      "shrnuti": "Stěny, příčky, okna a dveře přesně podle studie z 23. 12. 2026, načtené přímo z PDF. Celé patro je v jedné výšce, zadní trakt má zvednutou střechu a dům je kompletně zabydlený.",
+      "datum": "31. 12. 2026",
+      "shrnuti": "Stěny, příčky, okna a dveře přesně podle studie z 23. 12. 2026, načtené přímo z PDF. Zadní trakt s koupelnami má podlahu o 0,32 m níž jako ve skutečnosti a zvednutou střechu. Dům je kompletně zabydlený.",
       "body": [
         "Stěny v modelu sedí se studií do 1,5 cm a plochy místností odpovídají popiskům ve studii.",
-        "Obývák (23,7 m²) a kuchyně s jídelnou (30,7 m²) jsou jeden prostor otevřený do krovu. Vedle krbu je kávový bar: klasický pákový kávovar, mlýnek, výbava na V60 a zásoba kávy.",
+        "Obývák (23,7 m²) a kuchyně s jídelnou (30,7 m²) jsou jeden prostor otevřený do krovu. Vedle krbu, na zdi s koupelnou, je kávový bar s malým dřezem: klasický pákový kávovar, mlýnek, výbava na V60 a zásoba kávy. Voda a odpad jsou hned za zdí.",
         "V kuchyni je velká klasická kombinovaná lednice 0,70 × 2,03 m (ne americká), vysoké skříně s troubou, linka podél štítu a ostrůvek. Záda lednice a skříní kryje jednotná dubová deska.",
         "Plátno v obýváku se stahuje shora a je širší než stěna, obraz má 3,64 × 2,05 m. V pracovně visí Poslední večeře 2,80 × 1,46 m.",
         "Skříně jsou hned ve vstupní hale (s lavicí a věšákem) a v celém prostoru pod schody.",
         "Do ulice jsou pokoj 2.01 (12,9 m²) a pracovna 2.02 (8,6 m²), do dvora pokoj 2.06 (15,5 m²).",
-        "Zadní trakt: prádelna, koupelna s vanou, technická místnost, druhá koupelna a spíž.",
+        "Prádelna slouží i jako šatna: police až do stropu, pracovní deska 1,7 m nad pračkou, sušičkou a výsuvnými koši, nad ní police a skříňky do stropu a vedle šatní skříň s věšením na ramínka ve dvou řadách.",
+        "Zadní trakt: prádelna, koupelna s vanou, technická místnost, druhá koupelna a spíž. Podlaha je tu podle mračna bodů +2,71 (obývák +3,03), v obou průchodech jsou dva stupně po 0,16 m zapuštěné do zdi.",
+        "Strop nad obývákem a lofty jde rovně až k podélné zdi jako stávající střecha, zvednutá část začíná až za ní.",
         "Točité schody vedou na loft s knihovnou a do pokoje v podkroví (16,7 m²), žebřík na loft nad kuchyní.",
         "Dveře jsou ve všech otvorech podle studie i se směrem otevírání.",
         "Výšky a střešní okna ve studii nejsou, jsou doplněné z předchozích variant. Pokoj nad garáží nemá ve studii dveře, zůstal beze změny.",
@@ -1533,6 +1535,10 @@
           "Vizualizace: prádelna 2.08"
         ],
         [
+          "bim/varianty/V12/V12_vizualizace_pradelna_satna.png",
+          "Vizualizace: prádelna se šatnou – pracovní deska, skříňky a šatní skříň"
+        ],
+        [
           "bim/varianty/V12/V12_vizualizace_spiz_2_12.png",
           "Vizualizace: spíž 2.12"
         ],
@@ -1594,12 +1600,12 @@
       "nazev": "Varianta 12 – Vánoce",
       "kratky": "V12 Vánoce",
       "typ": "studie",
-      "datum": "30. 12. 2026",
+      "datum": "31. 12. 2026",
       "zaklad": "V12",
-      "shrnuti": "Varianta 12 ve vánočním: stejný dům a vybavení, navíc stromek vedle kávového baru, girlandy a punčochy u krbu, adventní věnec na stole a světýlka na domě.",
+      "shrnuti": "Varianta 12 ve vánočním: stejný dům a vybavení, navíc stromek vedle krbu, girlandy a punčochy u krbu, adventní věnec na stole a světýlka na domě.",
       "body": [
         "Dům, dispozice, výkresy a místnosti jsou stejné jako ve Variantě 12.",
-        "Vánoční stromek (asi 2,1 m) s ozdobami, světýlky a dárky stojí místo fíkusu vedle kávového baru.",
+        "Vánoční stromek (asi 2,1 m) s ozdobami, světýlky a dárky stojí místo fíkusu vedle krbu.",
         "Na krbové římse je girlanda se svíčkami, pod ní visí dvě punčochy. Girlanda je i na zábradlí loftu.",
         "Na jídelním stole je adventní věnec, v oknech do ulice svítící hvězdy, na vchodových dveřích věnec a pod římsou řetěz světel.",
         "Vizualizace, kde je výzdoba vidět, jsou vykreslené znovu, ostatní jsou převzaté z V12. Procházka je vlastní a na plátně v ní sněží."
@@ -1699,6 +1705,10 @@
         [
           "bim/varianty/V12/V12_vizualizace_pradelna_2_08.png",
           "Vizualizace: prádelna 2.08"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_pradelna_satna.png",
+          "Vizualizace: prádelna se šatnou – pracovní deska, skříňky a šatní skříň"
         ],
         [
           "bim/varianty/V12/V12_vizualizace_spiz_2_12.png",

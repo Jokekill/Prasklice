@@ -6,7 +6,7 @@ window.WEB = {
   "N.01": "Samostatný prostor nad průjezdem / garáží – bude vyžadovat úplně jiné řešení než zbytek domu, proto se nezapočítává do součtů ploch.",
   "V4:3.01": "Studená nevytápěná půda (jen sklad, skládací schody) – není obytná plocha."
  },
- "generovano": "31. 12. 2026 1:15",
+ "generovano": "31. 12. 2026 16:36",
  "podlazi": {
   "SK": "Sklep",
   "PR": "Průjezd",
@@ -8580,16 +8580,18 @@ window.WEB = {
    "nazev": "Varianta 12 – studie 261223",
    "kratky": "V12",
    "typ": "studie",
-   "datum": "30. 12. 2026",
-   "shrnuti": "Stěny, příčky, okna a dveře přesně podle studie z 23. 12. 2026, načtené přímo z PDF. Celé patro je v jedné výšce, zadní trakt má zvednutou střechu a dům je kompletně zabydlený.",
+   "datum": "31. 12. 2026",
+   "shrnuti": "Stěny, příčky, okna a dveře přesně podle studie z 23. 12. 2026, načtené přímo z PDF. Zadní trakt s koupelnami má podlahu o 0,32 m níž jako ve skutečnosti a zvednutou střechu. Dům je kompletně zabydlený.",
    "body": [
     "Stěny v modelu sedí se studií do 1,5 cm a plochy místností odpovídají popiskům ve studii.",
-    "Obývák (23,7 m²) a kuchyně s jídelnou (30,7 m²) jsou jeden prostor otevřený do krovu. Vedle krbu je kávový bar: klasický pákový kávovar, mlýnek, výbava na V60 a zásoba kávy.",
+    "Obývák (23,7 m²) a kuchyně s jídelnou (30,7 m²) jsou jeden prostor otevřený do krovu. Vedle krbu, na zdi s koupelnou, je kávový bar s malým dřezem: klasický pákový kávovar, mlýnek, výbava na V60 a zásoba kávy. Voda a odpad jsou hned za zdí.",
     "V kuchyni je velká klasická kombinovaná lednice 0,70 × 2,03 m (ne americká), vysoké skříně s troubou, linka podél štítu a ostrůvek. Záda lednice a skříní kryje jednotná dubová deska.",
     "Plátno v obýváku se stahuje shora a je širší než stěna, obraz má 3,64 × 2,05 m. V pracovně visí Poslední večeře 2,80 × 1,46 m.",
     "Skříně jsou hned ve vstupní hale (s lavicí a věšákem) a v celém prostoru pod schody.",
     "Do ulice jsou pokoj 2.01 (12,9 m²) a pracovna 2.02 (8,6 m²), do dvora pokoj 2.06 (15,5 m²).",
-    "Zadní trakt: prádelna, koupelna s vanou, technická místnost, druhá koupelna a spíž.",
+    "Prádelna slouží i jako šatna: police až do stropu, pracovní deska 1,7 m nad pračkou, sušičkou a výsuvnými koši, nad ní police a skříňky do stropu a vedle šatní skříň s věšením na ramínka ve dvou řadách.",
+    "Zadní trakt: prádelna, koupelna s vanou, technická místnost, druhá koupelna a spíž. Podlaha je tu podle mračna bodů +2,71 (obývák +3,03), v obou průchodech jsou dva stupně po 0,16 m zapuštěné do zdi.",
+    "Strop nad obývákem a lofty jde rovně až k podélné zdi jako stávající střecha, zvednutá část začíná až za ní.",
     "Točité schody vedou na loft s knihovnou a do pokoje v podkroví (16,7 m²), žebřík na loft nad kuchyní.",
     "Dveře jsou ve všech otvorech podle studie i se směrem otevírání.",
     "Výšky a střešní okna ve studii nejsou, jsou doplněné z předchozích variant. Pokoj nad garáží nemá ve studii dveře, zůstal beze změny.",
@@ -8652,7 +8654,7 @@ window.WEB = {
     }
    ],
    "tzb": [],
-   "prochazka": "prochazka.html?v=V12&t=1798675428",
+   "prochazka": "prochazka.html?v=V12&t=1798730722",
    "pohledy": [
     {
      "src": "img/V12/pohled_1.webp",
@@ -8748,54 +8750,58 @@ window.WEB = {
     },
     {
      "src": "img/V12/pohled_24.webp",
-     "nazev": "Vizualizace: spíž 2.12"
+     "nazev": "Vizualizace: prádelna se šatnou – pracovní deska, skříňky a šatní skříň"
     },
     {
      "src": "img/V12/pohled_25.webp",
-     "nazev": "Vizualizace: pokoj v podkroví 3.01"
+     "nazev": "Vizualizace: spíž 2.12"
     },
     {
      "src": "img/V12/pohled_26.webp",
-     "nazev": "Vizualizace: loft s knihovnou 3.02"
+     "nazev": "Vizualizace: pokoj v podkroví 3.01"
     },
     {
      "src": "img/V12/pohled_27.webp",
-     "nazev": "Vizualizace: z loftu do obýváku"
+     "nazev": "Vizualizace: loft s knihovnou 3.02"
     },
     {
      "src": "img/V12/pohled_28.webp",
-     "nazev": "Vizualizace: loft nad kuchyní 3.03"
+     "nazev": "Vizualizace: z loftu do obýváku"
     },
     {
      "src": "img/V12/pohled_29.webp",
-     "nazev": "Vizualizace: schodiště, výstup v 2.NP"
+     "nazev": "Vizualizace: loft nad kuchyní 3.03"
     },
     {
      "src": "img/V12/pohled_30.webp",
-     "nazev": "Vizualizace: schodiště v přízemí"
+     "nazev": "Vizualizace: schodiště, výstup v 2.NP"
     },
     {
      "src": "img/V12/pohled_31.webp",
-     "nazev": "Vizualizace: skříně pod schody"
+     "nazev": "Vizualizace: schodiště v přízemí"
     },
     {
      "src": "img/V12/pohled_32.webp",
-     "nazev": "Vizualizace: vstupní hala se skříněmi, lavicí a věšákem"
+     "nazev": "Vizualizace: skříně pod schody"
     },
     {
      "src": "img/V12/pohled_33.webp",
-     "nazev": "Vizualizace: z ulice"
+     "nazev": "Vizualizace: vstupní hala se skříněmi, lavicí a věšákem"
     },
     {
      "src": "img/V12/pohled_34.webp",
-     "nazev": "Vizualizace: ze dvora"
+     "nazev": "Vizualizace: z ulice"
     },
     {
      "src": "img/V12/pohled_35.webp",
-     "nazev": "Vizualizace: nadhled ze dvora"
+     "nazev": "Vizualizace: ze dvora"
     },
     {
      "src": "img/V12/pohled_36.webp",
+     "nazev": "Vizualizace: nadhled ze dvora"
+    },
+    {
+     "src": "img/V12/pohled_37.webp",
      "nazev": "Vizualizace: posezení na dvoře"
     }
    ],
@@ -8941,8 +8947,8 @@ window.WEB = {
      "n": "Pokoj",
      "st": "NP2",
      "a": 15.48,
-     "h": 2.74,
-     "z": 3.03
+     "h": 2.73,
+     "z": 2.71
     },
     {
      "c": "2.07",
@@ -8950,47 +8956,47 @@ window.WEB = {
      "st": "NP2",
      "a": 2.65,
      "h": 3.06,
-     "z": 3.03
+     "z": 2.71
     },
     {
      "c": "2.08",
      "n": "Prádelna",
      "st": "NP2",
      "a": 6.6,
-     "h": 2.7,
-     "z": 3.03
+     "h": 2.69,
+     "z": 2.71
     },
     {
      "c": "2.09",
      "n": "Koupelna",
      "st": "NP2",
      "a": 9.26,
-     "h": 2.66,
-     "z": 3.03
+     "h": 2.65,
+     "z": 2.71
     },
     {
      "c": "2.10",
      "n": "Technická místnost",
      "st": "NP2",
      "a": 5.72,
-     "h": 2.62,
-     "z": 3.03
+     "h": 2.61,
+     "z": 2.71
     },
     {
      "c": "2.11",
      "n": "Koupelna 2",
      "st": "NP2",
      "a": 5.25,
-     "h": 2.59,
-     "z": 3.03
+     "h": 2.58,
+     "z": 2.71
     },
     {
      "c": "2.12",
      "n": "Spíž",
      "st": "NP2",
      "a": 6.37,
-     "h": 2.99,
-     "z": 3.03
+     "h": 2.98,
+     "z": 2.71
     },
     {
      "c": "2.13",
@@ -8998,7 +9004,7 @@ window.WEB = {
      "st": "NP2",
      "a": 5.52,
      "h": 2.85,
-     "z": 3.03
+     "z": 2.71
     },
     {
      "c": "N.01",
@@ -9034,7 +9040,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>Rekonstrukce – varianta 12 (studie 261223): stěny přesně podle studie</h2>\n<p>Zadání (26. 12. 2026): zpracovat „Studie_RD Prasklice 261223 DRAFT“, stěny udělat přesně podle ní, dům zabydlet, doplnit dveře a do kuchyně dát velkou klasickou (ne americkou) lednici.</p>\n<h3>Jak je to udělané</h3>\n<ul><li>\n<strong>Stěny, příčky, okna a dveře</strong> jsou načtené přímo z čar v PDF, nejsou obkreslené od oka. V kontrolním řezu 1.NP se plocha stěn modelu a studie liší o 0,03 m², hrany sedí do 1,5 cm.\n</li><li>\n<strong>Plochy místností</strong> odpovídají popiskům ve studii. Výjimky: hranice obývák / kuchyně je jen myšlená čára v otevřeném prostoru, loft 3.03 je menší o otvor pro žebřík a pokoj nad garáží vychází 23,63 m² (ve studii 24,80 m²).\n</li></ul>\n<h3>Co je doplněné, protože ve studii chybí</h3>\n<ul><li>\n<strong>Výšky.</strong> Ve studii je jen čára „výška 2 300“. Podlaha 2.NP je všude +3,03, tedy i v zadním traktu. Lofty a pokoj v podkroví mají podlahu +5,75, podhled pod nimi je +5,53.\n</li><li>\n<strong>Zvednutá střecha</strong> nad zadním traktem má sklon 6,5° a začíná pod střešními okny. Je protažená i nad chodbu u schodiště, aby tam byla podchodná výška.\n</li><li>\n<strong>Střešní okna</strong> ve studii nakreslená nejsou, jsou převzatá z V11.\n</li><li>\n<strong>Otvor pro žebřík</strong> v loftu nad kuchyní je o něco větší než ve studii, aby se dalo bezpečně vylézt.\n</li><li>\n<strong>Pokoj nad garáží</strong> (N.01) nemá ve studii žádné dveře. Zůstal proto tak, jak je, a nezapočítává se do součtů ploch.\n</li></ul>\n<h3>Vybavení</h3>\n<ul><li>\n<strong>Kuchyně:</strong> klasická jednodveřová kombinovaná lednice, šířka 0,70 m a výška 2,03 m. Ve studii jsou skříňky po 0,60 m, řada je proto o 10 cm upravená. Dál vysoké skříně s troubou, linka podél štítu s dřezem a varnou deskou, ostrůvek s barovými stoličkami a jídelní stůl.\n</li><li>\n<strong>Obývák:</strong> rohová pohovka, stahovací plátno, krb ve zdi, volné vazné trámy se světýlky.\n</li><li>\n<strong>Dveře</strong> jsou ve všech otvorech podle studie i se směrem otevírání. V modelu jsou pootevřené.\n</li></ul>\n<h3>Úpravy 30. 12. 2026</h3>\n<ul><li>\n<strong>Kávový bar vedle krbu</strong> (1,70 m): klasický pákový kávovar s hlavou E61, mlýnek, výbava na V60 (překapávač, konvička, váha, konvice s husím krkem, ruční mlýnek, filtry), sáčky kávy, hrnky a malý dřez. Z kuchyňské linky je kávovar pryč. Dřez potřebuje přívod vody a odpad, ve studii není.\n</li><li>\n<strong>Deska za lednicí a vysokými skříněmi:</strong> jedna dubová deska 1,76 × 2,49 m s boky, takže od schodů nejsou vidět záda lednice.\n</li><li>\n<strong>Skříně ve vstupní hale 1.04:</strong> dvě dvoudveřové skříně podél šikmého štítu, hloubka 0,58 m a výška 2,45 m, mezi nimi lavice s věšákem a horní skříňky.\n</li><li>\n<strong>Skříně pod schody 1.10:</strong> 4 dveře se šikmou horní hranou a jedna vysoká dvoudveřová skříň pod kosými stupni.\n</li><li>\n<strong>Plátno</strong> se stahuje shora z krytu na čele loftu. Obraz má 3,64 × 2,05 m, stěna za ním je široká 3,09 m, plátno ji tedy přesahuje směrem do chodby. Projektor visí pod vazným trámem u jídelního stolu.\n</li><li>\n<strong>Poslední večeře</strong> je v pracovně přes západní stěnu: celý obraz bez ořezu, 2,80 × 1,46 m. Regál se kvůli ní přesunul k severní stěně.\n</li><li>\n<strong>Hračky</strong> jsou z obýváku pryč.\n</li><li>\n<strong>3D procházka:</strong> dveře a plátno se ovládají klávesou E, na dotykové obrazovce tlačítkem.\n</li></ul>\n<h3>Průchody (kontrola 30. 12. 2026)</h3>\n<ul><li>\nDo všech místností se projde, nejužší místa jsou dveře. Nejmenší průchod je 0,57 m ve dveřích do koupelny 2, které jsou ve studii široké 0,70 m.\n</li><li>\nMezi pohovkou a konferenčním stolkem je asi 0,3 m, stolek se dá odsunout.\n</li><li>\nSeverní konec loftu 3.02 je pod šikminou nízký a vejde se tam jen regál.\n</li></ul>\n<h3>Co je potřeba ověřit</h3>\n<ul><li>\nStatiku: zvednutí střechy zadního traktu, vybourání stropu nad obývákem a otvory v nosných zdech.\n</li><li>\nVýšky zadní stěny a návaznost střechy na sousední objekt.\n</li></ul>",
+   "poznamky": "<h2>Rekonstrukce – varianta 12 (studie 261223): stěny přesně podle studie</h2>\n<p>Zadání (26. 12. 2026): zpracovat „Studie_RD Prasklice 261223 DRAFT“, stěny udělat přesně podle ní, dům zabydlet, doplnit dveře a do kuchyně dát velkou klasickou (ne americkou) lednici.</p>\n<h3>Jak je to udělané</h3>\n<ul><li>\n<strong>Stěny, příčky, okna a dveře</strong> jsou načtené přímo z čar v PDF, nejsou obkreslené od oka. V kontrolním řezu 1.NP se plocha stěn modelu a studie liší o 0,03 m², hrany sedí do 1,5 cm.\n</li><li>\n<strong>Plochy místností</strong> odpovídají popiskům ve studii. Výjimky: hranice obývák / kuchyně je jen myšlená čára v otevřeném prostoru, loft 3.03 je menší o otvor pro žebřík a pokoj nad garáží vychází 23,63 m² (ve studii 24,80 m²).\n</li></ul>\n<h3>Co je doplněné, protože ve studii chybí</h3>\n<ul><li>\n<strong>Výšky.</strong> Ve studii je jen čára „výška 2 300“. Podlaha 2.NP je +3,03 v hlavním traktu a +2,71 v zadním traktu, obojí podle mračna bodů (naměřeno 3,01–3,07 a 2,65–2,75). Lofty a pokoj v podkroví mají podlahu +5,75, podhled pod nimi je +5,53.\n</li><li>\n<strong>Zvednutá střecha</strong> nad zadním traktem má sklon 6,5° a začíná až uvnitř podélné zdi. Před ní jde střecha rovně jako stávající (v mračnu bodů se láme až na y 6,95). Světlá výška v zadním traktu je 3,2 m u podélné zdi a 2,6–2,8 m u zadní stěny. Je protažená i nad chodbu u schodiště, aby tam byla podchodná výška.\n</li><li>\n<strong>Střešní okna</strong> ve studii nakreslená nejsou, jsou převzatá z V11.\n</li><li>\n<strong>Otvor pro žebřík</strong> v loftu nad kuchyní je o něco větší než ve studii, aby se dalo bezpečně vylézt.\n</li><li>\n<strong>Pokoj nad garáží</strong> (N.01) nemá ve studii žádné dveře. Zůstal proto tak, jak je, a nezapočítává se do součtů ploch.\n</li></ul>\n<h3>Vybavení</h3>\n<ul><li>\n<strong>Kuchyně:</strong> klasická jednodveřová kombinovaná lednice, šířka 0,70 m a výška 2,03 m. Ve studii jsou skříňky po 0,60 m, řada je proto o 10 cm upravená. Dál vysoké skříně s troubou, linka podél štítu s dřezem a varnou deskou, ostrůvek s barovými stoličkami a jídelní stůl.\n</li><li>\n<strong>Obývák:</strong> rohová pohovka, stahovací plátno, krb ve zdi, volné vazné trámy se světýlky.\n</li><li>\n<strong>Dveře</strong> jsou ve všech otvorech podle studie i se směrem otevírání. V modelu jsou pootevřené.\n</li></ul>\n<h3>Úpravy 30. 12. 2026</h3>\n<ul><li>\n<strong>Kávový bar vedle krbu</strong> (1,70 m): klasický pákový kávovar s hlavou E61, mlýnek, výbava na V60 (překapávač, konvička, váha, konvice s husím krkem, ruční mlýnek, filtry), sáčky kávy, hrnky a malý dřez. Z kuchyňské linky je kávovar pryč. Umístění viz úpravy 31. 12.\n</li><li>\n<strong>Deska za lednicí a vysokými skříněmi:</strong> jedna dubová deska 1,76 × 2,49 m s boky, takže od schodů nejsou vidět záda lednice.\n</li><li>\n<strong>Skříně ve vstupní hale 1.04:</strong> dvě dvoudveřové skříně podél šikmého štítu, hloubka 0,58 m a výška 2,45 m, mezi nimi lavice s věšákem a horní skříňky.\n</li><li>\n<strong>Skříně pod schody 1.10:</strong> 4 dveře se šikmou horní hranou a jedna vysoká dvoudveřová skříň pod kosými stupni.\n</li><li>\n<strong>Plátno</strong> se stahuje shora z krytu na čele loftu. Obraz má 3,64 × 2,05 m, stěna za ním je široká 3,09 m, plátno ji tedy přesahuje směrem do chodby. Projektor visí pod vazným trámem u jídelního stolu.\n</li><li>\n<strong>Poslední večeře</strong> je v pracovně přes západní stěnu: celý obraz bez ořezu, 2,80 × 1,46 m. Regál se kvůli ní přesunul k severní stěně.\n</li><li>\n<strong>Hračky</strong> jsou z obýváku pryč.\n</li><li>\n<strong>3D procházka:</strong> dveře a plátno se ovládají klávesou E, na dotykové obrazovce tlačítkem.\n</li></ul>\n<h3>Úpravy 31. 12. 2026</h3>\n<ul><li>\n<strong>Kávový bar</strong> je na druhé straně krbu, na zdi s koupelnou 2.09. Dřez je u konce blíž ke krbu, přímo proti koupelně, takže voda a odpad jsou hned za zdí. Na původním místě vpravo od krbu je fíkus (o Vánocích stromek) a konzole s lampou, která stála v chodbě.\n</li><li>\n<strong>Podlaha zadního traktu</strong> (2.06 až 2.13) je o 0,32 m níž než obývák. V průchodu z chodby 2.03 a ve dveřích z kuchyně ke schodišti jsou dva stupně po 0,16 m, zapuštěné do tloušťky zdi. Okna do dvora klesla s podlahou. Schodiště z 1.NP má 16 stupňů po 169 mm.\n</li><li>\n<strong>Strop nad obývákem a lofty</strong> jde rovně až k podélné zdi. Dřív se lámal asi 0,4 m před ní, to byla chyba návrhu. Madla na loftech jsou vodorovná a sklo pod nimi končí u šikminy.\n</li><li>\n<strong>Prádelna se šatnou 2.08:</strong> na západní stěně police až do stropu (šířka 2,67 m, hloubka 0,37 m). Na východní stěně pracovní deska 1,70 m, pod ní sušička, pračka a dva výsuvné koše na prádlo, nad ní police se světlem a dvě řady skříněk do stropu. U dveří šatní skříň 1,22 m hluboká 0,60 m: věšení na ramínka ve dvou řadách nad sebou (šířka 0,78 m), vedle police 0,44 m a nahoře dvířka do stropu.\n</li><li>\n<strong>Křeslo v pracovně</strong> stojí zády do rohu a je otočené do místnosti.\n</li></ul>\n<h3>Průchody (kontrola 31. 12. 2026)</h3>\n<ul><li>\nDo všech místností se projde, nejužší místa jsou dveře. Nejmenší průchod je 0,57 m ve dveřích do koupelny 2, které jsou ve studii široké 0,70 m.\n</li><li>\nMezi pohovkou a konferenčním stolkem je asi 0,3 m, stolek se dá odsunout.\n</li><li>\nSeverní konec loftu 3.02 je pod šikminou nízký a vejde se tam jen regál.\n</li></ul>\n<h3>Co je potřeba ověřit</h3>\n<ul><li>\nDveře z kuchyně ke schodišti se podle studie otevírají nad stupně dolů. Při prováděcím projektu zvážit otočení křídla nebo posuvné dveře.\n</li><li>\nStatiku: zvednutí střechy zadního traktu, vybourání stropu nad obývákem a otvory v nosných zdech.\n</li><li>\nVýšky zadní stěny a návaznost střechy na sousední objekt.\n</li></ul>",
    "rendery": {
     "ulice": "img/V12/ulice.webp",
     "dvur": "img/V12/dvur.webp",
@@ -9224,8 +9230,8 @@ window.WEB = {
        "n": "Pokoj",
        "st": "NP2",
        "a": 15.48,
-       "h": 2.74,
-       "z": 3.03
+       "h": 2.73,
+       "z": 2.71
       },
       {
        "c": "2.07",
@@ -9233,47 +9239,47 @@ window.WEB = {
        "st": "NP2",
        "a": 2.65,
        "h": 3.06,
-       "z": 3.03
+       "z": 2.71
       },
       {
        "c": "2.08",
        "n": "Prádelna",
        "st": "NP2",
        "a": 6.6,
-       "h": 2.7,
-       "z": 3.03
+       "h": 2.69,
+       "z": 2.71
       },
       {
        "c": "2.09",
        "n": "Koupelna",
        "st": "NP2",
        "a": 9.26,
-       "h": 2.66,
-       "z": 3.03
+       "h": 2.65,
+       "z": 2.71
       },
       {
        "c": "2.10",
        "n": "Technická místnost",
        "st": "NP2",
        "a": 5.72,
-       "h": 2.62,
-       "z": 3.03
+       "h": 2.61,
+       "z": 2.71
       },
       {
        "c": "2.11",
        "n": "Koupelna 2",
        "st": "NP2",
        "a": 5.25,
-       "h": 2.59,
-       "z": 3.03
+       "h": 2.58,
+       "z": 2.71
       },
       {
        "c": "2.12",
        "n": "Spíž",
        "st": "NP2",
        "a": 6.37,
-       "h": 2.99,
-       "z": 3.03
+       "h": 2.98,
+       "z": 2.71
       },
       {
        "c": "2.13",
@@ -9281,7 +9287,7 @@ window.WEB = {
        "st": "NP2",
        "a": 5.52,
        "h": 2.85,
-       "z": 3.03
+       "z": 2.71
       },
       {
        "c": "N.01",
@@ -9339,11 +9345,11 @@ window.WEB = {
    "nazev": "Varianta 12 – Vánoce",
    "kratky": "V12 Vánoce",
    "typ": "studie",
-   "datum": "30. 12. 2026",
-   "shrnuti": "Varianta 12 ve vánočním: stejný dům a vybavení, navíc stromek vedle kávového baru, girlandy a punčochy u krbu, adventní věnec na stole a světýlka na domě.",
+   "datum": "31. 12. 2026",
+   "shrnuti": "Varianta 12 ve vánočním: stejný dům a vybavení, navíc stromek vedle krbu, girlandy a punčochy u krbu, adventní věnec na stole a světýlka na domě.",
    "body": [
     "Dům, dispozice, výkresy a místnosti jsou stejné jako ve Variantě 12.",
-    "Vánoční stromek (asi 2,1 m) s ozdobami, světýlky a dárky stojí místo fíkusu vedle kávového baru.",
+    "Vánoční stromek (asi 2,1 m) s ozdobami, světýlky a dárky stojí místo fíkusu vedle krbu.",
     "Na krbové římse je girlanda se svíčkami, pod ní visí dvě punčochy. Girlanda je i na zábradlí loftu.",
     "Na jídelním stole je adventní věnec, v oknech do ulice svítící hvězdy, na vchodových dveřích věnec a pod římsou řetěz světel.",
     "Vizualizace, kde je výzdoba vidět, jsou vykreslené znovu, ostatní jsou převzaté z V12. Procházka je vlastní a na plátně v ní sněží."
@@ -9405,7 +9411,7 @@ window.WEB = {
     }
    ],
    "tzb": [],
-   "prochazka": "prochazka.html?v=V12V&t=1798676123",
+   "prochazka": "prochazka.html?v=V12V&t=1798731374",
    "pohledy": [
     {
      "src": "img/V12V/pohled_1.webp",
@@ -9501,54 +9507,58 @@ window.WEB = {
     },
     {
      "src": "img/V12V/pohled_24.webp",
-     "nazev": "Vizualizace: spíž 2.12"
+     "nazev": "Vizualizace: prádelna se šatnou – pracovní deska, skříňky a šatní skříň"
     },
     {
      "src": "img/V12V/pohled_25.webp",
-     "nazev": "Vizualizace: pokoj v podkroví 3.01"
+     "nazev": "Vizualizace: spíž 2.12"
     },
     {
      "src": "img/V12V/pohled_26.webp",
-     "nazev": "Vizualizace: loft s knihovnou 3.02"
+     "nazev": "Vizualizace: pokoj v podkroví 3.01"
     },
     {
      "src": "img/V12V/pohled_27.webp",
-     "nazev": "Vizualizace: z loftu do obýváku"
+     "nazev": "Vizualizace: loft s knihovnou 3.02"
     },
     {
      "src": "img/V12V/pohled_28.webp",
-     "nazev": "Vizualizace: loft nad kuchyní 3.03"
+     "nazev": "Vizualizace: z loftu do obýváku"
     },
     {
      "src": "img/V12V/pohled_29.webp",
-     "nazev": "Vizualizace: schodiště, výstup v 2.NP"
+     "nazev": "Vizualizace: loft nad kuchyní 3.03"
     },
     {
      "src": "img/V12V/pohled_30.webp",
-     "nazev": "Vizualizace: schodiště v přízemí"
+     "nazev": "Vizualizace: schodiště, výstup v 2.NP"
     },
     {
      "src": "img/V12V/pohled_31.webp",
-     "nazev": "Vizualizace: skříně pod schody"
+     "nazev": "Vizualizace: schodiště v přízemí"
     },
     {
      "src": "img/V12V/pohled_32.webp",
-     "nazev": "Vizualizace: vstupní hala se skříněmi, lavicí a věšákem"
+     "nazev": "Vizualizace: skříně pod schody"
     },
     {
      "src": "img/V12V/pohled_33.webp",
-     "nazev": "Vizualizace: z ulice"
+     "nazev": "Vizualizace: vstupní hala se skříněmi, lavicí a věšákem"
     },
     {
      "src": "img/V12V/pohled_34.webp",
-     "nazev": "Vizualizace: ze dvora"
+     "nazev": "Vizualizace: z ulice"
     },
     {
      "src": "img/V12V/pohled_35.webp",
-     "nazev": "Vizualizace: nadhled ze dvora"
+     "nazev": "Vizualizace: ze dvora"
     },
     {
      "src": "img/V12V/pohled_36.webp",
+     "nazev": "Vizualizace: nadhled ze dvora"
+    },
+    {
+     "src": "img/V12V/pohled_37.webp",
      "nazev": "Vizualizace: posezení na dvoře"
     }
    ],
@@ -9694,8 +9704,8 @@ window.WEB = {
      "n": "Pokoj",
      "st": "NP2",
      "a": 15.48,
-     "h": 2.74,
-     "z": 3.03
+     "h": 2.73,
+     "z": 2.71
     },
     {
      "c": "2.07",
@@ -9703,47 +9713,47 @@ window.WEB = {
      "st": "NP2",
      "a": 2.65,
      "h": 3.06,
-     "z": 3.03
+     "z": 2.71
     },
     {
      "c": "2.08",
      "n": "Prádelna",
      "st": "NP2",
      "a": 6.6,
-     "h": 2.7,
-     "z": 3.03
+     "h": 2.69,
+     "z": 2.71
     },
     {
      "c": "2.09",
      "n": "Koupelna",
      "st": "NP2",
      "a": 9.26,
-     "h": 2.66,
-     "z": 3.03
+     "h": 2.65,
+     "z": 2.71
     },
     {
      "c": "2.10",
      "n": "Technická místnost",
      "st": "NP2",
      "a": 5.72,
-     "h": 2.62,
-     "z": 3.03
+     "h": 2.61,
+     "z": 2.71
     },
     {
      "c": "2.11",
      "n": "Koupelna 2",
      "st": "NP2",
      "a": 5.25,
-     "h": 2.59,
-     "z": 3.03
+     "h": 2.58,
+     "z": 2.71
     },
     {
      "c": "2.12",
      "n": "Spíž",
      "st": "NP2",
      "a": 6.37,
-     "h": 2.99,
-     "z": 3.03
+     "h": 2.98,
+     "z": 2.71
     },
     {
      "c": "2.13",
@@ -9751,7 +9761,7 @@ window.WEB = {
      "st": "NP2",
      "a": 5.52,
      "h": 2.85,
-     "z": 3.03
+     "z": 2.71
     },
     {
      "c": "N.01",
@@ -9787,7 +9797,7 @@ window.WEB = {
      "z": 5.75
     }
    ],
-   "poznamky": "<h2>V12V: Varianta 12 – Vánoce</h2>\n<p>Stejný dům jako Varianta 12, liší se jen výzdobou. Výkresy, místnosti a vybavení platí z V12 (poznámky tam).</p>\n<h3>Vánoční výzdoba</h3>\n<ul><li>\n<strong>Vánoční stromek</strong> (asi 2,1 m) stojí místo fíkusu mezi kávovým barem a průchodem ke schodům. Má ozdoby, světýlka, hvězdu na špičce a pod ním jsou dárky. Vedle lednice zůstává průchod 0,79 m.\n</li><li>\n<strong>Krb:</strong> na dubové římse je girlanda se světýlky a svíčky, po stranách topeniště visí dvě punčochy. Jsou blízko ohně, ve skutečnosti by při topení musely viset jinde.\n</li><li>\n<strong>Girlanda</strong> je i na zábradlí loftu nad obývákem.\n</li><li>\n<strong>Jídelna a kuchyně:</strong> adventní věnec na stole, cukroví na ostrůvku.\n</li><li>\n<strong>Okna a vstup:</strong> svítící hvězdy v oknech 2.NP do ulice, věnec na vchodových dveřích a řetěz světel pod římsou.\n</li></ul>\n<h3>Vizualizace a procházka</h3>\n<ul><li>\nZnovu jsou vykreslené pohledy, kde je výzdoba vidět. Ostatní vizualizace jsou převzaté z V12.\n</li><li>\nProcházka V12V je samostatná a na plátně v ní sněží. Dveře a plátno se ovládají klávesou E.\n</li></ul>",
+   "poznamky": "<h2>V12V: Varianta 12 – Vánoce</h2>\n<p>Stejný dům jako Varianta 12, liší se jen výzdobou. Výkresy, místnosti a vybavení platí z V12 (poznámky tam).</p>\n<h3>Vánoční výzdoba</h3>\n<ul><li>\n<strong>Vánoční stromek</strong> (asi 2,1 m) stojí místo fíkusu vpravo od krbu. Má ozdoby, světýlka, hvězdu na špičce a pod ním jsou dárky.\n</li><li>\n<strong>Krb:</strong> na dubové římse je girlanda se světýlky a svíčky, po stranách topeniště visí dvě punčochy. Jsou blízko ohně, ve skutečnosti by při topení musely viset jinde.\n</li><li>\n<strong>Girlanda</strong> je i na zábradlí loftu nad obývákem.\n</li><li>\n<strong>Jídelna a kuchyně:</strong> adventní věnec na stole, cukroví na ostrůvku.\n</li><li>\n<strong>Okna a vstup:</strong> svítící hvězdy v oknech 2.NP do ulice, věnec na vchodových dveřích a řetěz světel pod římsou.\n</li></ul>\n<h3>Vizualizace a procházka</h3>\n<ul><li>\nZnovu jsou vykreslené pohledy, kde je výzdoba vidět. Ostatní vizualizace jsou převzaté z V12.\n</li><li>\nProcházka V12V je samostatná a na plátně v ní sněží. Dveře a plátno se ovládají klávesou E.\n</li></ul>",
    "rendery": {
     "ulice": "img/V12/ulice.webp",
     "dvur": "img/V12/dvur.webp",
@@ -9977,8 +9987,8 @@ window.WEB = {
        "n": "Pokoj",
        "st": "NP2",
        "a": 15.48,
-       "h": 2.74,
-       "z": 3.03
+       "h": 2.73,
+       "z": 2.71
       },
       {
        "c": "2.07",
@@ -9986,47 +9996,47 @@ window.WEB = {
        "st": "NP2",
        "a": 2.65,
        "h": 3.06,
-       "z": 3.03
+       "z": 2.71
       },
       {
        "c": "2.08",
        "n": "Prádelna",
        "st": "NP2",
        "a": 6.6,
-       "h": 2.7,
-       "z": 3.03
+       "h": 2.69,
+       "z": 2.71
       },
       {
        "c": "2.09",
        "n": "Koupelna",
        "st": "NP2",
        "a": 9.26,
-       "h": 2.66,
-       "z": 3.03
+       "h": 2.65,
+       "z": 2.71
       },
       {
        "c": "2.10",
        "n": "Technická místnost",
        "st": "NP2",
        "a": 5.72,
-       "h": 2.62,
-       "z": 3.03
+       "h": 2.61,
+       "z": 2.71
       },
       {
        "c": "2.11",
        "n": "Koupelna 2",
        "st": "NP2",
        "a": 5.25,
-       "h": 2.59,
-       "z": 3.03
+       "h": 2.58,
+       "z": 2.71
       },
       {
        "c": "2.12",
        "n": "Spíž",
        "st": "NP2",
        "a": 6.37,
-       "h": 2.99,
-       "z": 3.03
+       "h": 2.98,
+       "z": 2.71
       },
       {
        "c": "2.13",
@@ -10034,7 +10044,7 @@ window.WEB = {
        "st": "NP2",
        "a": 5.52,
        "h": 2.85,
-       "z": 3.03
+       "z": 2.71
       },
       {
        "c": "N.01",
