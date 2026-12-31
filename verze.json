@@ -1421,17 +1421,20 @@
       "nazev": "Varianta 12 – studie 261223",
       "kratky": "V12",
       "typ": "studie",
-      "datum": "26. 12. 2026",
+      "datum": "30. 12. 2026",
       "shrnuti": "Stěny, příčky, okna a dveře přesně podle studie z 23. 12. 2026, načtené přímo z PDF. Celé patro je v jedné výšce, zadní trakt má zvednutou střechu a dům je kompletně zabydlený.",
       "body": [
         "Stěny v modelu sedí se studií do 1,5 cm a plochy místností odpovídají popiskům ve studii.",
-        "Obývák (23,7 m²) a kuchyně s jídelnou (30,7 m²) jsou jeden prostor otevřený do krovu, s krbem ve zdi a promítací stěnou.",
-        "V kuchyni je velká klasická kombinovaná lednice 0,70 × 2,03 m (ne americká), vysoké skříně s troubou, linka podél štítu a ostrůvek.",
+        "Obývák (23,7 m²) a kuchyně s jídelnou (30,7 m²) jsou jeden prostor otevřený do krovu. Vedle krbu je kávový bar: klasický pákový kávovar, mlýnek, výbava na V60 a zásoba kávy.",
+        "V kuchyni je velká klasická kombinovaná lednice 0,70 × 2,03 m (ne americká), vysoké skříně s troubou, linka podél štítu a ostrůvek. Záda lednice a skříní kryje jednotná dubová deska.",
+        "Plátno v obýváku se stahuje shora a je širší než stěna, obraz má 3,64 × 2,05 m. V pracovně visí Poslední večeře 2,80 × 1,46 m.",
+        "Skříně jsou hned ve vstupní hale (s lavicí a věšákem) a v celém prostoru pod schody.",
         "Do ulice jsou pokoj 2.01 (12,9 m²) a pracovna 2.02 (8,6 m²), do dvora pokoj 2.06 (15,5 m²).",
         "Zadní trakt: prádelna, koupelna s vanou, technická místnost, druhá koupelna a spíž.",
         "Točité schody vedou na loft s knihovnou a do pokoje v podkroví (16,7 m²), žebřík na loft nad kuchyní.",
         "Dveře jsou ve všech otvorech podle studie i se směrem otevírání.",
-        "Výšky a střešní okna ve studii nejsou, jsou doplněné z předchozích variant. Pokoj nad garáží nemá ve studii dveře, zůstal beze změny."
+        "Výšky a střešní okna ve studii nejsou, jsou doplněné z předchozích variant. Pokoj nad garáží nemá ve studii dveře, zůstal beze změny.",
+        "V 3D procházce se klávesou E otevírají a zavírají dveře a stahuje plátno."
       ],
       "vykresy": "bim/varianty/V12/vykresy",
       "mistnosti": "analysis/mistnosti_V12.json",
@@ -1439,7 +1442,19 @@
       "pohledy": [
         [
           "bim/varianty/V12/V12_vizualizace_obyvak_krb.png",
-          "Vizualizace: obývák s krbem ve zdi, pohovka a promítací stěna"
+          "Vizualizace: obývák s krbem a kávovým barem"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_krb_a_kavovy_bar.png",
+          "Vizualizace: krb a kávový bar"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_kavovy_bar.png",
+          "Vizualizace: kávový bar vedle krbu"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_kavovy_bar_detail.png",
+          "Vizualizace: klasický pákový kávovar, mlýnek a V60"
         ],
         [
           "bim/varianty/V12/V12_vizualizace_obyvak_do_krovu.png",
@@ -1450,8 +1465,16 @@
           "Vizualizace: od točitých schodů přes obývák ke kuchyni"
         ],
         [
-          "bim/varianty/V12/V12_vizualizace_obyvak_projekce.png",
-          "Vizualizace: promítací stěna"
+          "bim/varianty/V12/V12_vizualizace_prichod_do_kuchyne.png",
+          "Vizualizace: příchod ze schodů, záda lednice a skříní kryje dubová deska"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_obyvak_platno_dole.png",
+          "Vizualizace: stažené plátno, širší než stěna"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_obyvak_platno_nahore.png",
+          "Vizualizace: plátno vytažené v krytu pod loftem"
         ],
         [
           "bim/varianty/V12/V12_vizualizace_kuchyne.png",
@@ -1484,6 +1507,10 @@
         [
           "bim/varianty/V12/V12_vizualizace_pokoj_2_01.png",
           "Vizualizace: pokoj 2.01"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_posledni_vecere.png",
+          "Vizualizace: Poslední večeře v pracovně (2,80 × 1,46 m)"
         ],
         [
           "bim/varianty/V12/V12_vizualizace_pracovna_2_02.png",
@@ -1534,11 +1561,183 @@
           "Vizualizace: schodiště v přízemí"
         ],
         [
+          "bim/varianty/V12/V12_vizualizace_skrine_pod_schody.png",
+          "Vizualizace: skříně pod schody"
+        ],
+        [
           "bim/varianty/V12/V12_vizualizace_zadveri.png",
-          "Vizualizace: zádveří v přízemí"
+          "Vizualizace: vstupní hala se skříněmi, lavicí a věšákem"
         ],
         [
           "bim/varianty/V12/V12_vizualizace_ulice.png",
+          "Vizualizace: z ulice"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_dvur.png",
+          "Vizualizace: ze dvora"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_dvur_nadhled.png",
+          "Vizualizace: nadhled ze dvora"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_dvur_posezeni.png",
+          "Vizualizace: posezení na dvoře"
+        ]
+      ],
+      "blend": "blender/Prasklice_V12_rekonstrukce.blend",
+      "kolekce": "V12_Rekonstrukce",
+      "kolekce_navic": []
+    },
+    {
+      "id": "V12V",
+      "nazev": "Varianta 12 – Vánoce",
+      "kratky": "V12 Vánoce",
+      "typ": "studie",
+      "datum": "30. 12. 2026",
+      "zaklad": "V12",
+      "shrnuti": "Varianta 12 ve vánočním: stejný dům a vybavení, navíc stromek vedle kávového baru, girlandy a punčochy u krbu, adventní věnec na stole a světýlka na domě.",
+      "body": [
+        "Dům, dispozice, výkresy a místnosti jsou stejné jako ve Variantě 12.",
+        "Vánoční stromek (asi 2,1 m) s ozdobami, světýlky a dárky stojí místo fíkusu vedle kávového baru.",
+        "Na krbové římse je girlanda se svíčkami, pod ní visí dvě punčochy. Girlanda je i na zábradlí loftu.",
+        "Na jídelním stole je adventní věnec, v oknech do ulice svítící hvězdy, na vchodových dveřích věnec a pod římsou řetěz světel.",
+        "Vizualizace, kde je výzdoba vidět, jsou vykreslené znovu, ostatní jsou převzaté z V12. Procházka je vlastní a na plátně v ní sněží."
+      ],
+      "vykresy": "bim/varianty/V12/vykresy",
+      "mistnosti": "analysis/mistnosti_V12.json",
+      "poznamky": "bim/varianty/V12V/V12V_poznamky.md",
+      "pohledy": [
+        [
+          "bim/varianty/V12V/V12V_vizualizace_obyvak_krb.png",
+          "Vizualizace: obývák s krbem a kávovým barem"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_vanocni_stromek.png",
+          "Vizualizace: vánoční stromek, krb a kávový bar"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_kavovy_bar.png",
+          "Vizualizace: kávový bar vedle krbu"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_kavovy_bar_detail.png",
+          "Vizualizace: klasický pákový kávovar, mlýnek a V60"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_obyvak_do_krovu.png",
+          "Vizualizace: obývák otevřený do krovu"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_od_schodu_pres_obyvak.png",
+          "Vizualizace: od točitých schodů přes obývák ke kuchyni"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_prichod_do_kuchyne.png",
+          "Vizualizace: příchod ze schodů, záda lednice a skříní kryje dubová deska"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_obyvak_platno_dole.png",
+          "Vizualizace: stažené plátno, širší než stěna"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_obyvak_platno_nahore.png",
+          "Vizualizace: plátno vytažené v krytu pod loftem"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_kuchyne.png",
+          "Vizualizace: kuchyně s ostrůvkem"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_kuchyne_lednice.png",
+          "Vizualizace: velká klasická lednice a vysoké skříně"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_kuchyne_linka.png",
+          "Vizualizace: kuchyňská linka podél štítu"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_jidelna.png",
+          "Vizualizace: jídelní stůl u oken"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_zebrik_na_loft.png",
+          "Vizualizace: žebřík na loft nad kuchyní"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_tocite_schody.png",
+          "Vizualizace: točité schody na loft"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_chodba.png",
+          "Vizualizace: chodba 2.03"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_pokoj_2_01.png",
+          "Vizualizace: pokoj 2.01"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_posledni_vecere.png",
+          "Vizualizace: Poslední večeře v pracovně (2,80 × 1,46 m)"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_pracovna_2_02.png",
+          "Vizualizace: pracovna 2.02"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_pokoj_2_06.png",
+          "Vizualizace: pokoj 2.06 do dvora"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_koupelna_2_09.png",
+          "Vizualizace: koupelna 2.09"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_koupelna_2_11.png",
+          "Vizualizace: koupelna 2.11"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_pradelna_2_08.png",
+          "Vizualizace: prádelna 2.08"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_spiz_2_12.png",
+          "Vizualizace: spíž 2.12"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_podkrovi_pokoj.png",
+          "Vizualizace: pokoj v podkroví 3.01"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_loft_knihovna.png",
+          "Vizualizace: loft s knihovnou 3.02"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_z_loftu_do_obyvaku.png",
+          "Vizualizace: z loftu do obýváku"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_loft_nad_kuchyni.png",
+          "Vizualizace: loft nad kuchyní 3.03"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_schodiste_nahore.png",
+          "Vizualizace: schodiště, výstup v 2.NP"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_schodiste_dole.png",
+          "Vizualizace: schodiště v přízemí"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_skrine_pod_schody.png",
+          "Vizualizace: skříně pod schody"
+        ],
+        [
+          "bim/varianty/V12/V12_vizualizace_zadveri.png",
+          "Vizualizace: vstupní hala se skříněmi, lavicí a věšákem"
+        ],
+        [
+          "bim/varianty/V12V/V12V_vizualizace_ulice.png",
           "Vizualizace: z ulice"
         ],
         [

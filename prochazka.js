@@ -4,8 +4,8 @@
   "use strict";
   const $ = s => document.querySelector(s);
   const _VQ = (/[?&]v=(V\d+V?)\b/.exec(location.search) || [])[1];
-  const VID = _VQ === "V10" ? "V10" : _VQ === "V11V" ? "V11V" : _VQ === "V12" ? "V12" : "V11";   // V11V = vánoční varianta V11 (stejný dům, jiná výzdoba)
-  const VK = VID === "V10" || VID === "V12" ? VID : "V11";
+  const VID = _VQ === "V10" ? "V10" : _VQ === "V11V" ? "V11V" : _VQ === "V12" ? "V12" : _VQ === "V12V" ? "V12V" : "V11";   // V11V, V12V = vánoční varianty (stejný dům, jiná výzdoba)
+  const VK = VID === "V12V" ? "V12" : VID === "V10" || VID === "V12" ? VID : "V11", VAN = VID.endsWith("V");
   const TOUCH = matchMedia("(pointer: coarse)").matches;
   if (TOUCH) document.body.classList.add("touch");
   $("#back").href = `index.html#v/${VID}`;
@@ -13,6 +13,7 @@
     ? [["Levá půlka obrazovky", "tažením chodíte"], ["Pravá půlka obrazovky", "tažením se rozhlížíte"]]
     : [["W A S D / šipky", "chůze (šipky vlevo a vpravo otáčejí)"], ["Myš", "rozhlížení"], ["Shift", "rychlejší chůze"], ["C", "skrčit se (pod šikminou)"],
        ["+ / −", "světlejší / tmavší obraz"], ["M nebo Esc", "menu a skok do jiné místnosti"]])
+    .concat(VK !== "V12" ? [] : [[TOUCH ? "Tlačítko dole" : "E", "zavřít a otevřít dveře, stáhnout a vytáhnout plátno v obýváku (stačí na ně koukat)"]])
     .concat([["Schody a žebřík", "stačí jít proti nim; na žebříku W nahoru, S dolů"]])
     .map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join("");
 
@@ -49,7 +50,7 @@
     VIZ_kytara: { t: 0, c: [.72, .50, .26], g: .6 }, VIZ_robot: { t: 0, c: [.55, .06, .05], g: .8 }, VIZ_kraft: { t: 12, c: [.55, .42, .28] },
     VIZ_kava_zrna: { t: 0, c: [.12, .06, .03], g: .3 }, VIZ_jehlici: { t: 0, c: [.03, .11, .05] }, VIZ_ozdoba_cervena: { t: 0, c: [.55, .04, .04], g: 1 },
     VIZ_ozdoba_zlata: { t: 11, c: [.80, .60, .25] }, VIZ_svetylko: { t: 7, c: [7, 5, 3] }, VIZ_kolo_zelene: { t: 0, c: [.10, .28, .20], g: .6 },
-    VIZ_kolo_bile: { t: 0, c: [.80, .80, .78], g: .5 }, VIZ_hraci_deka: { t: 12, c: [.78, .66, .52] }, VIZ_posledni_vecere: { t: 15 },
+    VIZ_kolo_bile: { t: 0, c: [.80, .80, .78], g: .5 }, VIZ_hraci_deka: { t: 12, c: [.78, .66, .52] }, VIZ_posledni_vecere: { t: 15 }, VIZ_platno_obraz: { t: 16 }, VIZ_puncocha_0: { t: 12, c: [.50, .05, .05] }, VIZ_puncocha_1: { t: 12, c: [.10, .25, .14] },
   });
   [[.62, .28, .16], [.78, .58, .25], [.36, .45, .35], [.14, .20, .34], [.88, .84, .75], [.70, .45, .45], [.12, .12, .13], [.45, .62, .75], [.48, .46, .20], [.50, .20, .12]]
     .forEach((c, i) => MAT["VIZ_umeni_" + i] = { t: 0, c });
@@ -65,11 +66,11 @@
   // ---------------------------------------------------------------- shadery
   const VS = `#version 300 es
   layout(location=0) in vec3 aP; layout(location=1) in vec3 aN; layout(location=2) in vec2 aU; layout(location=3) in vec3 aC;
-  uniform mat4 uVP; uniform vec4 uDoor; // x,y závěsu, sin, cos
+  uniform mat4 uVP; uniform vec4 uDoor; uniform float uZd; // x,y závěsu, sin, cos; zdvih plátna
   out vec3 vP, vN, vC; out vec2 vU; out vec3 vL;
   void main(){ vec3 p=aP, n=normalize(aN); vL=aP;
     if(uDoor.w<2.){ vec2 d=p.xy-uDoor.xy; mat2 r=mat2(uDoor.w,uDoor.z,-uDoor.z,uDoor.w); p.xy=uDoor.xy+r*d; n.xy=r*n.xy; }
-    vP=p; vN=n; vU=aU; vC=aC; gl_Position=uVP*vec4(p,1.); }`;
+    p.z+=uZd; vP=p; vN=n; vU=aU; vC=aC; gl_Position=uVP*vec4(p,1.); }`;
   const COMMON = `
   vec3 agx(vec3 v){
     const mat3 A=mat3(.842479062253094,.0423282422610123,.0423756549057051,.0784335999999992,.878468636469772,.0784336,.0792237451477643,.0791661274605434,.879142973793104);
@@ -83,7 +84,7 @@
   const FS = `#version 300 es
   precision highp float; precision highp int;
   in vec3 vP, vN, vC, vL; in vec2 vU; out vec4 o;
-  uniform sampler2D uLM, uPic; uniform int uT, uLight, uAxis; uniform vec3 uC, uC2, uEye, uZem; uniform float uG, uExp, uTime, uR, uGam;
+  uniform sampler2D uLM, uPic; uniform int uT, uLight, uAxis; uniform vec3 uC, uC2, uEye, uZem; uniform float uG, uExp, uTime, uR, uGam, uZt, uProm; uniform vec4 uPR; uniform int uSnih;
   ${COMMON}
   float h1(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
   float h3(vec3 p){ p=fract(p*.3183099+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
@@ -100,7 +101,19 @@
     vec3 c=mix(a,b,v)*mix(1.,mix(.78,1.10,smoothstep(.3,.7,n)),grain*fade);
     float ln=(1.-smoothstep(gap,gap+px*1.2,d))*clamp(gap*2./px,.0,1.);
     return mix(c,g,ln); }
+  vec3 promitani(vec2 q){ // q 0–1 zleva dole: hory za soumraku, plynou mraky, o Vánocích sněží
+    float u=q.x*1.7778, v=q.y; vec3 c=mix(vec3(1.,.52,.22),vec3(.10,.16,.40),pow(clamp((v-.30)/.62,0.,1.),.8));
+    float d=length(vec2(u-1.18,v-.50)); c+=exp(-d*d*14.)*vec3(.8,.45,.15); c=mix(c,vec3(1.,.93,.75),1.-smoothstep(.053,.057,d));
+    float m=fbm(vec3(u*2.2-uTime*.03,v*9.,uTime*.02)); c=mix(c,vec3(1.,.72,.55),smoothstep(.5,.8,m)*.45*smoothstep(.45,.7,v));
+    for(int i=0;i<4;i++){ float k=float(i), h=i==0?.52:i==1?.40:i==2?.27:.13, a=i==0?.10:i==1?.09:i==2?.07:.05, x=u*(1.7+.9*k)+k*2.7;
+      vec3 w=i==0?vec3(.42,.30,.42):i==1?vec3(.24,.20,.34):i==2?vec3(.11,.12,.22):vec3(.035,.05,.09); if(uSnih==1) w=mix(w,vec3(.55,.60,.75),.45-.08*k);
+      float r=h+a*(abs(sin(x*1.9))*.9-.5+.35*sin(x*4.3+1.)+.14*sin(x*11.)+.05*sin(x*29.)), e=fwidth(v)+.0005;
+      c=mix(c,w*(.75+.45*clamp(v/h,0.,1.)),1.-smoothstep(r-e,r+e,v)); }
+    if(uSnih==1) for(int i=0;i<3;i++){ float k=float(i), g=14.+9.*k; vec2 s=vec2(u+.02*sin(uTime*.7+v*6.+k),v+uTime*(.10-.02*k))*g, f=fract(s)-.5, b=floor(s);
+      vec2 o2=vec2(h1(b+k*7.),h1(b+k*7.+3.7))*.7-.35; c=mix(c,vec3(1.),.85*(1.-smoothstep(.05,.10,length(f-o2)))*step(.45,h1(b+.37))); }
+    return c; }
   void main(){
+    if(vP.z>uZt) discard;
     vec3 n=normalize(vN), V=normalize(uEye-vP); bool back=dot(n,V)<0.; vec3 nf=back?-n:n;
     vec3 L;
     if(uLight==1) L=pow(texture(uLM,vU).rgb,vec3(uGam))*uR;
@@ -126,7 +139,9 @@
     else if(uT==13){ c=planks(vP.xy,vec3(.40,.37,.33),vec3(.50,.47,.42),vec3(.22,.21,.19),.40,.60,.004,.3); }
     else if(uT==14){ vec2 f=fract(vP.xy/.60); float d=min(min(f.x,1.-f.x),min(f.y,1.-f.y))*.60, px=max(fwidth(vP.x),fwidth(vP.y))+1e-5;
       c=mix(mix(vec3(.40,.39,.36),vec3(.54,.52,.48),fbm(vP*3.)),vec3(.30,.29,.27),(1.-smoothstep(.0025,.0025+px,d))*clamp(.006/px,0.,1.)); }
-    else if(uT==15){ vec2 q=clamp(vec2((3.20-vP.y)/2.5,(vP.z-3.95)/1.5),0.,1.); c=pow(texture(uPic,q).rgb,vec3(2.2)); }  // Poslední večeře, 2,5 × 1,5 m na x 9,87
+    else if(uT==15){ vec2 q=clamp(vec2((vP.y-uPR.x)*uPR.y,(vP.z-uPR.z)*uPR.w),0.,1.); c=pow(texture(uPic,q).rgb,vec3(2.2)); }  // Poslední večeře
+    else if(uT==16){ if(back) c=vec3(.05); else { vec2 q=clamp(vec2((vL.y-.60)/3.644,(vL.z-3.45)/2.05),0.,1.);                // plátno: bílá látka, po stažení se promítá
+      vec3 b=promitani(q); o=vec4(mix(agx(vec3(.40,.37,.33)*uExp),pow(clamp(b,0.,1.),vec3(1./2.2))*.97,uProm),1.); return; } }
     else c*=.985+.03*ns(vP*30.);
     if(uG>0. && (uT!=1||n.z>.5)) add=L*uG*(.02+.35*fre);
     o=vec4(agx((c*L+add)*uExp),al); }`;
@@ -160,13 +175,15 @@
     ["1.04", "Vstup v přízemí", 18.6, 1.2, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr u dveří", 16.6, 17.0, -0.06, 17.2, 12.0], ["", "Posezení na dvoře", 17.4, 15.0, -0.06, 15.4, 13.6],
   ],
     V12: [
-    ["2.05", "Obývák", 14.7, 5.0, Z2, 11.2, 2.0], ["2.05", "Kuchyně a jídelna", 14.5, 3.95, Z2, 19.3, 2.9], ["2.04", "U krbu", 14.4, 4.6, Z2, 12.2, 6.2], ["2.05", "Velká lednice", 18.3, 1.9, Z2, 17.4, 4.4],
+    ["2.05", VAN ? "Obývák ve vánočním" : "Obývák", 14.9, 4.75, Z2, 11.6, 3.6], ["2.04", "Plátno (stáhnout klávesou E)", 13.7, 4.5, Z2, 10.6, 2.6], ["2.04", "Kávový bar u krbu", 13.9, 4.55, Z2, 14.4, 6.2],
+    ["2.04", VAN ? "U krbu a stromečku" : "U krbu", 12.9, 4.4, Z2, VAN ? 13.9 : 12.6, 6.2], ["2.02", "Pracovna s Poslední večeří", 10.0, 2.0, Z2, 7.5, 1.98],
+    ["2.05", "Kuchyně a jídelna", 14.8, 3.95, Z2, 19.3, 2.9], ["2.05", "Velká lednice", 18.3, 1.9, Z2, 17.4, 4.4], ["2.13", "Příchod do kuchyně", 17.5, 7.5, Z2, 17.4, 4.7],
     ["2.05", "Kuchyňská linka", 17.9, 3.4, Z2, 19.7, 1.8], ["2.05", "Žebřík na loft", 17.6, 5.6, Z2, 19.4, 4.7], ["2.04", "Točité schody", 11.6, 5.2, Z2, 8.9, 4.3], ["2.04", "Chodba", 11.0, 5.6, Z2, 5.0, 5.6],
-    ["2.01", "Pokoj 2.01", 6.4, 1.4, Z2, 5.3, 4.4], ["2.02", "Pracovna", 9.9, 3.0, Z2, 8.3, 0.7], ["2.06", "Pokoj do dvora", 7.5, 7.3, Z2, 4.9, 9.6], ["2.08", "Prádelna", 9.5, 8.3, Z2, 9.6, 11.0],
+    ["2.01", "Pokoj 2.01", 6.4, 1.4, Z2, 5.3, 4.4], ["2.06", "Pokoj do dvora", 7.5, 7.3, Z2, 4.9, 9.6], ["2.08", "Prádelna", 9.5, 8.3, Z2, 9.6, 11.0],
     ["2.09", "Koupelna", 11.5, 7.5, Z2, 12.2, 10.4], ["2.12", "Spíž", 16.3, 7.6, Z2, 13.6, 7.6], ["2.10", "Technická místnost", 14.4, 9.3, Z2, 14.2, 11.5], ["2.11", "Koupelna 2", 16.2, 9.4, Z2, 15.5, 11.4],
     ["2.13", "Nad schodištěm", 17.3, 9.3, Z2, 18.3, 6.2], ["3.02", "Loft s knihovnou", 9.6, 2.8, ZL, 7.7, 3.0], ["3.02", "Z loftu do obýváku", 10.2, 3.45, ZL, 16.5, 2.7], ["3.01", "Pokoj v podkroví", 7.2, 3.4, ZL, 4.8, 3.6],
-    ["3.03", "Loft nad kuchyní", 17.4, 3.9, ZL, 19.7, 2.9], ["1.10", "Schodiště v přízemí", 17.7, 11.2, 0, 19.0, 8.5], ["1.04", "Zádveří", 18.6, 1.4, 0, 18.2, 6.0], ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0],
-    ["", "Dvůr", 19.4, 17.2, -0.06, 15.2, 12.6],
+    ["3.03", "Loft nad kuchyní", 17.4, 3.9, ZL, 19.7, 2.9], ["1.10", "Skříně pod schody", 17.5, 9.3, 0, 18.8, 8.2], ["1.10", "Schodiště v přízemí", 17.7, 11.2, 0, 19.0, 8.5], ["1.04", "Vstupní hala se skříněmi", 18.3, 1.2, 0, 19.4, 3.6],
+    ["", "Ulice před domem", 18.2, -5.0, -0.06, 15.0, 1.0], ["", "Dvůr", 19.4, 17.2, -0.06, 15.2, 12.6],
   ] }[VK];
   const keys = new Set();
   let D = null, gl, dt0 = 0, expo = 1.87, bezi = false, G = null, pohyb = [0, 0], hintT = 0;
@@ -297,7 +314,7 @@
       const tx = P.x - TOC.x, ty = P.y - TOC.y, tr = Math.hypot(tx, ty);
       const naTocitych = tr < .72 && P.z > Z2 + .5 && P.z < ZL - .30;
       if (naTocitych) { const k = Math.min(Math.max(tr, TOC.r0), TOC.r1) / (tr || 1); P.x = TOC.x + tx * k; P.y = TOC.y + ty * k; }
-      else vytlac();
+      else { vytlac(); dvereKolize(); }
       P.x = Math.min(Math.max(P.x, -9.6), 29.6); P.y = Math.min(Math.max(P.y, -11.6), 25.6);
       if (P.x > -.6 && P.x < 4.5 && P.z < .5 && P.y > 4 && P.y < 7.05) P.y = 7.05;      // do sníženého průjezdu se nechodí
       let h = podlaha(P.x, P.y, P.z, .34);
@@ -381,7 +398,7 @@
     picTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, picTex);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([140, 120, 95]));
     if (D.kresleni.some(k => k.m === "VIZ_posledni_vecere")) {        // obraz se dotáhne na pozadí
-      const ob = new Image(); ob.src = "prochazka/posledni_vecere.jpg";
+      const ob = new Image(); ob.src = VK === "V12" ? "prochazka/posledni_vecere_cela.jpg" : "prochazka/posledni_vecere.jpg";
       ob.decode().then(() => { gl.bindTexture(gl.TEXTURE_2D, picTex); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
         gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, gl.RGB, gl.UNSIGNED_BYTE, ob); gl.generateMipmap(gl.TEXTURE_2D);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); }).catch(() => {});
@@ -390,7 +407,9 @@
     for (const k of ["pos", "nor", "uv", "col", "idx", "kol", "lmsrc"]) D[k] = null;
     D.kresleni.forEach(k => k.mat = material(k.m));
     D.kresleni.sort((a, b) => (a.mat.t === 9) - (b.mat.t === 9));
-    D.dvere.forEach(d => d.a = 0);
+    D.dvere.forEach(d => {                                            // V12: vnitřní dveře jsou na začátku otevřené, venkovní zavřené, plátno navinuté
+      if (d.pl) { d.a = d.zd; d.on = false; } else if (d.p) { d.on = !d.v; d.a = d.on ? d.uo : d.uz; } else d.a = 0;
+    });
   }
   const mul = (a, b) => { const o = new Float32Array(16); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { let s = 0; for (let k = 0; k < 4; k++) s += a[k * 4 + j] * b[i * 4 + k]; o[i * 4 + j] = s; } return o; };
   let hlava = P.z + P.eye;
@@ -412,18 +431,60 @@
     const u = pr.u;
     gl.uniformMatrix4fv(u.uVP, false, mul(pj, view)); gl.uniform3fv(u.uEye, E); gl.uniform1f(u.uExp, expo); gl.uniform1f(u.uTime, t % 1000);
     gl.uniform1f(u.uR, D.lm.R); gl.uniform1f(u.uGam, D.lm.G); gl.uniform3fv(u.uZem, D.zem || [.95, .95, .95]);
+    gl.uniform4fv(u.uPR, D.obraz || [3.20, -.4, 3.95, 1 / 1.5]); gl.uniform1i(u.uSnih, VAN ? 1 : 0);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, lmTex); gl.uniform1i(u.uLM, 0);
     gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, picTex); gl.uniform1i(u.uPic, 1); gl.activeTexture(gl.TEXTURE0);
     for (const d of D.kresleni) {
       const m = d.mat;
       if (m.t === 9) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); }
       const dv = d.dv >= 0 ? D.dvere[d.dv] : null;
-      if (dv) gl.uniform4f(u.uDoor, dv.h ? dv.h[0] : dv.bb[0], dv.h ? dv.h[1] : dv.bb[2], Math.sin(dv.a), Math.cos(dv.a)); else gl.uniform4f(u.uDoor, 0, 0, 0, 9);
+      gl.uniform1f(u.uZd, dv && dv.pl ? dv.a : 0); gl.uniform1f(u.uZt, dv && dv.pl ? dv.zt : 99); gl.uniform1f(u.uProm, dv && dv.pl ? Math.max(0, 1 - dv.a * 6) : 0);
+      if (dv && !dv.pl) gl.uniform4f(u.uDoor, dv.h ? dv.h[0] : dv.bb[0], dv.h ? dv.h[1] : dv.bb[2], Math.sin(dv.a), Math.cos(dv.a)); else gl.uniform4f(u.uDoor, 0, 0, 0, 9);
       gl.uniform1i(u.uT, m.t); gl.uniform1i(u.uLight, d.g === "LM" ? 1 : d.g === "VC" || d.g === "DV" ? 2 : 0); gl.uniform1i(u.uAxis, m.a || 0);
       gl.uniform3fv(u.uC, m.w ? m.w[0] : m.c || [.8, .8, .8]); gl.uniform3fv(u.uC2, m.w ? m.w[1] : [0, 0, 0]); gl.uniform1f(u.uG, m.g || 0);
       gl.drawElements(gl.TRIANGLES, d.n, gl.UNSIGNED_INT, d.od * 4);
     }
     gl.depthMask(true); gl.bindVertexArray(null);
+  }
+
+  // ---------------------------------------------------------------- dveře a plátno na E
+  function dvereKolize() {                                            // zavřené křídlo je překážka (otevřené a pohybující se ne)
+    for (const d of D.dvere) {
+      if (!d.p || Math.abs(d.a - d.uz) > .5 || P.z < d.bb[4] - .4 || P.z > d.bb[5] - .5) continue;
+      const c = Math.cos(d.a), s = Math.sin(d.a), ux = d.p[0] * c - d.p[1] * s, uy = d.p[0] * s + d.p[1] * c;
+      const t = Math.min(Math.max((P.x - d.h[0]) * ux + (P.y - d.h[1]) * uy, 0), d.w), dx = P.x - d.h[0] - ux * t, dy = P.y - d.h[1] - uy * t, l = Math.hypot(dx, dy), m = R + .03;
+      if (l < m && l > 1e-4) { P.x += dx / l * (m - l); P.y += dy / l * (m - l); }
+    }
+  }
+  function cilE() {                                                   // na co se člověk dívá: nejbližší dveře do 2,2 m, jinak plátno v obýváku
+    let best = null, bs = 1e9;
+    const F = [Math.cos(P.yaw), Math.sin(P.yaw)];
+    for (const d of D.dvere) {
+      if (d.pl) {
+        if (Math.abs(P.z - Z2) > .3 || P.x < d.bb[0] + .2 || P.x > 17.2) continue;
+        const dx = d.bb[0] - P.x, y = Math.min(Math.max(P.y + F[1] / Math.min(F[0], -1e-3) * dx, d.bb[2] - .5), d.bb[3] + .5), dy = y - P.y, l = Math.hypot(dx, dy);
+        if ((dx * F[0] + dy * F[1]) / l > .97 && bs > 50) { best = d; bs = 50; }
+      } else if (d.p && Math.abs(P.z - d.bb[4]) < .6) {
+        for (const [a, vaha] of [[d.uz, 0], [d.a, .15]]) {             // dveřní otvor i křídlo v současné poloze
+          const c = Math.cos(a), s = Math.sin(a), dx = d.h[0] + (d.p[0] * c - d.p[1] * s) * d.w * .5 - P.x, dy = d.h[1] + (d.p[0] * s + d.p[1] * c) * d.w * .5 - P.y, l = Math.hypot(dx, dy);
+          if (l > 2.2 || (l > .55 && (dx * F[0] + dy * F[1]) / l < .72)) continue;
+          const sk = l * (2 - (dx * F[0] + dy * F[1]) / (l || 1)) + vaha;
+          if (sk < bs) { bs = sk; best = d; }
+        }
+      }
+    }
+    return best;
+  }
+  const popisE = d => d.pl ? (d.on ? "vytáhnout plátno" : "stáhnout plátno") : d.on ? "zavřít dveře" : "otevřít dveře";
+  function akce() {                                                   // dvoukřídlé venkovní dveře se otevřou celé
+    const d = cilE(); if (!d) return;
+    const on = !d.on, k = d.v ? d.n.slice(0, -2) : d.n;
+    for (const e of D.dvere) if (e === d || (d.v && e.v && e.n.slice(0, -2) === k)) e.on = on;
+  }
+  let popisek = "";
+  function hudE() {
+    const d = bezi && VK === "V12" ? cilE() : null, t = d ? (TOUCH ? popisE(d)[0].toUpperCase() + popisE(d).slice(1) : `<b>E</b> ${popisE(d)}`) : "";
+    if (t !== popisek) { popisek = t; const b = $("#akce"); b.innerHTML = t; b.hidden = !t; }
   }
 
   // ---------------------------------------------------------------- smyčka a ovládání
@@ -435,6 +496,11 @@
     const r = (keys.has("ShiftLeft") || keys.has("ShiftRight") ? 3.2 : 1.7) * (P.eye < 1.35 ? .6 : 1);
     krok(dt, f, s, r);
     for (const d of D.dvere) {
+      if (d.pl || d.p) {                                               // plátno a dveře na klávesu E
+        const c = d.pl ? (d.on ? 0 : d.zd) : d.on ? d.uo : d.uz, v = (d.pl ? .75 : 2.6) * dt;
+        d.a = Math.abs(c - d.a) <= v ? c : d.a + Math.sign(c - d.a) * v;
+        continue;
+      }
       const cx = (d.bb[0] + d.bb[1]) / 2, cy = (d.bb[2] + d.bb[3]) / 2, bl = Math.hypot(P.x - cx, P.y - cy) < 1.6 && Math.abs(P.z - d.bb[4]) < 1;
       const c = bl ? (d.s ? d.s * 1.45 : cy > 5 ? -1.45 : 1.45) : 0; d.a += (c - d.a) * Math.min(1, dt * 5);   // otevírají se dovnitř
     }
@@ -443,7 +509,7 @@
     t /= 1000; const dt = Math.min(t - dt0, .05); dt0 = t;
     if (bezi) simuluj(dt);
     if (hintT > 0 && (hintT -= dt) <= 0) $("#hint").classList.remove("on");
-    kresli(t, dt); hud(); requestAnimationFrame(smycka);
+    kresli(t, dt); hud(); hudE(); requestAnimationFrame(smycka);
   }
   function menu(on) {
     $("#menu").hidden = !on; bezi = !on; keys.clear(); pohyb = [0, 0];
@@ -461,6 +527,7 @@
       if (e.ctrlKey || e.altKey || e.metaKey) return;
       if (e.code === "KeyM" || e.code === "Escape") { if (!e.repeat) menu(bezi || e.code === "Escape"); return; }
       if (!bezi) return;
+      if (e.code === "KeyE") { if (!e.repeat) akce(); return; }
       if (e.key === "+" || e.code === "NumpadAdd") { expo = Math.min(expo * 1.15, 8); hint("Světlejší obraz", 1); }
       else if (e.key === "-" || e.code === "NumpadSubtract") { expo = Math.max(expo / 1.15, .4); hint("Tmavší obraz", 1); }
       else { keys.add(e.code); if (/^(Arrow|Space)/.test(e.code)) e.preventDefault(); }
@@ -485,6 +552,7 @@
     });
     const pust = e => { tah = null; const p = pt.get(e.pointerId); if (p && p.chuze) pohyb = [0, 0]; pt.delete(e.pointerId); };
     c.addEventListener("pointerup", pust); c.addEventListener("pointercancel", pust);
+    $("#akce").addEventListener("click", () => { if (bezi) akce(); });
     $("#bmenu").addEventListener("click", () => menu(true));
     $("#go").addEventListener("click", () => menu(false));
     $("#jump").innerHTML = MISTA.map((m, i) => `<button data-i="${i}">${m[1]}</button>`).join("");
@@ -501,10 +569,11 @@
       $("#nazev").textContent = D.nazev;
       await priprav();
       skok(MISTA[0]); ovladani();
-      $("#stav").textContent = "Dům můžete projít od ulice až po podkroví. Průchody jsou volné, venkovní dveře se otevřou samy.";
+      $("#stav").textContent = VK === "V12" ? "Dům můžete projít od ulice až po podkroví. Dveře a plátno v obýváku ovládáte klávesou E."
+        : "Dům můžete projít od ulice až po podkroví. Průchody jsou volné, venkovní dveře se otevřou samy.";
       document.title = `Procházka – ${D.nazev} – RD Prasklice`;
       $("#go").textContent = "Začít procházku"; $("#go").disabled = false; $("#room").hidden = $("#map").hidden = false;
-      window.__prochazka = { P, krok, skok, MISTA, podlaha, strop, mistnost, keys, menu, hud: () => hud(), dvere: D.dvere };   // pro zkoušení
+      window.__prochazka = { P, krok, skok, MISTA, podlaha, strop, mistnost, keys, menu, hud: () => hud(), dvere: D.dvere, simuluj, akce, cilE };   // pro zkoušení
       requestAnimationFrame(t => { dt0 = t / 1000; smycka(t); });
     } catch (e) { console.error(e); chyba(e.message); }
   };
